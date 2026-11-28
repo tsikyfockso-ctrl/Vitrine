@@ -3460,7 +3460,7 @@
                 "poids": 154.0,
                 "stock": 11108,
                 "shippingMethodFR": "CJPacket Sensitive Pro",
-                "shippingCostFR": 9.9,
+                "shippingCostFR": 10.29,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 7.32
             }
@@ -18697,15 +18697,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJJT1765561",
-                "vid": "1662036846991388672",
+                "sku": "CJJT176556101AZ",
+                "vid": "1662036847075274752",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Photo Color",
                 "prix": 8.69,
-                "poids": 0.0,
+                "poids": 103.0,
                 "stock": 13885,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.28,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -19204,8 +19204,8 @@
                 "prix": 17.23,
                 "poids": 1868.0,
                 "stock": 9015,
-                "shippingMethodFR": "YunExpress Sensitive",
-                "shippingCostFR": 28.0,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 29.23,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -23581,6 +23581,81 @@
                 "stock": 41,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2042454766595121154",
+        "nom": "SHILED PATIO OUTDOOR 3 SEATER SOFA COVER",
+        "prixBase": 76.48,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17757792/36f0d4d8-7390-4ea8-8b89-f2ebc7cccace.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU28268050001",
+                "vid": "2042454766720950274",
+                "taille": "N/A",
+                "couleur": "Beige",
+                "prix": 76.48,
+                "poids": 2799.0,
+                "stock": 129,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1908704857344311297",
+        "nom": "Modern High-end Tufted Solid Wood Contemporary Velvet Cushioned Dining Chair, 2-piece Set With Wooden Leg Nail Head Trim, Blue",
+        "prixBase": 133.68,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/92da6ceb-c87f-4c3e-b5e6-eaee600298f5.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU234661001AZ",
+                "vid": "1908704857457557505",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 133.68,
+                "poids": 17820.0,
+                "stock": 526,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2406090320301623800",
+        "nom": "Mower Chain Saw Accessories Ignition Coil Home-lite XL XL2 Super 2 VI 94711",
+        "prixBase": 5.8,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/685f2602-bed9-441b-8da6-ce2aea8b5c73.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD205647201AZ",
+                "vid": "2406090320301624000",
+                "taille": "N/A",
+                "couleur": "Ignition Coil",
+                "prix": 5.8,
+                "poids": 170.0,
+                "stock": 14235,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.18,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
