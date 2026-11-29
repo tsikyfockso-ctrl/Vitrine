@@ -2828,17 +2828,134 @@
         ],
         "variantes": [
             {
-                "sku": "CJYE2249217",
-                "vid": "2412200808491611400",
-                "taille": "N/A",
-                "couleur": "N/A",
+                "sku": "CJYE224921701AZ",
+                "vid": "2412200808491611900",
+                "taille": "66",
+                "couleur": "Coat",
                 "prix": 5.97,
-                "poids": 0.0,
+                "poids": 173.0,
                 "stock": 77394,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921702BY",
+                "vid": "2412200808491612200",
+                "taille": "73",
+                "couleur": "Coat",
+                "prix": 5.97,
+                "poids": 184.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921703CX",
+                "vid": "2412200808491612500",
+                "taille": "80",
+                "couleur": "Coat",
+                "prix": 5.97,
+                "poids": 202.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921704DW",
+                "vid": "2412200808491612800",
+                "taille": "90",
+                "couleur": "Coat",
+                "prix": 5.97,
+                "poids": 220.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921705EV",
+                "vid": "2412200808491613300",
+                "taille": "100",
+                "couleur": "Coat",
+                "prix": 5.97,
+                "poids": 237.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.3
+            },
+            {
+                "sku": "CJYE224921706FU",
+                "vid": "2412200808491613800",
+                "taille": "66",
+                "couleur": "Romper",
+                "prix": 5.97,
+                "poids": 125.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921707GT",
+                "vid": "2412200808491614000",
+                "taille": "73",
+                "couleur": "Romper",
+                "prix": 5.97,
+                "poids": 137.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.73,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921708HS",
+                "vid": "2412200808491614500",
+                "taille": "80",
+                "couleur": "Romper",
+                "prix": 5.97,
+                "poids": 149.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.28
+            },
+            {
+                "sku": "CJYE224921709IR",
+                "vid": "2412200808491615300",
+                "taille": "90",
+                "couleur": "Romper",
+                "prix": 5.97,
+                "poids": 160.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.21,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
+            },
+            {
+                "sku": "CJYE224921710JQ",
+                "vid": "2412200808491615700",
+                "taille": "100",
+                "couleur": "Romper",
+                "prix": 5.97,
+                "poids": 177.0,
+                "stock": 77394,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.27,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.84
             }
         ]
     },
@@ -6544,8 +6661,8 @@
                 "stock": 118372,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 14.84,
-                "shippingMethodUS": "YunExpress Sensitive",
-                "shippingCostUS": 17.89
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 15.75
             },
             {
                 "sku": "CJYZ130611303CX",
@@ -11972,8 +12089,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.41
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK LOVE-S",
@@ -12011,8 +12128,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK LOVE-XS",
@@ -12050,8 +12167,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-GREY STARS-XS",
@@ -12141,8 +12258,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-WHITE BLUE-S",
@@ -12180,8 +12297,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-GREY EYES-S",
@@ -12219,8 +12336,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PANDA STYLE-S",
@@ -12258,8 +12375,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK WINGS-S",
@@ -12297,8 +12414,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-LIGHT BROWN-S",
@@ -12336,8 +12453,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK SHEEP-S",
@@ -12362,8 +12479,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.41
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK STARS-XS",
@@ -12401,8 +12518,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-WHITE PINK-XS",
@@ -12427,8 +12544,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.41
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-WHITE PINK-M",
@@ -12453,8 +12570,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.41
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-YELLOW STARS-S",
@@ -12492,8 +12609,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-BROWN-S",
@@ -12531,8 +12648,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.41
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-GREY FLOWERS-S",
@@ -12570,8 +12687,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK BOW-S",
@@ -12609,8 +12726,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.41
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-PINK BOW-M",
@@ -12648,8 +12765,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-TOTORO-S",
@@ -12674,8 +12791,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-BLUE BOW-XS",
@@ -12713,8 +12830,8 @@
                 "stock": 2192937,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 4.71,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.3
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.04
             },
             {
                 "sku": "CJWJYEYE01360-BREAD SUPERMAN-M",
@@ -34565,7 +34682,7 @@
                 "poids": 130.0,
                 "stock": 240000,
                 "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 5.78,
+                "shippingCostFR": 5.64,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.97
             }
@@ -34940,6 +35057,109 @@
                 "shippingCostFR": 4.46,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "E171BB82-D1DE-4B14-A9EB-B24AEE4F06FF",
+        "nom": "Kindergarten Boys And Girls Small Schoolbag Cute Children Backpack",
+        "prixBase": 3.37,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20210123/1122325841640.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWJXDYE00222-LION",
+                "vid": "16CEE430-F3B0-44A0-AE9F-7B4F57DC0FBF",
+                "taille": "N/A",
+                "couleur": "Lion",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
+            },
+            {
+                "sku": "CJWJXDYE00222-OWL",
+                "vid": "4498A8CF-A00B-44A9-ADFB-E2EB776167D1",
+                "taille": "N/A",
+                "couleur": "Owl",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
+            },
+            {
+                "sku": "CJWJXDYE00222-KOALA",
+                "vid": "45B7B92C-81A5-4E07-B836-424A5DFFFD96",
+                "taille": "N/A",
+                "couleur": "Koala",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
+            },
+            {
+                "sku": "CJWJXDYE00222-DOG",
+                "vid": "E9D8F698-FB64-4DDD-8FD7-4EFBB6761AB6",
+                "taille": "N/A",
+                "couleur": "Dog",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
+            },
+            {
+                "sku": "CJWJXDYE00222-RABBIT",
+                "vid": "EF2A22A3-9409-45FA-883E-7C9D7B8DF5B3",
+                "taille": "N/A",
+                "couleur": "Rabbit",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
+            },
+            {
+                "sku": "CJWJXDYE00222-ELEPHANT",
+                "vid": "F536C947-42CA-423F-9587-61E33E120524",
+                "taille": "N/A",
+                "couleur": "Elephant",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
+            },
+            {
+                "sku": "CJWJXDYE00222-UNICORN",
+                "vid": "F6013511-9DFE-4AEF-B146-39661667CBBC",
+                "taille": "N/A",
+                "couleur": "Unicorn",
+                "prix": 3.37,
+                "poids": 220.0,
+                "stock": 140000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
             }
         ]
     }
