@@ -195,8 +195,8 @@
                 "stock": 22067,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 18.34,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.74
             },
             {
                 "sku": "CJHD190402902BY",
@@ -208,8 +208,8 @@
                 "stock": 22067,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 18.34,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.74
             }
         ]
     },
@@ -4093,8 +4093,8 @@
                 "prix": 2.92,
                 "poids": 520.0,
                 "stock": 31927,
-                "shippingMethodFR": "YunExpress Sensitive",
-                "shippingCostFR": 11.04,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.57,
                 "shippingMethodUS": "YunExpress Sensitive",
                 "shippingCostUS": 12.74
             }
@@ -9967,7 +9967,7 @@
         "dropshipping": "CJ Dropshipping",
         "pid": "2033893264013123586",
         "nom": "Kids Bookshelf With 3 Fabric Bins, Modern Children's Bookcase With Storage For Toys And Books, Toddler Book Organizer Shelf For Playroom, Bedroom, Or Nursery, White And Gray",
-        "prixBase": 46.58,
+        "prixBase": 51.77,
         "productFee": 0.0,
         "images": [
             "https://cf.cjdropshipping.com/17737056/53b58407-1aad-4bc8-91cf-850cffa0d2ec.jpg"
@@ -9978,9 +9978,9 @@
                 "vid": "2033893264164118529",
                 "taille": "N/A",
                 "couleur": "White",
-                "prix": 46.58,
+                "prix": 51.77,
                 "poids": 16130.0,
-                "stock": 77,
+                "stock": 52,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
@@ -14658,8 +14658,8 @@
                 "prix": 10.78,
                 "poids": 1244.0,
                 "stock": 49846,
-                "shippingMethodFR": "YunExpress Sensitive",
-                "shippingCostFR": 21.45,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 20.89,
                 "shippingMethodUS": "YunExpress Sensitive",
                 "shippingCostUS": 23.19
             },
@@ -14673,8 +14673,8 @@
                 "stock": 49846,
                 "shippingMethodFR": "YunExpress Sensitive",
                 "shippingCostFR": 19.94,
-                "shippingMethodUS": "YunExpress Sensitive",
-                "shippingCostUS": 26.95
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 23.28
             },
             {
                 "sku": "CJJT200458403CX",
@@ -14697,8 +14697,8 @@
                 "prix": 10.78,
                 "poids": 1244.0,
                 "stock": 49846,
-                "shippingMethodFR": "YunExpress Sensitive",
-                "shippingCostFR": 19.94,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 20.89,
                 "shippingMethodUS": "YunExpress Sensitive",
                 "shippingCostUS": 26.95
             }
@@ -15432,15 +15432,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJTY3167555",
-                "vid": "2100029395687600130",
+                "sku": "CJTY316755501AZ",
+                "vid": "2100029395830206466",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "W71143",
                 "prix": 21.48,
-                "poids": 0.0,
+                "poids": 2752.0,
                 "stock": 9163,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 41.03,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -16825,7 +16825,7 @@
                 "couleur": "Violet",
                 "prix": 89.59,
                 "poids": 11795.0,
-                "stock": 50,
+                "stock": 49,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
@@ -17241,8 +17241,8 @@
                 "stock": 6313,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 5.15,
-                "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 6.1
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.57
             }
         ]
     },
@@ -23656,6 +23656,31 @@
                 "stock": 14235,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.18,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1905171104051519489",
+        "nom": "2pcs Yellow And White Striped Beach Chairs",
+        "prixBase": 48.0,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/79d06261-f784-427d-a756-eb2314f59c68.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU233868101AZ",
+                "vid": "1905171104261234689",
+                "taille": "N/A",
+                "couleur": "Yellow White",
+                "prix": 48.0,
+                "poids": 8400.0,
+                "stock": 26,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
