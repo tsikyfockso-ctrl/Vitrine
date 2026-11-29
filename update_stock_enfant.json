@@ -357,8 +357,8 @@
                 "stock": 2033216,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.44,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.87
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.93
             },
             {
                 "sku": "CJET114831628BY",
@@ -1030,8 +1030,8 @@
                 "stock": 145458,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.52
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.54
             },
             {
                 "sku": "CJWJYEYE01358-WINE RED-80CM",
@@ -1054,10 +1054,10 @@
                 "prix": 3.75,
                 "poids": 196.0,
                 "stock": 145458,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 6.66,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.96
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.53,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.02
             },
             {
                 "sku": "CJWJYEYE01358-WINE RED-110CM",
@@ -1095,8 +1095,8 @@
                 "stock": 145458,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.33,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.77
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.54
             },
             {
                 "sku": "CJWJYEYE01358-BROWN-110CM",
@@ -1121,8 +1121,8 @@
                 "stock": 145458,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.71,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 7.83
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.1
             },
             {
                 "sku": "CJWJYEYE01358-BROWN-100CM",
@@ -1147,8 +1147,8 @@
                 "stock": 145458,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.44,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.93
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.71
             },
             {
                 "sku": "CJWJYEYE01358-WINE RED-100CM",
@@ -4540,108 +4540,17 @@
         ],
         "variantes": [
             {
-                "sku": "CJYE205599901AZ",
-                "vid": "2406080532351612900",
-                "taille": "66cm",
-                "couleur": "Brown Stripe",
+                "sku": "CJYE2055999",
+                "vid": "2406080532351612700",
+                "taille": "N/A",
+                "couleur": "N/A",
                 "prix": 5.31,
-                "poids": 140.0,
+                "poids": 0.0,
                 "stock": 103801,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 5.78,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 6.82
-            },
-            {
-                "sku": "CJYE205599902BY",
-                "vid": "2406080532351613000",
-                "taille": "73CM",
-                "couleur": "Brown Stripe",
-                "prix": 5.31,
-                "poids": 150.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.97,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.28
-            },
-            {
-                "sku": "CJYE205599903CX",
-                "vid": "2406080532351613300",
-                "taille": "80cm",
-                "couleur": "Brown Stripe",
-                "prix": 5.31,
-                "poids": 160.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 6.04,
-                "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 6.8
-            },
-            {
-                "sku": "CJYE205599904DW",
-                "vid": "2406080532351613400",
-                "taille": "90cm",
-                "couleur": "Brown Stripe",
-                "prix": 5.31,
-                "poids": 170.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 6.18,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 6.88
-            },
-            {
-                "sku": "CJYE205599905EV",
-                "vid": "2406080532351613600",
-                "taille": "66cm",
-                "couleur": "Carbon Black Strip",
-                "prix": 5.31,
-                "poids": 140.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 5.78,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.12
-            },
-            {
-                "sku": "CJYE205599906FU",
-                "vid": "2406080532351613700",
-                "taille": "73CM",
-                "couleur": "Carbon Black Strip",
-                "prix": 5.31,
-                "poids": 150.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 5.9,
-                "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 6.63
-            },
-            {
-                "sku": "CJYE205599907GT",
-                "vid": "2406080532351613900",
-                "taille": "80cm",
-                "couleur": "Carbon Black Strip",
-                "prix": 5.31,
-                "poids": 160.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.45
-            },
-            {
-                "sku": "CJYE205599908HS",
-                "vid": "2406080532351614000",
-                "taille": "90cm",
-                "couleur": "Carbon Black Strip",
-                "prix": 5.31,
-                "poids": 170.0,
-                "stock": 103801,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 6.36,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.58
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     },
@@ -8673,7 +8582,7 @@
                 "couleur": "Black",
                 "prix": 22.7,
                 "poids": 146.0,
-                "stock": 242,
+                "stock": 211,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
