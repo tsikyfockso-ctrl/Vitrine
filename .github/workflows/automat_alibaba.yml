@@ -1,4 +1,4 @@
-name: Mettre à jour le stock_alibaba_Mayah_Store
+name: Mettre à jour le stock_aliexpress_Mayah_Store
 
 on:
   schedule:
@@ -25,20 +25,19 @@ jobs:
           pip install requests
           pip install deep-translator
 
-      - name: Run update_alibaba_stock.py
+      - name: Exécuter update_aliexpress_stock.py
         env:
-          ALIBABA_APP_KEY: ${{ secrets.ALIBABA_APP_KEY }}
-          ALIBABA_APP_SECRET: ${{ secrets.ALIBABA_APP_SECRET }}
-          ALIBABA_ACCESS_TOKEN: ${{ secrets.ALIBABA_ACCESS_TOKEN }}
-        run: python update_alibaba_stock.py
+          ALIEXPRESS_APP_KEY: ${{ secrets.ALIEXPRESS_APP_KEY }}
+          ALIEXPRESS_APP_SECRET: ${{ secrets.ALIEXPRESS_APP_SECRET }}
+        run: python update_aliexpress_stock.py
 
       - name: Commit and Push if JSON exists
         run: |
-            git config --global user.name "Mayah Bot"
-            git config --global user.email "bot@mayahstore.com"
-            if [ -f update_alibaba_stock.json ]; then
-              git add update_alibaba_stock.json
-              git diff --quiet && git diff --staged --quiet || (git commit -m "Mise à jour automatique de update_alibaba_stock.json [skip ci]" && git pull --rebase origin main && git push origin main)
-            else
-              echo "⚠️ Le fichier update_alibaba_stock.json n'a pas été généré par le script Python."
-            fi
+          git config --global user.name "Mayah Bot"
+          git config --global user.email "bot@mayahstore.com"
+          if [ -f update_aliexpress_stock.json ]; then
+            git add update_aliexpress_stock.json
+            git diff --quiet && git diff --staged --quiet || (git commit -m "Mise à jour automatique de update_aliexpress_stock.json [skip ci]" && git pull --rebase origin main && git push origin main)
+          else
+            echo "⚠️ Le fichier update_aliexpress_stock.json n'a pas été généré par le script Python."
+          fi
