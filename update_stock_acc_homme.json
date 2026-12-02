@@ -13862,39 +13862,78 @@
             {
                 "sku": "CJQB228992901AZ",
                 "vid": "2502120855361600300",
-                "taille": "N/A",
+                "taille": "1PCS",
                 "couleur": "Yellowish Brown",
                 "prix": 7.79,
                 "poids": 120.0,
-                "stock": 21274,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.67,
+                "stock": 47453,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.51,
                 "shippingMethodUS": "YunExpress Ordinary",
                 "shippingCostUS": 6.17
             },
             {
                 "sku": "CJQB228992902BY",
                 "vid": "2502120855361600500",
-                "taille": "N/A",
+                "taille": "1PCS",
                 "couleur": "Black",
                 "prix": 7.79,
                 "poids": 120.0,
-                "stock": 21274,
+                "stock": 47453,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.81
+            },
+            {
+                "sku": "CJQB228992903CX",
+                "vid": "2502120855361600700",
+                "taille": "1PCS",
+                "couleur": "Brown",
+                "prix": 7.79,
+                "poids": 120.0,
+                "stock": 47453,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.67,
                 "shippingMethodUS": "YunExpress Ordinary",
                 "shippingCostUS": 6.17
             },
             {
-                "sku": "CJQB228992903CX",
-                "vid": "2502120855361600700",
-                "taille": "N/A",
+                "sku": "CJQB228992904DW",
+                "vid": "2611101204141606700",
+                "taille": "2PCS",
+                "couleur": "Black",
+                "prix": 7.79,
+                "poids": 234.0,
+                "stock": 47453,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.51,
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 6.17
+            },
+            {
+                "sku": "CJQB228992905EV",
+                "vid": "2611101204141606701",
+                "taille": "2PCS",
                 "couleur": "Brown",
                 "prix": 7.79,
-                "poids": 120.0,
-                "stock": 21274,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.67,
+                "poids": 234.0,
+                "stock": 47453,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.03,
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 6.17
+            },
+            {
+                "sku": "CJQB228992906FU",
+                "vid": "2611101204141606702",
+                "taille": "2PCS",
+                "couleur": "Yellowish Brown",
+                "prix": 7.79,
+                "poids": 234.0,
+                "stock": 47453,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.03,
                 "shippingMethodUS": "YunExpress Ordinary",
                 "shippingCostUS": 6.17
             }
@@ -18918,8 +18957,8 @@
                 "prix": 4.89,
                 "poids": 407.0,
                 "stock": 288122,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 9.18,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 9.34,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.99
             },
@@ -18983,7 +19022,7 @@
                 "prix": 4.89,
                 "poids": 447.0,
                 "stock": 288122,
-                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 9.87,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 10.61
@@ -19022,8 +19061,8 @@
                 "prix": 4.89,
                 "poids": 467.0,
                 "stock": 288122,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 10.1,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 10.15,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.83
             },
@@ -19166,7 +19205,7 @@
                 "poids": 400.0,
                 "stock": 288122,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.96,
+                "shippingCostFR": 9.57,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.57
             }
@@ -20070,7 +20109,7 @@
                 "poids": 740.0,
                 "stock": 256495,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 12.29,
+                "shippingCostFR": 14.3,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 14.22
             },
@@ -20109,7 +20148,7 @@
                 "poids": 770.0,
                 "stock": 256495,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 12.1,
+                "shippingCostFR": 14.68,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 14.7
             },
@@ -20162,8 +20201,8 @@
                 "stock": 256495,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.29,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 12.88
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 14.22
             },
             {
                 "sku": "CJNS194398011KP",
@@ -20201,8 +20240,8 @@
                 "stock": 256495,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.6,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 13.02
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 14.7
             },
             {
                 "sku": "CJNS194398014NM",
@@ -20253,8 +20292,8 @@
                 "stock": 256495,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.1,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 13.02
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 14.22
             },
             {
                 "sku": "CJNS194398018RI",
@@ -56131,7 +56170,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.07
+                "shippingCostUS": 5.23
             },
             {
                 "sku": "CJQL177388205EV",
@@ -56157,7 +56196,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.07
+                "shippingCostUS": 5.23
             },
             {
                 "sku": "CJQL177388207GT",
@@ -56170,7 +56209,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.07
+                "shippingCostUS": 5.23
             },
             {
                 "sku": "CJQL177388208HS",
@@ -86270,6 +86309,148 @@
                 "shippingCostFR": 9.18,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.72
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2406150740571610500",
+        "nom": "Hand Painted Cartoon Animation Short Sleeve Men",
+        "prixBase": 9.0,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/740135cc-8376-46c9-add5-b24ef2a0cfa7.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYH206110801AZ",
+                "vid": "2406150740571610700",
+                "taille": "S",
+                "couleur": "Black",
+                "prix": 9.0,
+                "poids": 370.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110802BY",
+                "vid": "2406150740571610900",
+                "taille": "M",
+                "couleur": "Black",
+                "prix": 9.0,
+                "poids": 380.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110803CX",
+                "vid": "2406150740571611000",
+                "taille": "L",
+                "couleur": "Black",
+                "prix": 9.0,
+                "poids": 390.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110804DW",
+                "vid": "2406150740571611200",
+                "taille": "XL",
+                "couleur": "Black",
+                "prix": 9.0,
+                "poids": 400.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110805EV",
+                "vid": "2406150740571611300",
+                "taille": "XXL",
+                "couleur": "Black",
+                "prix": 9.0,
+                "poids": 410.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110806FU",
+                "vid": "2406150740571611500",
+                "taille": "S",
+                "couleur": "Rose Red",
+                "prix": 9.0,
+                "poids": 370.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110807GT",
+                "vid": "2406150740571611700",
+                "taille": "M",
+                "couleur": "Rose Red",
+                "prix": 9.0,
+                "poids": 380.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110808HS",
+                "vid": "2406150740571611900",
+                "taille": "L",
+                "couleur": "Rose Red",
+                "prix": 9.0,
+                "poids": 390.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
+            },
+            {
+                "sku": "CJYH206110809IR",
+                "vid": "2406150740571612000",
+                "taille": "XL",
+                "couleur": "Rose Red",
+                "prix": 9.0,
+                "poids": 400.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.88
+            },
+            {
+                "sku": "CJYH206110810JQ",
+                "vid": "2406150740571612200",
+                "taille": "XXL",
+                "couleur": "Rose Red",
+                "prix": 9.0,
+                "poids": 410.0,
+                "stock": 120491,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.57
             }
         ]
     }
