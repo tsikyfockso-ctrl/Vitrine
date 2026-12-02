@@ -12,7 +12,7 @@ ACCESS_TOKEN = os.environ.get("ALIBABA_ACCESS_TOKEN", "50000901138xfbaaykUFnQBSQ
 
 # Renseignez ici vos propres model_number ou sku_code enregistrés sur votre compte ICBU
 RECHERCHES_PRODUITS = [
-    {"model_number": "model", "sku_code": "3523LDS"},
+    {"model_number": "", "sku_code": ""},
 ]
 
 
