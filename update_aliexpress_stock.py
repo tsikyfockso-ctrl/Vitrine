@@ -14,7 +14,7 @@ REFRESH_TOKEN = os.environ.get("ALIEXPRESS_REFRESH_TOKEN", "")
 CURRENT_ACCESS_TOKEN = os.environ.get("ALIEXPRESS_ACCESS_TOKEN", "")
 
 ALIEXPRESS_BASE_URL = os.environ.get("ALIEXPRESS_BASE_URL", "https://api-sg.aliexpress.com/rest").rstrip("/")
-ALIEXPRESS_API_PATH = os.environ.get("ALIEXPRESS_API_PATH", "/aliexpress/ds/product/get")
+ALIEXPRESS_API_PATH = os.environ.get("ALIEXPRESS_API_PATH", "aliexpress.solution.product.list.get")
 
 MOTS_CLES_RECHERCHE = ["Women Dress", "Lady Dress", "Women clothing"]
 OUTPUT_FILE = "update_aliexpress_stock.json"
