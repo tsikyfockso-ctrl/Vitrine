@@ -42,8 +42,8 @@
                 "prix": 4.53,
                 "poids": 1120.0,
                 "stock": 40001,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 18.86,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -5751,6 +5751,70 @@
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1694567562283470848",
+        "nom": "Silicon Massage Cone Triangular Relax Apparatus Ball Psoas Muscle Release Thoracic Spine Back Neck Scapula Foot Yoga Apparatus",
+        "prixBase": 8.26,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/c2c29c01-8db7-4c73-a67d-30a8aac13d3f.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJM1829584-PINK",
+                "vid": "1694567562317025280",
+                "taille": "N/A",
+                "couleur": "Pink",
+                "prix": 8.26,
+                "poids": 93.0,
+                "stock": 25562,
+                "shippingMethodFR": "Yunexpress CN to Multi-Region",
+                "shippingCostFR": 7.0,
+                "shippingMethodUS": "Yunexpress CN to US",
+                "shippingCostUS": 3.0
+            },
+            {
+                "sku": "CJJM1829584-BLUE",
+                "vid": "1694567562317025281",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 8.26,
+                "poids": 93.0,
+                "stock": 25562,
+                "shippingMethodFR": "Yunexpress CN to Multi-Region",
+                "shippingCostFR": 7.0,
+                "shippingMethodUS": "Yunexpress CN to US",
+                "shippingCostUS": 3.0
+            },
+            {
+                "sku": "CJJM1829584-GREEN",
+                "vid": "1694567562317025282",
+                "taille": "N/A",
+                "couleur": "Green",
+                "prix": 8.26,
+                "poids": 93.0,
+                "stock": 25562,
+                "shippingMethodFR": "Yunexpress CN to Multi-Region",
+                "shippingCostFR": 7.0,
+                "shippingMethodUS": "Yunexpress CN to US",
+                "shippingCostUS": 3.0
+            },
+            {
+                "sku": "CJJM1829584-PURPLE",
+                "vid": "1694567562317025283",
+                "taille": "N/A",
+                "couleur": "Purple",
+                "prix": 8.26,
+                "poids": 93.0,
+                "stock": 25562,
+                "shippingMethodFR": "Yunexpress CN to Multi-Region",
+                "shippingCostFR": 7.0,
+                "shippingMethodUS": "Yunexpress CN to US",
+                "shippingCostUS": 3.0
             }
         ]
     }
