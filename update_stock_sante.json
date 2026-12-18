@@ -6280,5 +6280,30 @@
                 "shippingCostUS": 0.0
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "5FC60B7F-5B02-40D4-AAC9-E012721D545D",
+        "nom": "LED facial beauty instrument",
+        "prixBase": 20.29,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200624/749613309186.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJPFMZ00182",
+                "vid": "5FC60B7F-5B02-40D4-AAC9-E012721D545D",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 20.29,
+                "poids": 0.0,
+                "stock": 24778,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
     }
 ]
