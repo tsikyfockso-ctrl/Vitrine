@@ -5836,8 +5836,8 @@
                 "prix": 3.99,
                 "poids": 40.0,
                 "stock": 13364,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.14,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -5904,15 +5904,378 @@
         ],
         "variantes": [
             {
-                "sku": "CJLX2164535",
-                "vid": "2410190412081612900",
+                "sku": "CJLX216453501AZ",
+                "vid": "2410190412081613100",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "1pcs",
                 "prix": 1.74,
-                "poids": 0.0,
+                "poids": 58.0,
                 "stock": 10781,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.34,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119886126689861633",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/95191507-4cb4-4905-be47-623fd39cb73a.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36475360001",
+                "vid": "2119886126765359105",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.99,
+                "poids": 10.0,
+                "stock": 14898,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.59,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119879297142407170",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 5.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/a06400c6-114e-4778-9970-83efbb0b1e87.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36440950001",
+                "vid": "2119879297222098946",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 5.99,
+                "poids": 29.0,
+                "stock": 18332,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.83,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119882381405319170",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/01/251c3fee-374b-4806-a91f-ec2bb71135b5.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36457070001",
+                "vid": "2119882381472428033",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 100.0,
+                "stock": 15448,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119887327485415425",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/bab6c46b-24d3-42f6-a6b0-2208ce516242.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36481510001",
+                "vid": "2119887327577690113",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.99,
+                "poids": 160.0,
+                "stock": 20058,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.51,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2111365118861549569",
+        "nom": "Neck Shoulder Massager With Heat Neck Massagers Deep Tissue 4D Kneading 3 Speed",
+        "prixBase": 17.0,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/0b14cd84-a16a-41d9-b782-65dd6c4519e5.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJAM327648601AZ",
+                "vid": "2111365119041904642",
+                "taille": "N/A",
+                "couleur": "A",
+                "prix": 17.0,
+                "poids": 950.0,
+                "stock": 6,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119869540184543233",
+        "nom": "Tanning Oils & Self Tanners,Leg Black Foundation,Outdoor Beach Tan Moisturizing Body Moisturiz",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/15/d1e0878c-53d2-419c-88ce-2a777b56bde7.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJCZ36390920001",
+                "vid": "2119869540272623617",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 43.0,
+                "stock": 10534,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.19,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1380823047463899136",
+        "nom": "Body Building Water Dumbbell Weight Dumbbells Slimming Fitness Gym Equipment Yoga for Training Sport Plastic Bottle Exercise",
+        "prixBase": 1.17,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1618475813758.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJM107380901AZ",
+                "vid": "1380823048986431488",
+                "taille": "N/A",
+                "couleur": "A",
+                "prix": 1.17,
+                "poids": 300.0,
+                "stock": 49778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJM107380902BY",
+                "vid": "2504151119501613600",
+                "taille": "N/A",
+                "couleur": "Pink",
+                "prix": 1.17,
+                "poids": 300.0,
+                "stock": 49778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2409120313101610500",
+        "nom": "Iron Material Spherical Barbell Sleeve Fitness Equipment",
+        "prixBase": 7.96,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/b4440f55-1f99-4ba1-becc-1712a8fa40b2.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD213533301AZ",
+                "vid": "2409120313101610800",
+                "taille": "Iron",
+                "couleur": "Black",
+                "prix": 7.96,
+                "poids": 1300.0,
+                "stock": 27102,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 22.61,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.84
+            },
+            {
+                "sku": "CJYD213533302BY",
+                "vid": "2409120313101611000",
+                "taille": "Silicone",
+                "couleur": "Black",
+                "prix": 7.96,
+                "poids": 420.0,
+                "stock": 27102,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 22.61,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.84
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1543492983612518400",
+        "nom": "Household Fitness Equipment Separate Twist Waist Turntable Double Pedal",
+        "prixBase": 2.06,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/3ee052c3-857d-420a-adba-668d5abf62dd.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJM151586701AZ",
+                "vid": "1543492983717376000",
+                "taille": "A pair",
+                "couleur": "Purple",
+                "prix": 2.06,
+                "poids": 580.0,
+                "stock": 181876,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 13.31,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJM151586702BY",
+                "vid": "1543492983717376001",
+                "taille": "A pair",
+                "couleur": "Orange",
+                "prix": 2.06,
+                "poids": 580.0,
+                "stock": 181876,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 13.31,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJM151586703CX",
+                "vid": "1543492983721570304",
+                "taille": "A pair",
+                "couleur": "Pink",
+                "prix": 2.06,
+                "poids": 580.0,
+                "stock": 181876,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 13.31,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJM151586704DW",
+                "vid": "1543492983721570305",
+                "taille": "A pair",
+                "couleur": "Green",
+                "prix": 2.06,
+                "poids": 580.0,
+                "stock": 181876,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 13.31,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1376784931669282816",
+        "nom": "New Iontophoresis Personal Care Negative Iontophoresis Beauty Equipment",
+        "prixBase": 25.03,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1617085437600.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJPF105971601AZ",
+                "vid": "1376784933078568960",
+                "taille": "USB",
+                "couleur": "White",
+                "prix": 25.03,
+                "poids": 137.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.27,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "AF51D456-6610-4118-B2A0-93C047BD2AC6",
+        "nom": "Pregnancy Eyelashes Pregnancy Lips Resin Foundation Nano-Crystal Beauty Beauty Importer",
+        "prixBase": 15.34,
+        "productFee": 0.0,
+        "images": [],
+        "variantes": [
+            {
+                "sku": "CJBJMRPF00124-RED",
+                "vid": "338F6109-D022-4777-B0F3-A8DD0967B6F5",
+                "taille": "N/A",
+                "couleur": "Red",
+                "prix": 15.34,
+                "poids": 374.0,
+                "stock": 12253,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.24,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "3953D57C-8567-47DC-974E-6214AFA9AC91",
+        "nom": "Multifunctional beauty cleansing instrument",
+        "prixBase": 15.93,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200605/1239809750432.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJPFMB00931-WHITE",
+                "vid": "14442EE6-9F21-469D-8600-A299BD7E4949",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 15.93,
+                "poids": 160.0,
+                "stock": 12303,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.54,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
