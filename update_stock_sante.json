@@ -5817,5 +5817,105 @@
                 "shippingCostUS": 3.0
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119891330972119041",
+        "nom": "Health Regulation, Health Support, Wellness Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/10/ed6bd4f4-ca62-4fc1-80ba-e8f54bbe60b6.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36502270001",
+                "vid": "2119891331064393730",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 40.0,
+                "stock": 13364,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119875534298071041",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/03/59bd544c-a163-42e7-8728-93e8ad6a1398.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP3642116",
+                "vid": "2119875534298071041",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 4.99,
+                "poids": 0.0,
+                "stock": 20064,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119927098421202945",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/12/4c15aa03-7a41-44f3-aa3e-28c81006e2c6.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP3660502",
+                "vid": "2119927098421202945",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 2.99,
+                "poids": 0.0,
+                "stock": 17682,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2410190412081612900",
+        "nom": "Magnetic Wellness RevitaRing",
+        "prixBase": 1.74,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/10/19/04/e49d0203-7b30-43c2-ae1d-0e36988a9fe4.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLX2164535",
+                "vid": "2410190412081612900",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 1.74,
+                "poids": 0.0,
+                "stock": 10781,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
     }
 ]
