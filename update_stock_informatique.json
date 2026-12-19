@@ -9528,15 +9528,41 @@
         ],
         "variantes": [
             {
-                "sku": "CJXFBXMK00059",
-                "vid": "CCF0038E-50E1-47AA-AE50-D03F4FC0ADA5",
+                "sku": "CJXFBXMK00059-SOUND CARD",
+                "vid": "2C247E79-FC4C-468E-BE1E-4B778B4F0863",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Sound card",
                 "prix": 4.11,
-                "poids": 0.0,
+                "poids": 260.0,
                 "stock": 35166,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.78,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJXFBXMK00059-WHITE",
+                "vid": "46398148-CF4D-4093-A6EB-E4AA46723106",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 4.11,
+                "poids": 260.0,
+                "stock": 35166,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.78,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJXFBXMK00059-SILVER",
+                "vid": "4C6AA083-0573-4773-AF13-09B86DA7D6B0",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 4.11,
+                "poids": 260.0,
+                "stock": 35166,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.78,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -9629,82 +9655,17 @@
         ],
         "variantes": [
             {
-                "sku": "CJYX125680301AZ",
-                "vid": "1428231997796519936",
+                "sku": "CJYX1256803",
+                "vid": "1428231995225411584",
                 "taille": "N/A",
-                "couleur": "White",
+                "couleur": "N/A",
                 "prix": 2.11,
-                "poids": 256.0,
+                "poids": 0.0,
                 "stock": 159209,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.01
-            },
-            {
-                "sku": "CJYX125680302BY",
-                "vid": "1428231997809102848",
-                "taille": "N/A",
-                "couleur": "Pink",
-                "prix": 2.11,
-                "poids": 256.0,
-                "stock": 159209,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.01
-            },
-            {
-                "sku": "CJYX125680303CX",
-                "vid": "1428231997821685760",
-                "taille": "N/A",
-                "couleur": "Yellow",
-                "prix": 2.11,
-                "poids": 256.0,
-                "stock": 159209,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.01
-            },
-            {
-                "sku": "CJYX125680304DW",
-                "vid": "1428231997834268672",
-                "taille": "N/A",
-                "couleur": "Green",
-                "prix": 2.11,
-                "poids": 256.0,
-                "stock": 159209,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.01
-            },
-            {
-                "sku": "CJYX125680305EV",
-                "vid": "1428231997842657280",
-                "taille": "N/A",
-                "couleur": "Black",
-                "prix": 2.11,
-                "poids": 256.0,
-                "stock": 159209,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.01
-            },
-            {
-                "sku": "CJYX125680308HS",
-                "vid": "2601150342011630500",
-                "taille": "N/A",
-                "couleur": "7 inch black",
-                "prix": 2.11,
-                "poids": 230.0,
-                "stock": 159209,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.54
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     },
@@ -10292,6 +10253,532 @@
                 "stock": 160000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 6.66,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2016432131577655297",
+        "nom": "Computer Desk",
+        "prixBase": 162.44,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17695584/72653376-0bc4-42dd-bd9c-76c563dea80a.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBG27467050001",
+                "vid": "2016432131695095809",
+                "taille": "N/A",
+                "couleur": "defaulttitle",
+                "prix": 162.44,
+                "poids": 30001.0,
+                "stock": 78,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2409200401151601300",
+        "nom": "Charging Wireless Notebook Computer General Mouse",
+        "prixBase": 4.36,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/09/20/03/288246ee-8663-4831-a38a-cb06d1fbc11d.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD2142257",
+                "vid": "2409200401151601300",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 4.36,
+                "poids": 0.0,
+                "stock": 24390,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1522385001587945472",
+        "nom": "Large Mouse Pad For Gamer Computer Desktop Accessory",
+        "prixBase": 0.65,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/35975a35-e015-442d-b015-efdbc69196dc.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJPB147707401AZ",
+                "vid": "1522385001730551808",
+                "taille": "210x260x3mm",
+                "couleur": "1 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707402BY",
+                "vid": "1522385001734746112",
+                "taille": "210x260x3mm",
+                "couleur": "2 Style",
+                "prix": 0.65,
+                "poids": 309.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707403CX",
+                "vid": "1522385001738940416",
+                "taille": "210x260x3mm",
+                "couleur": "3 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707404DW",
+                "vid": "1522385001738940417",
+                "taille": "210x260x3mm",
+                "couleur": "4 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707405EV",
+                "vid": "1522385001743134720",
+                "taille": "210x260x3mm",
+                "couleur": "5 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707406FU",
+                "vid": "1522385001747329024",
+                "taille": "210x260x3mm",
+                "couleur": "6 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707407GT",
+                "vid": "1522385001747329025",
+                "taille": "210x260x3mm",
+                "couleur": "7 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707408HS",
+                "vid": "1522385001747329026",
+                "taille": "210x260x3mm",
+                "couleur": "8 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJPB147707409IR",
+                "vid": "1522385001751523328",
+                "taille": "210x260x3mm",
+                "couleur": "9 Style",
+                "prix": 0.65,
+                "poids": 170.0,
+                "stock": 402752,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1582552198020608000",
+        "nom": "Simple Computer Desktop Home Electric Competition",
+        "prixBase": 21.95,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/32036e3a-f5ce-4f1a-9564-1e9f47c9c92f.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT159055301AZ",
+                "vid": "1582552198096105472",
+                "taille": "80x60x75cm",
+                "couleur": "White face black shelf",
+                "prix": 21.95,
+                "poids": 15100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055302BY",
+                "vid": "1582552198096105473",
+                "taille": "100x75x60cm",
+                "couleur": "White face black shelf",
+                "prix": 21.95,
+                "poids": 16100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055303CX",
+                "vid": "1582552198100299776",
+                "taille": "120x60x75cm",
+                "couleur": "White face black shelf",
+                "prix": 21.95,
+                "poids": 17100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055304DW",
+                "vid": "1582552198100299777",
+                "taille": "140x60x75cm",
+                "couleur": "White face black shelf",
+                "prix": 21.95,
+                "poids": 18100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055305EV",
+                "vid": "1582552198100299778",
+                "taille": "160x60x75cm",
+                "couleur": "White face black shelf",
+                "prix": 21.95,
+                "poids": 19100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055306FU",
+                "vid": "1582552198104494080",
+                "taille": "80x60x75cm",
+                "couleur": "White face white shelf",
+                "prix": 21.95,
+                "poids": 15100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055307GT",
+                "vid": "1582552198104494081",
+                "taille": "100x75x60cm",
+                "couleur": "White face white shelf",
+                "prix": 21.95,
+                "poids": 16100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055308HS",
+                "vid": "1582552198108688384",
+                "taille": "120x60x75cm",
+                "couleur": "White face white shelf",
+                "prix": 21.95,
+                "poids": 17100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 126.73
+            },
+            {
+                "sku": "CJJT159055309IR",
+                "vid": "1582552198108688385",
+                "taille": "140x60x75cm",
+                "couleur": "White face white shelf",
+                "prix": 21.95,
+                "poids": 18100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055310JQ",
+                "vid": "1582552198112882688",
+                "taille": "160x60x75cm",
+                "couleur": "White face white shelf",
+                "prix": 21.95,
+                "poids": 19100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055311KP",
+                "vid": "1582552198112882689",
+                "taille": "80x60x75cm",
+                "couleur": "Black face black shelf",
+                "prix": 21.95,
+                "poids": 15100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055312LO",
+                "vid": "1582552198117076992",
+                "taille": "100x75x60cm",
+                "couleur": "Black face black shelf",
+                "prix": 21.95,
+                "poids": 16100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 126.73
+            },
+            {
+                "sku": "CJJT159055313MN",
+                "vid": "1582552198117076993",
+                "taille": "120x60x75cm",
+                "couleur": "Black face black shelf",
+                "prix": 21.95,
+                "poids": 17100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055314NM",
+                "vid": "1582552198117076994",
+                "taille": "140x60x75cm",
+                "couleur": "Black face black shelf",
+                "prix": 21.95,
+                "poids": 18100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055315OL",
+                "vid": "1582552198121271296",
+                "taille": "160x60x75cm",
+                "couleur": "Black face black shelf",
+                "prix": 21.95,
+                "poids": 19100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055316PK",
+                "vid": "1582552198121271297",
+                "taille": "80x60x75cm",
+                "couleur": "Black surface white shelf",
+                "prix": 21.95,
+                "poids": 15100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 86.0
+            },
+            {
+                "sku": "CJJT159055317QJ",
+                "vid": "1582552198121271298",
+                "taille": "100x75x60cm",
+                "couleur": "Black surface white shelf",
+                "prix": 21.95,
+                "poids": 16100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055318RI",
+                "vid": "1582552198121271299",
+                "taille": "120x60x75cm",
+                "couleur": "Black surface white shelf",
+                "prix": 21.95,
+                "poids": 17100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055319SH",
+                "vid": "1582552198125465600",
+                "taille": "140x60x75cm",
+                "couleur": "Black surface white shelf",
+                "prix": 21.95,
+                "poids": 18100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            },
+            {
+                "sku": "CJJT159055320TG",
+                "vid": "1582552198125465601",
+                "taille": "160x60x75cm",
+                "couleur": "Black surface white shelf",
+                "prix": 21.95,
+                "poids": 19100.0,
+                "stock": 252138,
+                "shippingMethodFR": "CJPacket Ordinary E",
+                "shippingCostFR": 176.7,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 144.84
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "61251DB4-5BC5-4B7E-960F-9A35A7FB9808",
+        "nom": "Desktop Computer Notebook USB Mouse Office Game Home",
+        "prixBase": 2.61,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20210121/39262512787058.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSPBBJ00187-BLACK-USB",
+                "vid": "C2EBB325-EA1A-4642-9FD0-58B3038873C8",
+                "taille": "Usb",
+                "couleur": "Black",
+                "prix": 2.61,
+                "poids": 84.0,
+                "stock": 20000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.54,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1941438363882192897",
+        "nom": "USB C 3 In 1 Hub Converter Type-C Adapter SD Card Reader For MacBook Pro Laptop",
+        "prixBase": 8.21,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/2c9aef8f-37da-41f1-a19c-f5722e7812ab.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBG242215001AZ",
+                "vid": "1941438363978661890",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 8.21,
+                "poids": 454.0,
+                "stock": 380,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1572056372181741568",
+        "nom": "Laptop Long Docking Station Converting Hub",
+        "prixBase": 2.33,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/03b2e8ac-f273-4228-8b99-fb12d635a461.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT1567938",
+                "vid": "1572056372181741568",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 2.33,
+                "poids": 0.0,
+                "stock": 31687,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
