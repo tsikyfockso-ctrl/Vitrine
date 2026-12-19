@@ -46170,17 +46170,69 @@
         ],
         "variantes": [
             {
-                "sku": "CJLY2196260",
-                "vid": "2411150547131613300",
-                "taille": "N/A",
-                "couleur": "N/A",
+                "sku": "CJLY219626001AZ",
+                "vid": "2411150547131613500",
+                "taille": "S",
+                "couleur": "Black",
                 "prix": 7.13,
-                "poids": 0.0,
+                "poids": 330.0,
                 "stock": 65441,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.65
+            },
+            {
+                "sku": "CJLY219626002BY",
+                "vid": "2411150547131613600",
+                "taille": "M",
+                "couleur": "Black",
+                "prix": 7.13,
+                "poids": 340.0,
+                "stock": 65441,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.65
+            },
+            {
+                "sku": "CJLY219626003CX",
+                "vid": "2411150547131613800",
+                "taille": "L",
+                "couleur": "Black",
+                "prix": 7.13,
+                "poids": 350.0,
+                "stock": 65441,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.65
+            },
+            {
+                "sku": "CJLY219626004DW",
+                "vid": "2411150547131613900",
+                "taille": "XL",
+                "couleur": "Black",
+                "prix": 7.13,
+                "poids": 360.0,
+                "stock": 65441,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.65
+            },
+            {
+                "sku": "CJLY219626005EV",
+                "vid": "2411150547131614100",
+                "taille": "2XL",
+                "couleur": "Black",
+                "prix": 7.13,
+                "poids": 370.0,
+                "stock": 65441,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.65
             }
         ]
     },
@@ -66028,7 +66080,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.28,
                 "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.03
+                "shippingCostUS": 7.72
             },
             {
                 "sku": "CJNSSYTZ05717-BLACK-M",
@@ -66093,7 +66145,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.28,
                 "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.03
+                "shippingCostUS": 7.72
             },
             {
                 "sku": "CJNSSYTZ05717-ROSE-S",
@@ -66143,7 +66195,7 @@
                 "poids": 250.0,
                 "stock": 400002,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.28,
+                "shippingCostFR": 7.66,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 9.03
             },
@@ -66182,7 +66234,7 @@
                 "poids": 240.0,
                 "stock": 400002,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.28,
+                "shippingCostFR": 7.53,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 9.03
             },
@@ -66221,7 +66273,7 @@
                 "poids": 230.0,
                 "stock": 400002,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.28,
+                "shippingCostFR": 7.4,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 9.03
             },
@@ -66286,6 +66338,57 @@
                 "stock": 176111,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1748942036314632192",
+        "nom": "Summer Elegant Lady One-shoulder Midi Dress",
+        "prixBase": 25.02,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/69e5126b-c137-463a-99eb-c6da109fd244.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY195330901AZ",
+                "vid": "1748942036423684096",
+                "taille": "S",
+                "couleur": "Black",
+                "prix": 25.02,
+                "poids": 620.0,
+                "stock": 41222,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 12.77,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJLY195330902BY",
+                "vid": "1748942036524347392",
+                "taille": "M",
+                "couleur": "Black",
+                "prix": 25.02,
+                "poids": 640.0,
+                "stock": 41222,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 12.77,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJLY195330903CX",
+                "vid": "1748942036633399296",
+                "taille": "L",
+                "couleur": "Black",
+                "prix": 25.02,
+                "poids": 660.0,
+                "stock": 41222,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 13.28,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
