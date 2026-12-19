@@ -6029,12 +6029,12 @@
         ],
         "variantes": [
             {
-                "sku": "CJAM327648601AZ",
-                "vid": "2111365119041904642",
+                "sku": "CJAM3276486",
+                "vid": "2111365118861549569",
                 "taille": "N/A",
-                "couleur": "A",
+                "couleur": "N/A",
                 "prix": 17.0,
-                "poids": 950.0,
+                "poids": 0.0,
                 "stock": 4,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
@@ -6565,6 +6565,131 @@
                 "stock": 7104,
                 "shippingMethodFR": "CJPacket Liquid Line",
                 "shippingCostFR": 5.66,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119886301718040577",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/41a9b5d4-d71a-465a-a252-7e2df0bdbe25.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36476120001",
+                "vid": "2119886301873229825",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.99,
+                "poids": 70.0,
+                "stock": 10480,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.6,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119830238352297986",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/07/d7754044-f03a-4c1f-a310-8795c11a6757.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP3619054",
+                "vid": "2119830238352297986",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 4.99,
+                "poids": 0.0,
+                "stock": 15374,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119881811734949889",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/10/f46f7771-94f1-4463-a1fe-05fdf7427e43.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP3645412",
+                "vid": "2119881811734949889",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 3.99,
+                "poids": 0.0,
+                "stock": 18706,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119927892004618241",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/12/fcc16d87-7499-4d02-85bb-f92828eb846f.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36607150001",
+                "vid": "2119927892063338497",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 50.0,
+                "stock": 19782,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.29,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2114439090400903169",
+        "nom": "Body Cream Knee Beauty",
+        "prixBase": 18.73,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17927136/26d4fc1e-f524-45ee-91a2-8743e0a60217.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJMB34491920001",
+                "vid": "2114439090694504450",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 18.73,
+                "poids": 119.0,
+                "stock": 109,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
