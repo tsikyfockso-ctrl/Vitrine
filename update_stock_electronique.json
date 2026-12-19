@@ -133849,17 +133849,56 @@
         ],
         "variantes": [
             {
-                "sku": "CJXFJTYP00090",
-                "vid": "7161BE8B-5850-49DF-AFBA-F015C77682DF",
+                "sku": "CJXFJTYP00090-GOLD",
+                "vid": "08597233-6161-4ED4-9D0E-AC7AF5F8CB24",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Gold",
                 "prix": 2.87,
-                "poids": 0.0,
+                "poids": 100.0,
                 "stock": 53496,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.84,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJXFJTYP00090-ROSE GOLD",
+                "vid": "23FAD16E-7784-4948-8A11-A513BCE4DEC9",
+                "taille": "N/A",
+                "couleur": "Rose Gold",
+                "prix": 2.87,
+                "poids": 100.0,
+                "stock": 53496,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.84,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJXFJTYP00090-BLACK",
+                "vid": "51A43B19-68B3-41E0-94B9-AB3B844348C5",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 2.87,
+                "poids": 100.0,
+                "stock": 53496,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.84,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJXFJTYP00090-SILVER GREY",
+                "vid": "E8DF163D-B764-48C9-AB4C-74074C763E90",
+                "taille": "N/A",
+                "couleur": "Silver grey",
+                "prix": 2.87,
+                "poids": 100.0,
+                "stock": 53496,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.84,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
             }
         ]
     },
@@ -133998,8 +134037,8 @@
                 "stock": 22032,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 9.41,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 10.01
             },
             {
                 "sku": "CJYD235524902BY",
@@ -134011,8 +134050,8 @@
                 "stock": 22032,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 9.41,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 10.01
             },
             {
                 "sku": "CJYD235524903CX",
@@ -134024,8 +134063,8 @@
                 "stock": 22032,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 9.41,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 10.01
             }
         ]
     },
@@ -139958,8 +139997,8 @@
                 "stock": 80000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 10.36,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.42
             },
             {
                 "sku": "CJJJJTJT23169-BLUE",
@@ -139971,8 +140010,8 @@
                 "stock": 80000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 10.36,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.42
             },
             {
                 "sku": "CJJJJTJT23169-BROWN",
@@ -139984,8 +140023,8 @@
                 "stock": 80000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 10.36,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.42
             },
             {
                 "sku": "CJJJJTJT23169-CAMOUFLAGE",
@@ -139997,8 +140036,8 @@
                 "stock": 80000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 10.36,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.42
             }
         ]
     },
@@ -140231,15 +140270,28 @@
         ],
         "variantes": [
             {
-                "sku": "CJJJCFCF01873",
-                "vid": "17FE7368-97DA-4ACF-BCA9-0D21CBCADC1D",
+                "sku": "CJJJCFCF01873-BLUE",
+                "vid": "95F2BDEA-B84E-4E77-8D08-2FA4C867C0E5",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Blue",
                 "prix": 0.31,
-                "poids": 0.0,
+                "poids": 30.0,
                 "stock": 20000,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.84,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJJCFCF01873-WHITE",
+                "vid": "A08E475F-3325-4AF3-BA36-F66295DA09D3",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 0.31,
+                "poids": 30.0,
+                "stock": 20000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.84,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -141937,6 +141989,945 @@
                 "shippingCostFR": 5.87,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.82
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2412040205381626700",
+        "nom": "Christmas Mug Creative Elk Glass Cup Kitchen Gadgets",
+        "prixBase": 2.32,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/bc923fce-651a-45e6-b443-3fefb2de96ed.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT223199001AZ",
+                "vid": "2412040205381626900",
+                "taille": "240ml",
+                "couleur": "Elk Glass",
+                "prix": 2.32,
+                "poids": 250.0,
+                "stock": 36874,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 8.12,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJT223199002BY",
+                "vid": "2412040205381627100",
+                "taille": "240ml",
+                "couleur": "Elk Glass With Spoon",
+                "prix": 2.32,
+                "poids": 270.0,
+                "stock": 36874,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 8.12,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJT223199003CX",
+                "vid": "2601080517211631100",
+                "taille": "240ml",
+                "couleur": "Elk Glass  2PCS",
+                "prix": 2.32,
+                "poids": 492.0,
+                "stock": 36874,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 11.85,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJT223199004DW",
+                "vid": "2601080517211631300",
+                "taille": "240ml",
+                "couleur": "Elk Glass  4PCS",
+                "prix": 2.32,
+                "poids": 984.0,
+                "stock": 36874,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 8.12,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1628294091341574144",
+        "nom": "Make Popsicle Popsicle Ice Cream Mold At Home Kitchen Gadgets",
+        "prixBase": 0.5,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/bdfa50d2-64b7-4d41-8d7b-40b033dd10a5.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJCF169032301AZ",
+                "vid": "1628294091412877312",
+                "taille": "N/A",
+                "couleur": "Orange",
+                "prix": 0.5,
+                "poids": 288.0,
+                "stock": 25972,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.14,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJCF169032302BY",
+                "vid": "1628294091471597568",
+                "taille": "N/A",
+                "couleur": "Green",
+                "prix": 0.5,
+                "poids": 288.0,
+                "stock": 25972,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.14,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1791049207302852608",
+        "nom": "Spherical Ambience Light Vertical Magnetic Wireless Charger",
+        "prixBase": 19.07,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/b48854ff-8545-4c0b-a902-145b5bbf4505.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD203695401AZ",
+                "vid": "1791049207378350080",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 19.07,
+                "poids": 372.0,
+                "stock": 10862,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.4,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1384042859535142912",
+        "nom": "4U Mobile Power Bank Dual-input Leather Texture 20000 MAh Power Bank Mobile Phone",
+        "prixBase": 4.82,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1618816096851.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ108694001AZ",
+                "vid": "1384093294685982720",
+                "taille": "12000 mAh",
+                "couleur": "Black red",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694002BY",
+                "vid": "1384093294727925760",
+                "taille": "16000 mAh",
+                "couleur": "Black red",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694003CX",
+                "vid": "1384093294744702976",
+                "taille": "20000 mAh",
+                "couleur": "Black red",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694004DW",
+                "vid": "1384093294757285888",
+                "taille": "9600 mAh",
+                "couleur": "Black red",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694005EV",
+                "vid": "1384093294765674496",
+                "taille": "12000 mAh",
+                "couleur": "White black",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694006FU",
+                "vid": "1384093294774063104",
+                "taille": "16000 mAh",
+                "couleur": "White black",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694007GT",
+                "vid": "1384093294782451712",
+                "taille": "20000 mAh",
+                "couleur": "White black",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            },
+            {
+                "sku": "CJSJ108694008HS",
+                "vid": "1384093294795034624",
+                "taille": "9600 mAh",
+                "couleur": "White black",
+                "prix": 4.82,
+                "poids": 430.0,
+                "stock": 320000,
+                "shippingMethodFR": "CJPacket Pure Electricity",
+                "shippingCostFR": 20.97,
+                "shippingMethodUS": "CJPacket Super Pure Electricity",
+                "shippingCostUS": 13.08
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1605036795161489408",
+        "nom": "Metal Earphones High-end Wired Earphones",
+        "prixBase": 0.64,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/05c4c2cd-a016-48ba-98c6-82fb6136ea43.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJEJ164331601AZ",
+                "vid": "1605036795253764096",
+                "taille": "N/A",
+                "couleur": "3.5Ferrous Metal",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331602BY",
+                "vid": "1605036795257958400",
+                "taille": "N/A",
+                "couleur": "3.5Gold Metal",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331603CX",
+                "vid": "1605036795257958401",
+                "taille": "N/A",
+                "couleur": "3.5Silver Metal",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331604DW",
+                "vid": "1605036795262152704",
+                "taille": "N/A",
+                "couleur": "3.5China Red Metal",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331605EV",
+                "vid": "1605036795262152705",
+                "taille": "N/A",
+                "couleur": "3.5Rose Gold Metal",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331606FU",
+                "vid": "1605036795262152706",
+                "taille": "N/A",
+                "couleur": "3.5Black plastic",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331607GT",
+                "vid": "1605036795266347008",
+                "taille": "N/A",
+                "couleur": "3.5gold plastic",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331608HS",
+                "vid": "1605036795266347009",
+                "taille": "N/A",
+                "couleur": "3.5silver plastic",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331609IR",
+                "vid": "1605036795266347010",
+                "taille": "N/A",
+                "couleur": "3.5China Red plastic",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331610JQ",
+                "vid": "1605036795266347011",
+                "taille": "N/A",
+                "couleur": "3.5rose gold plastic",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331611KP",
+                "vid": "1605036795270541312",
+                "taille": "N/A",
+                "couleur": "TYPEC metal earphone gold",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331612LO",
+                "vid": "1605036795270541313",
+                "taille": "N/A",
+                "couleur": "TYPEC metal earphone silver",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331613MN",
+                "vid": "1605036795270541314",
+                "taille": "N/A",
+                "couleur": "TYPEC metal earphone rose gold",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331614NM",
+                "vid": "1605036795270541315",
+                "taille": "N/A",
+                "couleur": "TYPEC plastic black",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331615OL",
+                "vid": "1605036795270541316",
+                "taille": "N/A",
+                "couleur": "3.5Black Metal Box",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331616PK",
+                "vid": "1605036795274735616",
+                "taille": "N/A",
+                "couleur": "3.5Gold Metal Box",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331617QJ",
+                "vid": "1605036795274735617",
+                "taille": "N/A",
+                "couleur": "3.5Silver Metal Box",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331618RI",
+                "vid": "1605036795274735618",
+                "taille": "N/A",
+                "couleur": "3.5China Red Metal Box",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJEJ164331619SH",
+                "vid": "1605036795274735619",
+                "taille": "N/A",
+                "couleur": "3.5Rose Gold Metal Box",
+                "prix": 0.64,
+                "poids": 38.0,
+                "stock": 239240,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2602220740301603400",
+        "nom": "Headset Wireless Bluetooth Earphones With RGB Lighting",
+        "prixBase": 3.02,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2026/02/22/07/71a97aaf-7cd6-4c6c-8175-1c3136e14ec1_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYP276483501AZ",
+                "vid": "2602220740301603700",
+                "taille": "N/A",
+                "couleur": "Khaki",
+                "prix": 3.02,
+                "poids": 370.0,
+                "stock": 38930,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.6
+            },
+            {
+                "sku": "CJYP276483502BY",
+                "vid": "2602220740301604000",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 3.02,
+                "poids": 370.0,
+                "stock": 38930,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.6
+            },
+            {
+                "sku": "CJYP276483503CX",
+                "vid": "2602220740301604300",
+                "taille": "N/A",
+                "couleur": "Orange Red",
+                "prix": 3.02,
+                "poids": 370.0,
+                "stock": 38930,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.6
+            },
+            {
+                "sku": "CJYP276483504DW",
+                "vid": "2602220740301604500",
+                "taille": "N/A",
+                "couleur": "Light Blue",
+                "prix": 3.02,
+                "poids": 370.0,
+                "stock": 38930,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.6
+            },
+            {
+                "sku": "CJYP276483505EV",
+                "vid": "2602220740301604800",
+                "taille": "N/A",
+                "couleur": "Light Green",
+                "prix": 3.02,
+                "poids": 370.0,
+                "stock": 38930,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.6
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "809DE672-5B33-457D-9F18-7B2D65F1CC25",
+        "nom": "Universal Mobile Phone Headset Headset Sports Metal Headset In-Ear Earphones Headset Explosion",
+        "prixBase": 1.61,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/15096384/3844774849_684793911.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJXFBXEJ00096-BLACK1",
+                "vid": "1574246000351522816",
+                "taille": "N/A",
+                "couleur": "Black1",
+                "prix": 1.61,
+                "poids": 30.0,
+                "stock": 63378,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJXFBXEJ00096-BLACK",
+                "vid": "75CC9550-92CE-4524-ACD0-8A1C90362E04",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 1.61,
+                "poids": 30.0,
+                "stock": 63378,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJXFBXEJ00096-ROSE GOLD",
+                "vid": "85480865-8D31-42D2-BA4C-CA6A9A2D6B99",
+                "taille": "N/A",
+                "couleur": "Rose gold",
+                "prix": 1.61,
+                "poids": 30.0,
+                "stock": 63378,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJXFBXEJ00096-LOCAL GOLD",
+                "vid": "F3320C2C-37A9-4B58-8E5E-19B3278E22B9",
+                "taille": "N/A",
+                "couleur": "Local gold",
+                "prix": 1.61,
+                "poids": 30.0,
+                "stock": 63378,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJXFBXEJ00096-SILVER",
+                "vid": "F3B3295C-0497-4147-A3C2-95734DAE323E",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 1.61,
+                "poids": 30.0,
+                "stock": 63378,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "D30A9C7D-1245-4862-879A-4C33C481A036",
+        "nom": "Mini Mobile Phone Computer Bluetooth Small Stereo",
+        "prixBase": 13.63,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20210118/3804031364537.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJXFBXYS00270-WHITE-USB",
+                "vid": "848F416F-FF8F-4786-A937-9D465D038832",
+                "taille": "USB",
+                "couleur": "White",
+                "prix": 13.63,
+                "poids": 580.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 12.28,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.71
+            },
+            {
+                "sku": "CJXFBXYS00270-BLACK-USB",
+                "vid": "E0688D08-5973-447A-B4FF-117EDC166778",
+                "taille": "USB",
+                "couleur": "Black",
+                "prix": 13.63,
+                "poids": 580.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 12.28,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.71
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1793906453162500096",
+        "nom": "Transparent Three-dimensional Pearl Bow Phone Case Phone Case",
+        "prixBase": 1.54,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/05/25/01/e97f2cd5-55c5-4b73-a2c8-4f583e8629c0.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT204448601AZ",
+                "vid": "1793906453242191872",
+                "taille": "IPhone11",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448602BY",
+                "vid": "1793906453305106432",
+                "taille": "IPhone11PROMAX",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448603CX",
+                "vid": "1793906453372215296",
+                "taille": "IPhone12",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448604DW",
+                "vid": "1793906453435129856",
+                "taille": "IPhone12PRO",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448605EV",
+                "vid": "1793906453502238720",
+                "taille": "IPhone12PROMAX",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448606FU",
+                "vid": "1793906453565153280",
+                "taille": "IPhone13",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448607GT",
+                "vid": "1793906453632262144",
+                "taille": "IPhone13PRO",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448608HS",
+                "vid": "1793906453695176704",
+                "taille": "IPhone13PROMAX",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448609IR",
+                "vid": "1793906453758091264",
+                "taille": "IPhone14",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448610JQ",
+                "vid": "1793906453825200128",
+                "taille": "IPhone14PRO",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448611KP",
+                "vid": "1793906453888114688",
+                "taille": "IPhone14PROMAX",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448612LO",
+                "vid": "1796431141516357632",
+                "taille": "IPhone15",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448613MN",
+                "vid": "1796431141591855104",
+                "taille": "IPhone15Pro",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            },
+            {
+                "sku": "CJJT204448614NM",
+                "vid": "1796431141671546880",
+                "taille": "IPhone15Pro Max",
+                "couleur": "Pink",
+                "prix": 1.54,
+                "poids": 50.0,
+                "stock": 171657,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "56953261-05BE-4F6F-BA3B-10FBC0F86D59",
+        "nom": "Car phone holder",
+        "prixBase": 0.99,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200520/1927803892093.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJSJSJ01251-BLUE",
+                "vid": "5878B03E-1369-4EE6-891F-9FD8723D0CB7",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 0.99,
+                "poids": 175.0,
+                "stock": 36556,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.7,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJSJSJSJ01251-BLACK",
+                "vid": "BD5E3158-2B6C-43D2-BD4F-F139249156A1",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 0.99,
+                "poids": 175.0,
+                "stock": 36556,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.7,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJSJSJSJ01251-RED",
+                "vid": "CACA84E7-E8D2-4406-A911-F94AB290CEBC",
+                "taille": "N/A",
+                "couleur": "Red",
+                "prix": 0.99,
+                "poids": 175.0,
+                "stock": 36556,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.7,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
