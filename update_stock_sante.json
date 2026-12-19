@@ -5879,15 +5879,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJHP3660502",
-                "vid": "2119927098421202945",
+                "sku": "CJHP36605020001",
+                "vid": "2119927098479923202",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Default",
                 "prix": 2.99,
-                "poids": 0.0,
-                "stock": 17682,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "poids": 45.0,
+                "stock": 17482,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.03,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -6035,7 +6035,7 @@
                 "couleur": "A",
                 "prix": 17.0,
                 "poids": 950.0,
-                "stock": 6,
+                "stock": 4,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
@@ -6301,6 +6301,270 @@
                 "stock": 24778,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119886414744514561",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/f46ac786-8e13-488e-978e-19f6647d7a31.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36476930001",
+                "vid": "2119886414824206337",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 179.0,
+                "stock": 12532,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119927100107440130",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/12/6a79ae8f-0d02-42db-9e0c-c7acf8ac8934.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36605070001",
+                "vid": "2119927100157771778",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 150.0,
+                "stock": 16706,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.81,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119878597048397826",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 8.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/02/83157cad-1a06-4930-8677-dfd7bbebe5d2.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36437250001",
+                "vid": "2119878597115506690",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 8.99,
+                "poids": 242.0,
+                "stock": 11492,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.55,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2112940902225526786",
+        "nom": "Tanning Oils & Self Tanners Anti-Tanning Serum",
+        "prixBase": 13.99,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17925408/a1fa7ed2-7519-47a7-b53e-cd8eac2c1d77.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJMB32989870001",
+                "vid": "2112940902418464769",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 13.99,
+                "poids": 84.0,
+                "stock": 118,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119789516712964097",
+        "nom": "Tanning Oils & Self Tanners,Moisturizing Tanning Gel,Outdoor Tanning Wheat Tan Moisturizing Bo",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/13/a2d07792-0508-4334-8fd9-59126a49a7f7.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST36032910001",
+                "vid": "2119789516813627393",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 155.0,
+                "stock": 11234,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.89,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1599344090599141376",
+        "nom": "Push Up Support Training Board Fitness Equipment",
+        "prixBase": 7.17,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/6396e4b5-68ac-4c2e-ae8f-5ab94648d519.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJM162865001AZ",
+                "vid": "1599344090687221760",
+                "taille": "N/A",
+                "couleur": "Black blue",
+                "prix": 7.17,
+                "poids": 1015.0,
+                "stock": 11077,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 19.53,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2109124065421242369",
+        "nom": "Split Ski Exercise Device Multifunction Fitness Equipment Balance Training",
+        "prixBase": 25.0,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/91426b16-c189-4ae3-b140-13be7d22b7ed.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJM324301601AZ",
+                "vid": "2109124065618374658",
+                "taille": "N/A",
+                "couleur": "26TKWINUKSkiing machine",
+                "prix": 25.0,
+                "poids": 3300.0,
+                "stock": 57,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "A63F6B60-2D52-4237-ABCE-7C66D24E3A31",
+        "nom": "Facial massage beauty instrument",
+        "prixBase": 1.36,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200314/560560415786.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJPFMB00665-BLUE",
+                "vid": "096EA1E0-3AAB-43F9-8003-7F52735A4AD5",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 1.36,
+                "poids": 80.0,
+                "stock": 48949,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJBJPFMB00665-PINK",
+                "vid": "1C514C60-7A2D-4A06-9B3C-4913863482B5",
+                "taille": "N/A",
+                "couleur": "Pink",
+                "prix": 1.36,
+                "poids": 80.0,
+                "stock": 48949,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJBJPFMB00665-WHITE",
+                "vid": "41FC9035-EA1E-452E-83D0-9737C5545C9F",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 1.36,
+                "poids": 80.0,
+                "stock": 48949,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJBJPFMB00665-RED",
+                "vid": "C109702D-BA21-42B8-9622-965323EE6733",
+                "taille": "N/A",
+                "couleur": "Red",
+                "prix": 1.36,
+                "poids": 80.0,
+                "stock": 48949,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2502190930361613100",
+        "nom": "Skin Beauty Blackening Cream",
+        "prixBase": 0.83,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2026/08/13/03/49c872ff-fd28-4cd7-97c2-c3704b66d2bf.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST229595901AZ",
+                "vid": "2502190930361613400",
+                "taille": "N/A",
+                "couleur": "100g",
+                "prix": 0.83,
+                "poids": 140.0,
+                "stock": 7104,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.66,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
