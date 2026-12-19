@@ -64245,8 +64245,8 @@
                 "stock": 36368,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.8,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.48
             },
             {
                 "sku": "CJNSSYLY02645-APRICOT",
@@ -64258,8 +64258,8 @@
                 "stock": 36368,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.8,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.48
             },
             {
                 "sku": "CJNSSYLY02645-BLACK",
@@ -64271,8 +64271,8 @@
                 "stock": 36368,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.8,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.48
             }
         ]
     },
@@ -66389,6 +66389,185 @@
                 "stock": 41222,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 13.28,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1785567069644263424",
+        "nom": "Printed Waist-controlled Lace-up Lady Dress",
+        "prixBase": 12.66,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/570da93a-2c72-4f3e-865f-87eaea897414.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY202534601AZ",
+                "vid": "1785567069719760896",
+                "taille": "Free Size",
+                "couleur": "Red",
+                "prix": 12.66,
+                "poids": 580.0,
+                "stock": 20906,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 12.54
+            },
+            {
+                "sku": "CJLY202534602BY",
+                "vid": "1785567070558621696",
+                "taille": "Free Size",
+                "couleur": "Black",
+                "prix": 12.66,
+                "poids": 580.0,
+                "stock": 20906,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 12.54
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1468790398364291072",
+        "nom": "Pure Color Sexy Lady Personality Hollow Long-sleeved Dress",
+        "prixBase": 4.91,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/d73dafcc-d7ee-411d-866d-d1326072d21c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY137572001AZ",
+                "vid": "1468790398452371456",
+                "taille": "S",
+                "couleur": "Orange",
+                "prix": 4.91,
+                "poids": 320.0,
+                "stock": 274590,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.12
+            },
+            {
+                "sku": "CJLY137572002BY",
+                "vid": "1468790398456565760",
+                "taille": "M",
+                "couleur": "Orange",
+                "prix": 4.91,
+                "poids": 330.0,
+                "stock": 274590,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.12
+            },
+            {
+                "sku": "CJLY137572003CX",
+                "vid": "1468790398456565761",
+                "taille": "L",
+                "couleur": "Orange",
+                "prix": 4.91,
+                "poids": 340.0,
+                "stock": 274590,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.12
+            },
+            {
+                "sku": "CJLY137572004DW",
+                "vid": "1468790398460760064",
+                "taille": "S",
+                "couleur": "Black",
+                "prix": 4.91,
+                "poids": 320.0,
+                "stock": 274590,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.12
+            },
+            {
+                "sku": "CJLY137572005EV",
+                "vid": "1468790398460760065",
+                "taille": "M",
+                "couleur": "Black",
+                "prix": 4.91,
+                "poids": 330.0,
+                "stock": 274590,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.12
+            },
+            {
+                "sku": "CJLY137572006FU",
+                "vid": "1468790398464954368",
+                "taille": "L",
+                "couleur": "Black",
+                "prix": 4.91,
+                "poids": 340.0,
+                "stock": 274590,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.12
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2409230304241624500",
+        "nom": "Ruffle Sleeve Dress Loose Slimming Dress Women",
+        "prixBase": 7.61,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/09/23/03/cbe15d56-71f2-470c-8271-860656c32ebf.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY214469301AZ",
+                "vid": "2409230304241624700",
+                "taille": "Free Size",
+                "couleur": "Pink",
+                "prix": 7.61,
+                "poids": 220.0,
+                "stock": 40668,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJLY214469302BY",
+                "vid": "2409230304241624800",
+                "taille": "Free Size",
+                "couleur": "Khaki",
+                "prix": 7.61,
+                "poids": 220.0,
+                "stock": 40668,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJLY214469303CX",
+                "vid": "2409230304241625000",
+                "taille": "Free Size",
+                "couleur": "Black",
+                "prix": 7.61,
+                "poids": 220.0,
+                "stock": 40668,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
