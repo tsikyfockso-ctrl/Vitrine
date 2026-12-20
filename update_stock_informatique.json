@@ -8616,7 +8616,7 @@
                 "poids": 400.0,
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.55,
+                "shippingCostFR": 9.57,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 9.12
             },
@@ -8655,7 +8655,7 @@
                 "poids": 360.0,
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.55,
+                "shippingCostFR": 9.06,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.82
             },
@@ -8694,7 +8694,7 @@
                 "poids": 360.0,
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.55,
+                "shippingCostFR": 9.06,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.82
             },
@@ -8734,8 +8734,8 @@
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.57,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.5
             },
             {
                 "sku": "CJJSPBBJ00123-GREY-13INCHES",
@@ -8916,8 +8916,8 @@
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.32,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.16
             },
             {
                 "sku": "CJJSPBBJ00123-MYSTERIOUS BLACK-12INCHES",
@@ -9007,8 +9007,8 @@
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.06,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.82
             },
             {
                 "sku": "CJJSPBBJ00123-BEAUTY FAN-12 INCHES",
@@ -9110,7 +9110,7 @@
                 "poids": 360.0,
                 "stock": 573577,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.55,
+                "shippingCostFR": 9.06,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 9.82
             }
@@ -9528,43 +9528,17 @@
         ],
         "variantes": [
             {
-                "sku": "CJXFBXMK00059-SOUND CARD",
-                "vid": "2C247E79-FC4C-468E-BE1E-4B778B4F0863",
+                "sku": "CJXFBXMK00059",
+                "vid": "CCF0038E-50E1-47AA-AE50-D03F4FC0ADA5",
                 "taille": "N/A",
-                "couleur": "Sound card",
+                "couleur": "N/A",
                 "prix": 4.11,
-                "poids": 260.0,
+                "poids": 0.0,
                 "stock": 35166,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.78,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.07
-            },
-            {
-                "sku": "CJXFBXMK00059-WHITE",
-                "vid": "46398148-CF4D-4093-A6EB-E4AA46723106",
-                "taille": "N/A",
-                "couleur": "White",
-                "prix": 4.11,
-                "poids": 260.0,
-                "stock": 35166,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.78,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.07
-            },
-            {
-                "sku": "CJXFBXMK00059-SILVER",
-                "vid": "4C6AA083-0573-4773-AF13-09B86DA7D6B0",
-                "taille": "N/A",
-                "couleur": "Silver",
-                "prix": 4.11,
-                "poids": 260.0,
-                "stock": 35166,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.78,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.07
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     },
@@ -9704,7 +9678,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 8.07,
                 "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.54
+                "shippingCostUS": 8.01
             },
             {
                 "sku": "CJYX125680305EV",
@@ -12564,6 +12538,109 @@
                 "shippingCostFR": 5.22,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2511260156161622600",
+        "nom": "High-speed Hub For Docking Stations",
+        "prixBase": 1.26,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/11/26/01/5de38ee8-3f94-4b27-9894-c11973cc18f6.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT262091301AZ",
+                "vid": "2511260156161622900",
+                "taille": "30cm",
+                "couleur": "USB 2.0",
+                "prix": 1.26,
+                "poids": 80.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJJT262091302BY",
+                "vid": "2511260156161623000",
+                "taille": "60cm",
+                "couleur": "USB 2.0",
+                "prix": 1.26,
+                "poids": 100.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJJT262091303CX",
+                "vid": "2511260156161623200",
+                "taille": "1.2m",
+                "couleur": "USB 2.0",
+                "prix": 1.26,
+                "poids": 120.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJJT262091306FU",
+                "vid": "2511260156161623400",
+                "taille": "30cm",
+                "couleur": "USB 3.0",
+                "prix": 1.26,
+                "poids": 80.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJJT262091308HS",
+                "vid": "2511260156161623600",
+                "taille": "1.2m",
+                "couleur": "USB 3.0",
+                "prix": 1.26,
+                "poids": 120.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJJT262091309IR",
+                "vid": "2511260156161623700",
+                "taille": "50cm",
+                "couleur": "USB 3.0",
+                "prix": 1.26,
+                "poids": 90.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
+            },
+            {
+                "sku": "CJJT262091310JQ",
+                "vid": "2511260156161623900",
+                "taille": "1.5m",
+                "couleur": "USB 3.0",
+                "prix": 1.26,
+                "poids": 140.0,
+                "stock": 52540,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.6,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.49
             }
         ]
     }
