@@ -24542,8 +24542,8 @@
                 "stock": 26280,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 14.49,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 16.95
             },
             {
                 "sku": "CJJT163497802BY",
@@ -24555,8 +24555,8 @@
                 "stock": 26280,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 14.49,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 16.95
             }
         ]
     },
@@ -24660,12 +24660,51 @@
         ],
         "variantes": [
             {
-                "sku": "CJFU2598713",
-                "vid": "1990503258286891010",
+                "sku": "CJFU25987130002",
+                "vid": "1990503258806984706",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Corner sofa",
                 "prix": 82.18,
-                "poids": 0.0,
+                "poids": 5625.0,
+                "stock": 459,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25987130004",
+                "vid": "1990503259129946114",
+                "taille": "N/A",
+                "couleur": "2x corner + middle seat",
+                "prix": 82.18,
+                "poids": 14560.0,
+                "stock": 459,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25987130006",
+                "vid": "1990503259524210689",
+                "taille": "N/A",
+                "couleur": "2x Middle sofa",
+                "prix": 82.18,
+                "poids": 8233.0,
+                "stock": 459,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25987130007",
+                "vid": "1990503259712954369",
+                "taille": "N/A",
+                "couleur": "Table",
+                "prix": 82.18,
+                "poids": 3062.0,
                 "stock": 459,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
@@ -25676,7 +25715,7 @@
                 "poids": 656.0,
                 "stock": 381736,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 6.63,
+                "shippingCostFR": 13.23,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 6.88
             }
@@ -28188,17 +28227,82 @@
         ],
         "variantes": [
             {
-                "sku": "CJJZSNSN01708",
-                "vid": "44CC483E-E4B3-48C3-975C-3B2BA2DA1F95",
-                "taille": "N/A",
-                "couleur": "N/A",
+                "sku": "CJJZSNSN01708-BLACK-80W-WHITE LIGHT",
+                "vid": "0AFB6011-71AA-4305-84FD-F4D50733B630",
+                "taille": "White light",
+                "couleur": "Black",
                 "prix": 4.12,
-                "poids": 0.0,
+                "poids": 230.0,
                 "stock": 120000,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.54
+            },
+            {
+                "sku": "CJJZSNSN01708-BLACK-40W-WHITE LIGHT",
+                "vid": "2A58FF09-0DDD-44E7-B3B9-E7AE5E9FC9E2",
+                "taille": "White light",
+                "couleur": "Black",
+                "prix": 4.12,
+                "poids": 230.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.54
+            },
+            {
+                "sku": "CJJZSNSN01708-BLACK-40W-WARM LIGHT",
+                "vid": "4DF49F08-A938-4A98-8E0C-1D248A174BB5",
+                "taille": "Warm light",
+                "couleur": "Black",
+                "prix": 4.12,
+                "poids": 230.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.54
+            },
+            {
+                "sku": "CJJZSNSN01708-BLACK-80W-WARM LIGHT",
+                "vid": "64A89ABD-A270-441E-90B7-881FD104FECD",
+                "taille": "Warm light",
+                "couleur": "Black",
+                "prix": 4.12,
+                "poids": 230.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.54
+            },
+            {
+                "sku": "CJJZSNSN01708-BLACK-60W-WARM LIGHT",
+                "vid": "965956C5-29AB-4A50-8601-6CA570C57D5D",
+                "taille": "Warm light",
+                "couleur": "Black",
+                "prix": 4.12,
+                "poids": 230.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.54
+            },
+            {
+                "sku": "CJJZSNSN01708-BLACK-60W-WHITE LIGHT",
+                "vid": "B0F2F21E-8DEC-465B-9C8B-B618979D2675",
+                "taille": "White light",
+                "couleur": "Black",
+                "prix": 4.12,
+                "poids": 230.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.54
             }
         ]
     },
@@ -29634,8 +29738,8 @@
                 "stock": 124067,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.43,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket FJTY Eub Special Line",
+                "shippingCostUS": 8.93
             },
             {
                 "sku": "CJJT124564202BY",
@@ -29647,8 +29751,8 @@
                 "stock": 124067,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.43,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket FJTY Eub Special Line",
+                "shippingCostUS": 8.93
             },
             {
                 "sku": "CJJT124564203CX",
@@ -29660,8 +29764,8 @@
                 "stock": 124067,
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 5.57,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket FJTY Eub Special Line",
+                "shippingCostUS": 8.93
             },
             {
                 "sku": "CJJT124564204DW",
@@ -29672,9 +29776,9 @@
                 "poids": 170.0,
                 "stock": 124067,
                 "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 6.43,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket FJTY Eub Special Line",
+                "shippingCostUS": 8.93
             }
         ]
     },
@@ -31609,7 +31713,7 @@
                 "poids": 24020.0,
                 "stock": 93095,
                 "shippingMethodFR": "CJPacket Ordinary E",
-                "shippingCostFR": 163.56,
+                "shippingCostFR": 446.76,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             },
@@ -31661,7 +31765,7 @@
                 "poids": 16020.0,
                 "stock": 93095,
                 "shippingMethodFR": "CJPacket Ordinary E",
-                "shippingCostFR": 163.56,
+                "shippingCostFR": 187.2,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -31930,6 +32034,933 @@
                 "prix": 78.96,
                 "poids": 0.0,
                 "stock": 42,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1990459163606822914",
+        "nom": "Garden Furniture Cover, 8 Eyelets, 125x Rectangular",
+        "prixBase": 19.27,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17633376/6a733d2e-8a85-4cf5-a2fc-a401715a232e.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU25971420003",
+                "vid": "1990459164202414082",
+                "taille": "N/A",
+                "couleur": "180 x 135 x 80 cm",
+                "prix": 19.27,
+                "poids": 445.0,
+                "stock": 510,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25971420006",
+                "vid": "1990459164500209665",
+                "taille": "N/A",
+                "couleur": "213 x 132 x 75 cm",
+                "prix": 19.27,
+                "poids": 463.0,
+                "stock": 510,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25971420007",
+                "vid": "1990459164567318529",
+                "taille": "N/A",
+                "couleur": "227 x 152 x 65 cm",
+                "prix": 19.27,
+                "poids": 490.0,
+                "stock": 510,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25971420010",
+                "vid": "1990459164848336897",
+                "taille": "N/A",
+                "couleur": "240 x 180 x 80 cm",
+                "prix": 19.27,
+                "poids": 599.0,
+                "stock": 510,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25971420015",
+                "vid": "1990459165477482497",
+                "taille": "N/A",
+                "couleur": "300 x 300 x 75 cm",
+                "prix": 19.27,
+                "poids": 1007.0,
+                "stock": 510,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25971420018",
+                "vid": "1990459165850775554",
+                "taille": "N/A",
+                "couleur": "325 x 205 x 90 cm",
+                "prix": 19.27,
+                "poids": 853.0,
+                "stock": 510,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2089261321489784834",
+        "nom": "7-Piece Outdoor Patio Furniture Set, All-Weather Wicker Rattan Sectional Sofa With Thick Cushions & Glass Table, Modular Patio Conversation Furniture For Backyard, Poolside & Garden -Brown-Blue",
+        "prixBase": 355.0,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/eda5a73a-ec2a-49cd-9bf2-d092d01be125.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU306882201AZ",
+                "vid": "2089261321703694337",
+                "taille": "N/A",
+                "couleur": "Brown",
+                "prix": 355.0,
+                "poids": 34500.0,
+                "stock": 100,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1567029882109046784",
+        "nom": "Home Decor Glass Frog Ornament Shape",
+        "prixBase": 1.92,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/28069aeb-8015-4c51-bcb6-7f5f4ed82527.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT155735101AZ",
+                "vid": "1567029882197127168",
+                "taille": "N/A",
+                "couleur": "Crown frog",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            },
+            {
+                "sku": "CJJT155735102BY",
+                "vid": "1567029882197127169",
+                "taille": "N/A",
+                "couleur": "Frog blowing the cornet",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            },
+            {
+                "sku": "CJJT155735103CX",
+                "vid": "1567029882201321472",
+                "taille": "N/A",
+                "couleur": "The frog plays the saxophone",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            },
+            {
+                "sku": "CJJT155735104DW",
+                "vid": "1567029882201321473",
+                "taille": "N/A",
+                "couleur": "Frog playing drums",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            },
+            {
+                "sku": "CJJT155735105EV",
+                "vid": "1567029882201321474",
+                "taille": "N/A",
+                "couleur": "Frog playing the lute",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            },
+            {
+                "sku": "CJJT155735106FU",
+                "vid": "1567029882205515776",
+                "taille": "N/A",
+                "couleur": "Frog gourd silk",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            },
+            {
+                "sku": "CJJT155735107GT",
+                "vid": "1567029882205515777",
+                "taille": "N/A",
+                "couleur": "Frog accordion",
+                "prix": 1.92,
+                "poids": 140.0,
+                "stock": 91048,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1470664236190535680",
+        "nom": "Home Decor Green Plant Canvas Painting",
+        "prixBase": 0.48,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/4dcb98fa-dda0-4401-9f9f-e9a5b2eff25e.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT137995501AZ",
+                "vid": "1470664236253450240",
+                "taille": "10x15cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 120.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995502BY",
+                "vid": "1470664236257644544",
+                "taille": "15x20cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 130.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995503CX",
+                "vid": "1470664236257644545",
+                "taille": "30x40cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 170.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995504DW",
+                "vid": "1470664236257644546",
+                "taille": "30x45cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 170.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995505EV",
+                "vid": "1470664236261838848",
+                "taille": "40x50cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 270.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995506FU",
+                "vid": "1470664236261838849",
+                "taille": "40x60cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 280.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995507GT",
+                "vid": "1470664236261838850",
+                "taille": "50x70cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 280.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995508HS",
+                "vid": "1470664236266033152",
+                "taille": "50x75cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 290.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995509IR",
+                "vid": "1470664236266033153",
+                "taille": "60x80cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 370.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995510JQ",
+                "vid": "1470664236266033154",
+                "taille": "60x90cm",
+                "couleur": "A",
+                "prix": 0.48,
+                "poids": 420.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995511KP",
+                "vid": "1470664236270227456",
+                "taille": "10x15cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 120.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995512LO",
+                "vid": "1470664236270227457",
+                "taille": "15x20cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 130.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995513MN",
+                "vid": "1470664236270227458",
+                "taille": "30x40cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 170.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
+            },
+            {
+                "sku": "CJJT137995514NM",
+                "vid": "1470664236274421760",
+                "taille": "30x45cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 170.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995515OL",
+                "vid": "1470664236274421761",
+                "taille": "40x50cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 78.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995516PK",
+                "vid": "1470664236274421762",
+                "taille": "40x60cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 280.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995517QJ",
+                "vid": "1470664236278616064",
+                "taille": "50x70cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 280.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995518RI",
+                "vid": "1470664236278616065",
+                "taille": "50x75cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 290.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            },
+            {
+                "sku": "CJJT137995519SH",
+                "vid": "1470664236282810368",
+                "taille": "60x80cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 370.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995520TG",
+                "vid": "1470664236282810369",
+                "taille": "60x90cm",
+                "couleur": "B",
+                "prix": 0.48,
+                "poids": 420.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.84
+            },
+            {
+                "sku": "CJJT137995521UF",
+                "vid": "1470664236282810370",
+                "taille": "10x15cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 120.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995522VE",
+                "vid": "1470664236287004672",
+                "taille": "15x20cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 130.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995523WD",
+                "vid": "1470664236287004673",
+                "taille": "30x40cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 170.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995524XC",
+                "vid": "1470664236287004674",
+                "taille": "30x45cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 170.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995525YB",
+                "vid": "1470664236291198976",
+                "taille": "40x50cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 79.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.46
+            },
+            {
+                "sku": "CJJT137995526ZA",
+                "vid": "1470664236291198977",
+                "taille": "40x60cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 280.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995527AZ",
+                "vid": "1470664236291198978",
+                "taille": "50x70cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 280.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.43
+            },
+            {
+                "sku": "CJJT137995528BY",
+                "vid": "1470664236295393280",
+                "taille": "50x75cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 290.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            },
+            {
+                "sku": "CJJT137995529CX",
+                "vid": "1470664236295393281",
+                "taille": "60x80cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 370.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.99
+            },
+            {
+                "sku": "CJJT137995530DW",
+                "vid": "1470664236295393282",
+                "taille": "60x90cm",
+                "couleur": "C",
+                "prix": 0.48,
+                "poids": 420.0,
+                "stock": 1351209,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.99
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1386684105277706240",
+        "nom": "Removable And Washable Linen Cushions, Tatami Mats, Thickened Futon Floors, Piers, Coffee Tables, Balcony Windows, Fabric Cushions",
+        "prixBase": 4.65,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1619445984813.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT110083601AZ",
+                "vid": "1386684106863153152",
+                "taille": "N/A",
+                "couleur": "Beige",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            },
+            {
+                "sku": "CJJT110083602BY",
+                "vid": "1386684106871541760",
+                "taille": "N/A",
+                "couleur": "Gray",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            },
+            {
+                "sku": "CJJT110083603CX",
+                "vid": "1386684106879930368",
+                "taille": "N/A",
+                "couleur": "Khaki",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            },
+            {
+                "sku": "CJJT110083604DW",
+                "vid": "1386684106888318976",
+                "taille": "N/A",
+                "couleur": "Brown",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            },
+            {
+                "sku": "CJJT110083605EV",
+                "vid": "1386684106896707584",
+                "taille": "N/A",
+                "couleur": "Light Green",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            },
+            {
+                "sku": "CJJT110083606FU",
+                "vid": "1386684106905096192",
+                "taille": "N/A",
+                "couleur": "Orange",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            },
+            {
+                "sku": "CJJT110083607GT",
+                "vid": "1386684106913484800",
+                "taille": "N/A",
+                "couleur": "Light Blue",
+                "prix": 4.65,
+                "poids": 750.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "CJPacket Eub",
+                "shippingCostUS": 19.53
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1990479178750418945",
+        "nom": "3-piece bistro set with cushions, poly rattan",
+        "prixBase": 103.86,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17633376/363b5ae2-4a82-4ce2-adcb-005e3ce1070e.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU25978490001",
+                "vid": "1990479179174043650",
+                "taille": "1",
+                "couleur": "Black and cream",
+                "prix": 103.86,
+                "poids": 11703.0,
+                "stock": 262,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25978490002",
+                "vid": "1990479179257929730",
+                "taille": "1",
+                "couleur": "Gray",
+                "prix": 103.86,
+                "poids": 11975.0,
+                "stock": 262,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25978490003",
+                "vid": "1990479179375370242",
+                "taille": "1",
+                "couleur": "Black and cream",
+                "prix": 103.86,
+                "poids": 9662.0,
+                "stock": 262,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2409040331081613900",
+        "nom": "Simulation Bougainvillea Home Decoration",
+        "prixBase": 0.48,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/4b72a48d-ca1c-45b9-a744-a43e0e3813c9.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD212764801AZ",
+                "vid": "2409040331081614100",
+                "taille": "N/A",
+                "couleur": "Small Single Purplish Red",
+                "prix": 0.48,
+                "poids": 43.0,
+                "stock": 70469,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.63
+            },
+            {
+                "sku": "CJYD212764802BY",
+                "vid": "2409040331081614300",
+                "taille": "N/A",
+                "couleur": "Small Single Light Pink",
+                "prix": 0.48,
+                "poids": 43.0,
+                "stock": 70469,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.63
+            },
+            {
+                "sku": "CJYD212764803CX",
+                "vid": "2409040331081614500",
+                "taille": "N/A",
+                "couleur": "Small A Red Single One",
+                "prix": 0.48,
+                "poids": 43.0,
+                "stock": 70469,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.63
+            },
+            {
+                "sku": "CJYD212764804DW",
+                "vid": "2409040331081614600",
+                "taille": "N/A",
+                "couleur": "Small Single Purple",
+                "prix": 0.48,
+                "poids": 43.0,
+                "stock": 70469,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.63
+            },
+            {
+                "sku": "CJYD212764805EV",
+                "vid": "2409040331081614800",
+                "taille": "N/A",
+                "couleur": "Small Single Rose Red",
+                "prix": 0.48,
+                "poids": 43.0,
+                "stock": 70469,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.63
+            },
+            {
+                "sku": "CJYD212764806FU",
+                "vid": "2409040331081614900",
+                "taille": "N/A",
+                "couleur": "Small Single White",
+                "prix": 0.48,
+                "poids": 43.0,
+                "stock": 70469,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.63
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1990444068667437058",
+        "nom": "bedside tables, 2 pieces, with 2 drawers and",
+        "prixBase": 31.34,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17633376/b7d022bb-b60b-45f4-84dc-9320cb715b2c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU25965520001",
+                "vid": "1990444068843597825",
+                "taille": "2",
+                "couleur": "White and grey",
+                "prix": 31.34,
+                "poids": 3856.0,
+                "stock": 141,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJFU25965520003",
+                "vid": "1990444069007175682",
+                "taille": "1",
+                "couleur": "White and grey",
+                "prix": 31.34,
+                "poids": 1837.0,
+                "stock": 141,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2122974503057924097",
+        "nom": "Stackable Adirondack Chairs Outdoor  Patio Furniture -Excluding side tables",
+        "prixBase": 132.22,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/doba-import/4ac2fc166ec848b293d068d920d43620.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJFU37145340001",
+                "vid": "2122974503351525378",
+                "taille": "N/A",
+                "couleur": "Natural",
+                "prix": 132.22,
+                "poids": 16103.0,
+                "stock": 100,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
