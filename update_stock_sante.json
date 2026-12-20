@@ -6079,28 +6079,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJJM107380901AZ",
-                "vid": "1380823048986431488",
+                "sku": "CJJM1073809",
+                "vid": "1380823047463899136",
                 "taille": "N/A",
-                "couleur": "A",
+                "couleur": "N/A",
                 "prix": 1.17,
-                "poids": 300.0,
+                "poids": 0.0,
                 "stock": 49778,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.3,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
-            },
-            {
-                "sku": "CJJM107380902BY",
-                "vid": "2504151119501613600",
-                "taille": "N/A",
-                "couleur": "Pink",
-                "prix": 1.17,
-                "poids": 300.0,
-                "stock": 49778,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.3,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -7315,15 +7302,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJZN234853701AZ",
-                "vid": "2504080506151609500",
+                "sku": "CJZN2348537",
+                "vid": "2504080506151609300",
                 "taille": "N/A",
-                "couleur": "1PC",
+                "couleur": "N/A",
                 "prix": 1.76,
-                "poids": 50.0,
+                "poids": 0.0,
                 "stock": 7323,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 5.25,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -7595,6 +7582,234 @@
                 "shippingCostFR": 4.88,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 5.32
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119920085635559426",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/14/c94f7f16-b241-4c84-868a-797e2e131ae3.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36586140001",
+                "vid": "2119920085698473986",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 205.0,
+                "stock": 16310,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.08,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119915309250244610",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/17/b70d51e4-aa36-4c2c-86b6-c3cc93e5d276.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST3657266",
+                "vid": "2119915309250244610",
+                "taille": "N/A",
+                "couleur": "N/A",
+                "prix": 3.99,
+                "poids": 0.0,
+                "stock": 10504,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119794555353088001",
+        "nom": "Tanning Oils & Self Tanners,Black Care Gel,Natural Color Development Brightening Easy To",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/20/17ea5504-0199-473e-909d-aa8adc9bd8a7.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST36053820001",
+                "vid": "2119794555432779777",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 70.0,
+                "stock": 10498,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.84
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1697456903963545600",
+        "nom": "Detachable Massage Lazy Fitness Fat Burning Equipment",
+        "prixBase": 14.59,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/dc37f3ce-c7b3-49ab-95bd-90f14c8a8ded.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD183580801AZ",
+                "vid": "1697456904047431680",
+                "taille": "Purple",
+                "couleur": "16 Sections",
+                "prix": 14.59,
+                "poids": 1290.0,
+                "stock": 76231,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 21.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 26.06
+            },
+            {
+                "sku": "CJYD183580802BY",
+                "vid": "1697456904101957632",
+                "taille": "Purple",
+                "couleur": "Section 18",
+                "prix": 14.59,
+                "poids": 1487.0,
+                "stock": 76231,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 21.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 26.06
+            },
+            {
+                "sku": "CJYD183580804DW",
+                "vid": "1697534243632590848",
+                "taille": "Pink",
+                "couleur": "16 Sections",
+                "prix": 14.59,
+                "poids": 1290.0,
+                "stock": 76231,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 21.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 26.06
+            },
+            {
+                "sku": "CJYD183580803CX",
+                "vid": "1697534243653562368",
+                "taille": "Blue",
+                "couleur": "16 Sections",
+                "prix": 14.59,
+                "poids": 1290.0,
+                "stock": 76231,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 21.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 26.06
+            },
+            {
+                "sku": "CJYD183580805EV",
+                "vid": "1697534243678728192",
+                "taille": "Pink",
+                "couleur": "Section 18",
+                "prix": 14.59,
+                "poids": 1487.0,
+                "stock": 76231,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 21.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 26.06
+            },
+            {
+                "sku": "CJYD183580806FU",
+                "vid": "1697534243699699712",
+                "taille": "Blue",
+                "couleur": "Section 18",
+                "prix": 14.59,
+                "poids": 1487.0,
+                "stock": 76231,
+                "shippingMethodFR": "CJPacket Sensitive",
+                "shippingCostFR": 21.51,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 26.06
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "EA6DD394-C33B-422A-8993-0F9ED100CBE8",
+        "nom": "Beauty Glazed Eyeshadow Palette",
+        "prixBase": 3.45,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200121/507146353665.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJHZYY00183-63COLORS",
+                "vid": "BF70C95F-6C13-4189-8960-259F9BD968DB",
+                "taille": "N/A",
+                "couleur": "63colors",
+                "prix": 3.45,
+                "poids": 500.0,
+                "stock": 11384,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 11.14,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "4E8E2999-1437-4988-8150-4D1DC360B08D",
+        "nom": "Eye bags beauty equipment",
+        "prixBase": 10.0,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200805/2538056725396.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJMRPF00592-WHITE",
+                "vid": "4B2D485B-836B-45FE-84D2-38507414C7D3",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 10.0,
+                "poids": 180.0,
+                "stock": 28174,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.78,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJMRPF00592-PINK",
+                "vid": "F5C48C62-C04C-42F1-A42F-9FB6D72259B6",
+                "taille": "N/A",
+                "couleur": "Pink",
+                "prix": 10.0,
+                "poids": 180.0,
+                "stock": 28174,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.78,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
