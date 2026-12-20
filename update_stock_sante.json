@@ -5904,15 +5904,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJLX2164535",
-                "vid": "2410190412081612900",
+                "sku": "CJLX216453501AZ",
+                "vid": "2410190412081613100",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "1pcs",
                 "prix": 1.74,
-                "poids": 0.0,
+                "poids": 58.0,
                 "stock": 10781,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.34,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -7659,15 +7659,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJST3605382",
-                "vid": "2119794555353088001",
+                "sku": "CJST36053820001",
+                "vid": "2119794555432779777",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Default",
                 "prix": 3.99,
-                "poids": 0.0,
+                "poids": 70.0,
                 "stock": 10498,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.6,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -7862,15 +7862,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJHP3643972",
-                "vid": "2119879084344266754",
+                "sku": "CJHP36439720001",
+                "vid": "2119879084436541442",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Default",
                 "prix": 8.99,
-                "poids": 0.0,
+                "poids": 18.0,
                 "stock": 17944,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.7,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -7887,15 +7887,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJMB3645630",
-                "vid": "2119882263411159042",
+                "sku": "CJMB36456300001",
+                "vid": "2119882263482462210",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Default",
                 "prix": 2.99,
-                "poids": 0.0,
+                "poids": 13.0,
                 "stock": 11996,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 3.73,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -8091,6 +8091,186 @@
                 "shippingCostFR": 22.61,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 25.23
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2510090717571603000",
+        "nom": "Abdominal Wheel Household Automatic Rebound Fitness Equipment",
+        "prixBase": 6.55,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/10/09/07/e7e43a3a-fbb5-4bf5-90a1-7e05861f76f8_fine.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD255326801AZ",
+                "vid": "2510090717571603200",
+                "taille": "N/A",
+                "couleur": "Knee Board A2 Macarons Pink",
+                "prix": 6.55,
+                "poids": 1430.0,
+                "stock": 13931,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 24.03,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJYD255326802BY",
+                "vid": "2510090717571603300",
+                "taille": "N/A",
+                "couleur": "Knee Board A2 Macarons Green",
+                "prix": 6.55,
+                "poids": 1430.0,
+                "stock": 13931,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 24.03,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "05ED132F-E7E7-4DA1-BA72-42422647E31A",
+        "nom": "Beauty Glazed Eyeshadow Palette",
+        "prixBase": 2.53,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/2051/7937336965395.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJHZYY00161-G",
+                "vid": "0B35BFA4-FC2A-477A-A46E-9A12EA339B8E",
+                "taille": "N/A",
+                "couleur": "G",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-A",
+                "vid": "1929F131-516D-43A5-9A27-A49E24D65AC0",
+                "taille": "N/A",
+                "couleur": "A",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-I",
+                "vid": "1C3D8685-0A6A-4E58-950F-C70D58AC16B9",
+                "taille": "N/A",
+                "couleur": "I",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-F",
+                "vid": "2064109E-D2E1-457F-8B76-A827F94B5023",
+                "taille": "N/A",
+                "couleur": "F",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-J",
+                "vid": "45E04A76-94F0-4AC8-BFF8-D58DB45F8503",
+                "taille": "N/A",
+                "couleur": "J",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-C",
+                "vid": "8B314982-3A0D-4D15-BCD7-01F052AD923F",
+                "taille": "N/A",
+                "couleur": "C",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-H",
+                "vid": "B7FEDBF9-3E35-4CEC-936D-52A47C3E7D3A",
+                "taille": "N/A",
+                "couleur": "H",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-E",
+                "vid": "BA57DD20-7945-42FB-9108-46988A2038DA",
+                "taille": "N/A",
+                "couleur": "E",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-D",
+                "vid": "EBD1DA0B-CB9C-41FC-89F0-80523A3D4623",
+                "taille": "N/A",
+                "couleur": "D",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBJHZYY00161-B",
+                "vid": "EF12EF2B-A315-496A-BB3C-E2342FA10018",
+                "taille": "N/A",
+                "couleur": "B",
+                "prix": 2.53,
+                "poids": 80.0,
+                "stock": 124967,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.75,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
