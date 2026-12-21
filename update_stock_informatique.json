@@ -9691,7 +9691,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 8.07,
                 "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.54
+                "shippingCostUS": 8.01
             },
             {
                 "sku": "CJYX125680304DW",
@@ -9728,7 +9728,7 @@
                 "poids": 230.0,
                 "stock": 159209,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 8.07,
+                "shippingCostFR": 7.37,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 7.54
             }
@@ -10333,17 +10333,30 @@
         ],
         "variantes": [
             {
-                "sku": "CJYD2142257",
-                "vid": "2409200401151601300",
+                "sku": "CJYD214225701AZ",
+                "vid": "2409200401151601500",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Gray",
                 "prix": 4.36,
-                "poids": 0.0,
+                "poids": 101.0,
                 "stock": 24390,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.66
+            },
+            {
+                "sku": "CJYD214225702BY",
+                "vid": "2409200401151601700",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 4.36,
+                "poids": 101.0,
+                "stock": 24390,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.66
             }
         ]
     },
@@ -10575,7 +10588,7 @@
                 "shippingMethodFR": "CJPacket Ordinary E",
                 "shippingCostFR": 176.7,
                 "shippingMethodUS": "CJPacket Sea",
-                "shippingCostUS": 144.84
+                "shippingCostUS": 126.73
             },
             {
                 "sku": "CJJT159055308HS",
@@ -13080,6 +13093,94 @@
                 "shippingCostFR": 18.3,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 21.64
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2013826861712912386",
+        "nom": "Computer Desk-Not Supported Non-defective Remorse Returns",
+        "prixBase": 215.26,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17689536/ddf90bb6-7b06-4a42-ad97-22c61d3d31a6.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBG27372690001",
+                "vid": "2013826861813575682",
+                "taille": "N/A",
+                "couleur": "Defaulttitle",
+                "prix": 215.26,
+                "poids": 22503.0,
+                "stock": 230,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1604668941895479296",
+        "nom": "Double-sided Tempered Glass Desktop Computer Main Case",
+        "prixBase": 13.34,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/49492f1e-0867-445a-8445-e873139425c9.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBG164229901AZ",
+                "vid": "1604668941979365376",
+                "taille": "N/A",
+                "couleur": "Dawn1",
+                "prix": 13.34,
+                "poids": 5550.0,
+                "stock": 26725,
+                "shippingMethodFR": "YunExpress Sensitive",
+                "shippingCostFR": 85.22,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJBG164229902BY",
+                "vid": "1604668941983559680",
+                "taille": "N/A",
+                "couleur": "Dawn2",
+                "prix": 13.34,
+                "poids": 5550.0,
+                "stock": 26725,
+                "shippingMethodFR": "YunExpress Sensitive",
+                "shippingCostFR": 85.22,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "F56CE07E-A5F8-44A6-A4B8-483345E1CAA1",
+        "nom": "HDMI two-way two in one out switch",
+        "prixBase": 5.24,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200507/242540786513.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSWLWL00024-BLACK",
+                "vid": "A2746A80-6E0C-432F-A8A3-0FB52AE7D83B",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 5.24,
+                "poids": 60.0,
+                "stock": 14781,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.22,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
