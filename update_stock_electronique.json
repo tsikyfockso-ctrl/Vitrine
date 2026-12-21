@@ -133511,8 +133511,8 @@
                 "stock": 85485,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 4.88,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.49
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.32
             },
             {
                 "sku": "CJSJ284381603CX",
@@ -133549,7 +133549,7 @@
                 "poids": 80.0,
                 "stock": 85485,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 4.88,
+                "shippingCostFR": 5.49,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.49
             },
@@ -133601,7 +133601,7 @@
                 "poids": 80.0,
                 "stock": 85485,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 4.88,
+                "shippingCostFR": 5.49,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.49
             },
@@ -145172,8 +145172,8 @@
                 "stock": 12665,
                 "shippingMethodFR": "YunExpress Sensitive",
                 "shippingCostFR": 64.89,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 78.64
             },
             {
                 "sku": "CJSJ358511603CX",
@@ -145185,8 +145185,8 @@
                 "stock": 12665,
                 "shippingMethodFR": "YunExpress Sensitive",
                 "shippingCostFR": 64.89,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 78.64
             }
         ]
     },
@@ -145238,6 +145238,147 @@
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.84
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1387639120586739712",
+        "nom": "Compatible with Apple , Multi-function Wireless Charger Mobile Phone Smart Watch Headset Phone Fast Charging Dock Bracket Table Lamp",
+        "prixBase": 14.48,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1619673491468.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ110558601AZ",
+                "vid": "1387639121882779648",
+                "taille": "Apple",
+                "couleur": "Black",
+                "prix": 14.48,
+                "poids": 290.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 8.46,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            },
+            {
+                "sku": "CJSJ110558602BY",
+                "vid": "1387639121891168256",
+                "taille": "Samsung",
+                "couleur": "Black",
+                "prix": 14.48,
+                "poids": 290.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 8.46,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            },
+            {
+                "sku": "CJSJ110558603CX",
+                "vid": "1387639121899556864",
+                "taille": "Original line version",
+                "couleur": "Black",
+                "prix": 14.48,
+                "poids": 290.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 8.46,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            },
+            {
+                "sku": "CJSJ110558604DW",
+                "vid": "1387639121907945472",
+                "taille": "Apple",
+                "couleur": "White",
+                "prix": 14.48,
+                "poids": 290.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 8.46,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            },
+            {
+                "sku": "CJSJ110558605EV",
+                "vid": "1387639121912139776",
+                "taille": "Samsung",
+                "couleur": "White",
+                "prix": 14.48,
+                "poids": 290.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 8.46,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            },
+            {
+                "sku": "CJSJ110558606FU",
+                "vid": "1387639121920528384",
+                "taille": "Original line version",
+                "couleur": "White",
+                "prix": 14.48,
+                "poids": 290.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 8.46,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 8.6
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2407180125021617900",
+        "nom": "Monitor Speaker Bluetooth Computer Audio HIFI TV Audio Super Cool Light",
+        "prixBase": 59.19,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/08/01/10/e436e49b-4824-48ab-853b-34d327b2d18d.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD208661301AZ",
+                "vid": "2407180125021618100",
+                "taille": "UK",
+                "couleur": "Black",
+                "prix": 59.19,
+                "poids": 4820.0,
+                "stock": 37578,
+                "shippingMethodFR": "YunExpress Sensitive",
+                "shippingCostFR": 74.62,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJYD208661302BY",
+                "vid": "2408011041521628300",
+                "taille": "EU",
+                "couleur": "Black",
+                "prix": 59.19,
+                "poids": 4820.0,
+                "stock": 37578,
+                "shippingMethodFR": "YunExpress Sensitive",
+                "shippingCostFR": 74.62,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJYD208661303CX",
+                "vid": "2408011041521628400",
+                "taille": "US",
+                "couleur": "Black",
+                "prix": 59.19,
+                "poids": 4820.0,
+                "stock": 37578,
+                "shippingMethodFR": "YunExpress Sensitive",
+                "shippingCostFR": 74.62,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
