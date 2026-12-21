@@ -37050,7 +37050,7 @@
                 "poids": 110.0,
                 "stock": 513920,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.49,
+                "shippingCostFR": 5.87,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.82
             },
@@ -39732,8 +39732,8 @@
                 "stock": 78840,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.52,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.54
             },
             {
                 "sku": "CJRN121960202BY",
@@ -39745,8 +39745,8 @@
                 "stock": 78840,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.52,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.54
             },
             {
                 "sku": "CJRN121960203CX",
@@ -39758,8 +39758,8 @@
                 "stock": 78840,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.52,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.54
             }
         ]
     },
@@ -42978,7 +42978,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 15.06,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 16.42
+                "shippingCostUS": 15.54
             },
             {
                 "sku": "CJYD217282107GT",
@@ -43672,6 +43672,481 @@
                 "shippingCostFR": 5.1,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2610120241201623600",
+        "nom": "Warm Knitted Wool Children's Hat",
+        "prixBase": 3.16,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2026/10/12/02/0446c6df-7bd1-4ac8-9024-f4eaab26b3af_trans_water.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD324616701AZ",
+                "vid": "2610120241201625100",
+                "taille": "N/A",
+                "couleur": "2241 Gray",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616702BY",
+                "vid": "2610120241201625101",
+                "taille": "N/A",
+                "couleur": "2241 Black",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616703CX",
+                "vid": "2610120241201625102",
+                "taille": "N/A",
+                "couleur": "2241 Beige",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616704DW",
+                "vid": "2610120241201625103",
+                "taille": "N/A",
+                "couleur": "2241 Pink",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616705EV",
+                "vid": "2610120241201625104",
+                "taille": "N/A",
+                "couleur": "2241 Purple",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616706FU",
+                "vid": "2610120241201625105",
+                "taille": "N/A",
+                "couleur": "2241 Watermelon Red",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616707GT",
+                "vid": "2610120241201625106",
+                "taille": "N/A",
+                "couleur": "2241 Light Green",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616708HS",
+                "vid": "2610120241201625107",
+                "taille": "N/A",
+                "couleur": "2241 Sapphire Blue",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616709IR",
+                "vid": "2610120241201625108",
+                "taille": "N/A",
+                "couleur": "2241 Multicolor",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            },
+            {
+                "sku": "CJYD324616710JQ",
+                "vid": "2610120241201625109",
+                "taille": "N/A",
+                "couleur": "2241 Lake Blue",
+                "prix": 3.16,
+                "poids": 190.0,
+                "stock": 71111,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.89,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "12C9D391-928B-440A-AC9D-574F5734E374",
+        "nom": "Baby Bib Triangular Pure Cotton Headscarf",
+        "prixBase": 2.05,
+        "productFee": 0.0,
+        "images": [],
+        "variantes": [
+            {
+                "sku": "CJWJYEYE03030-13STYLE-Q4PCS SET",
+                "vid": "096F3CC6-EEB7-49CD-9B6E-CEFE790923E8",
+                "taille": "Q4PCS SET",
+                "couleur": "13style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-8STYLE-Q4PCS SET",
+                "vid": "0B5BD5D2-B177-4CB3-984A-7A93DE56C3EA",
+                "taille": "Q4PCS SET",
+                "couleur": "8style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-11STYLE-Q4PCS SET",
+                "vid": "1330961E-D260-453C-9326-C947737BA5C8",
+                "taille": "Q4PCS SET",
+                "couleur": "11style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-2STYLE-Q4PCS SET",
+                "vid": "2F81A773-6B6B-493A-B45C-E69DE09E5752",
+                "taille": "Q4PCS SET",
+                "couleur": "2style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-12STYLE-Q4PCS SET",
+                "vid": "3B196C4E-8544-46D6-AC0C-30BF64C640FE",
+                "taille": "Q4PCS SET",
+                "couleur": "12style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-9STYLE-Q4PCS SET",
+                "vid": "3C232AA6-940B-4458-A5BB-06596F59FC1A",
+                "taille": "Q4PCS SET",
+                "couleur": "9style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-4STYLERABBIT-Q4PCS SET",
+                "vid": "3E17CB2B-2CEE-4E3D-A422-84F4D04028B8",
+                "taille": "Q4PCS SET",
+                "couleur": "4stylerabbit",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-3STYLE-Q4PCS SET",
+                "vid": "75920166-FD08-4CA9-9AC6-40A33B79610D",
+                "taille": "Q4PCS SET",
+                "couleur": "3style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-5STYLE-Q4PCS SET",
+                "vid": "8173F5F7-1D0F-41F4-A05E-4D050B8BBDCA",
+                "taille": "Q4PCS SET",
+                "couleur": "5style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-6STYLEDOTS-Q4PCS SET",
+                "vid": "C87E271B-B825-4C70-AC64-81016E6D0512",
+                "taille": "Q4PCS SET",
+                "couleur": "6styledots",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-1STYLE-Q4PCS SET",
+                "vid": "D9FE1395-4925-44A5-81DB-437B9C615051",
+                "taille": "Q4PCS SET",
+                "couleur": "1style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-10STYLE-Q4PCS SET",
+                "vid": "DC72C4E2-71CC-4E75-8520-53442DD626AD",
+                "taille": "Q4PCS SET",
+                "couleur": "10style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            },
+            {
+                "sku": "CJWJYEYE03030-7STYLE-Q4PCS SET",
+                "vid": "E52C9848-BF05-4EBD-90F6-2E50081DE3F9",
+                "taille": "Q4PCS SET",
+                "couleur": "7style",
+                "prix": 2.05,
+                "poids": 112.0,
+                "stock": 168805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.9,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.86
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2B72E0EE-E9E4-4CCB-9DD1-4949030E3195",
+        "nom": "A small bear nursery school bag double shoulder bag",
+        "prixBase": 2.85,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/15141312/4360415096_1471421602.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWJXDYE00059-GREEN",
+                "vid": "06AB7478-2ADC-407E-8E9E-B6362E15F1C3",
+                "taille": "N/A",
+                "couleur": "Green",
+                "prix": 2.85,
+                "poids": 550.0,
+                "stock": 49163,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.87,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.87
+            },
+            {
+                "sku": "CJWJXDYE00059-DEEP BLUE",
+                "vid": "4FBBE433-43FF-4DDE-8309-3617F48D0770",
+                "taille": "N/A",
+                "couleur": "Deep blue",
+                "prix": 2.85,
+                "poids": 550.0,
+                "stock": 49163,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.87,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.87
+            },
+            {
+                "sku": "CJWJXDYE00059-LIGHT BLUE",
+                "vid": "58F3DD70-8C00-4D59-89FC-CDE27A89567A",
+                "taille": "N/A",
+                "couleur": "Light blue",
+                "prix": 2.85,
+                "poids": 550.0,
+                "stock": 49163,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.87,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.87
+            },
+            {
+                "sku": "CJWJXDYE00059-RED",
+                "vid": "E42C33E4-AD4F-44B5-A52B-E6075576B89E",
+                "taille": "N/A",
+                "couleur": "Red",
+                "prix": 2.85,
+                "poids": 363.0,
+                "stock": 49163,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.1,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.87
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1721395101630468096",
+        "nom": "Colorful Hole Ball Soft Bouncy Ball Anti-fall Moon Shape Porous Bouncy Ball Kids Indoor Toys Ergonomic Design Elastic Ball",
+        "prixBase": 0.63,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2023/12/13/08/f0a979cd-9683-4be2-9c33-b737d28cf6da.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD188970401AZ",
+                "vid": "1721395101664022528",
+                "taille": "N/A",
+                "couleur": "Middle Purple",
+                "prix": 0.63,
+                "poids": 72.0,
+                "stock": 73805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.38,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.34
+            },
+            {
+                "sku": "CJYD188970402BY",
+                "vid": "1721395101689188352",
+                "taille": "N/A",
+                "couleur": "Middle Blue",
+                "prix": 0.63,
+                "poids": 72.0,
+                "stock": 73805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.38,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.34
+            },
+            {
+                "sku": "CJYD188970403CX",
+                "vid": "1721395101710159872",
+                "taille": "N/A",
+                "couleur": "Middle Gray",
+                "prix": 0.63,
+                "poids": 72.0,
+                "stock": 73805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.38,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.34
+            },
+            {
+                "sku": "CJYD188970404DW",
+                "vid": "1721395101735325696",
+                "taille": "N/A",
+                "couleur": "Middle Green",
+                "prix": 0.63,
+                "poids": 72.0,
+                "stock": 73805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.38,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.34
+            },
+            {
+                "sku": "CJYD188970405EV",
+                "vid": "1721395101760491520",
+                "taille": "N/A",
+                "couleur": "Middle Yellow",
+                "prix": 0.63,
+                "poids": 72.0,
+                "stock": 73805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.38,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.34
+            },
+            {
+                "sku": "CJYD188970406FU",
+                "vid": "1721395101781463040",
+                "taille": "N/A",
+                "couleur": "Middle Red",
+                "prix": 0.63,
+                "poids": 72.0,
+                "stock": 73805,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.38,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.34
             }
         ]
     }
