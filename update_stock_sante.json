@@ -6029,12 +6029,12 @@
         ],
         "variantes": [
             {
-                "sku": "CJAM327648601AZ",
-                "vid": "2111365119041904642",
+                "sku": "CJAM3276486",
+                "vid": "2111365118861549569",
                 "taille": "N/A",
-                "couleur": "A",
+                "couleur": "N/A",
                 "prix": 17.0,
-                "poids": 950.0,
+                "poids": 0.0,
                 "stock": 4,
                 "shippingMethodFR": "N/A",
                 "shippingCostFR": 0.0,
@@ -7315,15 +7315,15 @@
         ],
         "variantes": [
             {
-                "sku": "CJZN234853701AZ",
-                "vid": "2504080506151609500",
+                "sku": "CJZN2348537",
+                "vid": "2504080506151609300",
                 "taille": "N/A",
-                "couleur": "1PC",
+                "couleur": "N/A",
                 "prix": 1.76,
-                "poids": 50.0,
+                "poids": 0.0,
                 "stock": 7323,
-                "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 5.25,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -8271,6 +8271,56 @@
                 "shippingCostFR": 4.75,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119885634465558529",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/00/d86d8dfa-f44c-4454-8f50-39c2d7c3d0fb.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJMB36473010001",
+                "vid": "2119885634562027521",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 140.0,
+                "stock": 14542,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.66,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119880074741202946",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/3a202efe-2253-4c28-94ea-2ca4e132b4bd.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36445100001",
+                "vid": "2119880074833477634",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 53.0,
+                "stock": 12118,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.4
             }
         ]
     }
