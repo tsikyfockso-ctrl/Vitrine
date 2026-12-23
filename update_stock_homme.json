@@ -102004,7 +102004,7 @@
                 "poids": 750.0,
                 "stock": 159844,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 14.43,
+                "shippingCostFR": 14.24,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
                 "shippingCostUS": 14.74
             },
@@ -102030,7 +102030,7 @@
                 "poids": 770.0,
                 "stock": 159844,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 14.04,
+                "shippingCostFR": 14.49,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
                 "shippingCostUS": 14.74
             },
@@ -102057,8 +102057,8 @@
                 "stock": 159844,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 14.18,
-                "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 14.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 13.92
             },
             {
                 "sku": "CJXZ212242409IR",
@@ -102095,7 +102095,7 @@
                 "poids": 760.0,
                 "stock": 159844,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 14.56,
+                "shippingCostFR": 14.37,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
                 "shippingCostUS": 15.42
             },
@@ -107667,7 +107667,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.18,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 11.01
+                "shippingCostUS": 9.34
             },
             {
                 "sku": "CJYD133144002BY",
@@ -107678,9 +107678,9 @@
                 "poids": 390.0,
                 "stock": 187465,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 9.18,
+                "shippingCostFR": 9.45,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 11.01
+                "shippingCostUS": 9.65
             },
             {
                 "sku": "CJYD133144003CX",
@@ -107691,9 +107691,9 @@
                 "poids": 410.0,
                 "stock": 187465,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 9.18,
+                "shippingCostFR": 9.89,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 11.01
+                "shippingCostUS": 9.95
             },
             {
                 "sku": "CJYD133144004DW",
@@ -107704,9 +107704,9 @@
                 "poids": 430.0,
                 "stock": 187465,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 9.18,
+                "shippingCostFR": 10.14,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 11.01
+                "shippingCostUS": 10.26
             },
             {
                 "sku": "CJYD133144005EV",
@@ -107717,9 +107717,9 @@
                 "poids": 450.0,
                 "stock": 187465,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 9.18,
+                "shippingCostFR": 10.41,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 11.01
+                "shippingCostUS": 10.56
             }
         ]
     },
@@ -115372,6 +115372,148 @@
                 "shippingCostFR": 4.78,
                 "shippingMethodUS": "Jewel Shipping",
                 "shippingCostUS": 2.06
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2608181041241606300",
+        "nom": "Mens Personalized Six-Character Mantra Necklace",
+        "prixBase": 105.47,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/f424d357-6ecd-4763-81da-a2194d2e736c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLX307273801AZ",
+                "vid": "2608181041241607400",
+                "taille": "N/A",
+                "couleur": "3 Millimeters 55 Centimeters",
+                "prix": 105.47,
+                "poids": 30.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273802BY",
+                "vid": "2608181041241607401",
+                "taille": "N/A",
+                "couleur": "3 Millimeters 60 Centimeters",
+                "prix": 105.47,
+                "poids": 31.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273803CX",
+                "vid": "2608181041241607402",
+                "taille": "N/A",
+                "couleur": "3 Millimeters 65 Centimeters",
+                "prix": 105.47,
+                "poids": 33.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273804DW",
+                "vid": "2608181041241607403",
+                "taille": "N/A",
+                "couleur": "3 Millimeters 70 Centimeters",
+                "prix": 105.47,
+                "poids": 35.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273805EV",
+                "vid": "2608181041241607404",
+                "taille": "N/A",
+                "couleur": "3 Millimeters 50 Centimeters",
+                "prix": 105.47,
+                "poids": 37.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273806FU",
+                "vid": "2608181041241607405",
+                "taille": "N/A",
+                "couleur": "4 Millimeters 55 Centimeters",
+                "prix": 105.47,
+                "poids": 40.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273807GT",
+                "vid": "2608181041241607406",
+                "taille": "N/A",
+                "couleur": "4 Millimeters 60 Centimeters",
+                "prix": 105.47,
+                "poids": 40.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273808HS",
+                "vid": "2608181041241607407",
+                "taille": "N/A",
+                "couleur": "4 Millimeters 65 Centimeters",
+                "prix": 105.47,
+                "poids": 43.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273809IR",
+                "vid": "2608181041241607408",
+                "taille": "N/A",
+                "couleur": "4 Millimeters 70 Centimeters",
+                "prix": 105.47,
+                "poids": 45.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
+            },
+            {
+                "sku": "CJLX307273810JQ",
+                "vid": "2608181041241607409",
+                "taille": "N/A",
+                "couleur": "3 Millimeters 80 Centimeters",
+                "prix": 105.47,
+                "poids": 47.0,
+                "stock": 73299,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.91,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.27
             }
         ]
     }
