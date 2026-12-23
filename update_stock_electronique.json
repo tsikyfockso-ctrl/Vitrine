@@ -14795,10 +14795,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232702BY",
@@ -14808,10 +14808,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232703CX",
@@ -14821,10 +14821,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232704DW",
@@ -14834,10 +14834,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232705EV",
@@ -14847,10 +14847,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232706FU",
@@ -14860,10 +14860,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232707GT",
@@ -14873,10 +14873,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             },
             {
                 "sku": "CJSJ206232708HS",
@@ -14886,10 +14886,10 @@
                 "prix": 2.18,
                 "poids": 50.0,
                 "stock": 90984,
-                "shippingMethodFR": "CJPacket Eub",
-                "shippingCostFR": 4.57,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.23
+                "shippingCostUS": 5.2
             }
         ]
     },
@@ -140693,17 +140693,56 @@
         ],
         "variantes": [
             {
-                "sku": "CJYS3038618",
-                "vid": "2084921905988145153",
+                "sku": "CJYS303861801AZ",
+                "vid": "2084921906080419841",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Black",
                 "prix": 8.17,
-                "poids": 0.0,
+                "poids": 667.0,
                 "stock": 30142,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 13.05,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 15.24
+            },
+            {
+                "sku": "CJYS303861802BY",
+                "vid": "2084921906080419842",
+                "taille": "N/A",
+                "couleur": "Gray",
+                "prix": 8.17,
+                "poids": 667.0,
+                "stock": 30142,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 13.05,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 15.24
+            },
+            {
+                "sku": "CJYS303861803CX",
+                "vid": "2084921906080419843",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 8.17,
+                "poids": 667.0,
+                "stock": 30142,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 13.05,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 15.24
+            },
+            {
+                "sku": "CJYS303861804DW",
+                "vid": "2084921906080419844",
+                "taille": "N/A",
+                "couleur": "Red",
+                "prix": 8.17,
+                "poids": 667.0,
+                "stock": 30142,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 13.05,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 15.24
             }
         ]
     },
@@ -148441,6 +148480,261 @@
                 "shippingCostFR": 6.82,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 7.23
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1654406302686253056",
+        "nom": "Originality Plastic 2-in-1 Fruit Fork Kitchen Gadgets",
+        "prixBase": 0.59,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/8a273b44-42fd-4a88-adce-5d21c30b7666.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJCJ175087501AZ",
+                "vid": "1654406302988242944",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 0.59,
+                "poids": 118.0,
+                "stock": 41080,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.97,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.96
+            },
+            {
+                "sku": "CJCJ175087502BY",
+                "vid": "1654406303042768896",
+                "taille": "N/A",
+                "couleur": "Green",
+                "prix": 0.59,
+                "poids": 118.0,
+                "stock": 41080,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.97,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.96
+            },
+            {
+                "sku": "CJCJ175087503CX",
+                "vid": "1654406303101489152",
+                "taille": "N/A",
+                "couleur": "Dark brown",
+                "prix": 0.59,
+                "poids": 118.0,
+                "stock": 41080,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.97,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.96
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1358329385777762304",
+        "nom": "Wireless Charger Base Mobile Phone Qi Wireless Charger",
+        "prixBase": 1.09,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1612685680222.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ100901201AZ",
+                "vid": "1358329385836482560",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 1.09,
+                "poids": 50.0,
+                "stock": 180000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJ100901202BY",
+                "vid": "1358329385836482561",
+                "taille": "N/A",
+                "couleur": "Red",
+                "prix": 1.09,
+                "poids": 50.0,
+                "stock": 180000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJ100901203CX",
+                "vid": "1358329385836482562",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 1.09,
+                "poids": 50.0,
+                "stock": 180000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJ100901204DW",
+                "vid": "1358329385836482563",
+                "taille": "N/A",
+                "couleur": "Yellow",
+                "prix": 1.09,
+                "poids": 50.0,
+                "stock": 180000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJ100901205EV",
+                "vid": "1358329385836482564",
+                "taille": "N/A",
+                "couleur": "Orange",
+                "prix": 1.09,
+                "poids": 50.0,
+                "stock": 180000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJ100901206FU",
+                "vid": "1358329385836482565",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 1.09,
+                "poids": 50.0,
+                "stock": 180000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2116058924053561345",
+        "nom": "Propshaft Assembly Front fit for Chrysler 300 Dodge Charger 15-21 V6 V8 68200149AD",
+        "prixBase": 102.73,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/saleyee-import/a31c381f96dc47d1937b05cdfea37143.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ35386630001",
+                "vid": "2116058924200361986",
+                "taille": "N/A",
+                "couleur": "81725800",
+                "prix": 102.73,
+                "poids": 6600.0,
+                "stock": 10,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2407220139221610100",
+        "nom": "U Mobile Phone Clip Hose Bracket Mobile Phone Accessories",
+        "prixBase": 0.14,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/f91b8357-030c-407d-b787-269807acefd7.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ208972201AZ",
+                "vid": "2407220139221610400",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 0.14,
+                "poids": 38.0,
+                "stock": 13580,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.95,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "166757A7-7890-4603-B39A-1FB23936757F",
+        "nom": "Phone Stand Holder",
+        "prixBase": 0.64,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200224/988544465453.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJSJSJ01018-GOLD",
+                "vid": "5650E9FC-27FA-457B-ACD2-A41208DCDAB5",
+                "taille": "N/A",
+                "couleur": "Gold",
+                "prix": 0.64,
+                "poids": 30.0,
+                "stock": 51470,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJSJSJ01018-ROSE GOLD",
+                "vid": "7BF36E13-F976-41B7-852F-66B9E8B39F47",
+                "taille": "N/A",
+                "couleur": "Rose Gold",
+                "prix": 0.64,
+                "poids": 30.0,
+                "stock": 51470,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJSJSJ01018-BLACK",
+                "vid": "855EC605-B708-4B76-8B4F-3452129E2029",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 0.64,
+                "poids": 30.0,
+                "stock": 51470,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJSJSJSJ01018-SILVER",
+                "vid": "D2F061EC-9D2D-4566-BA0B-9A1DCEABF2DB",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 0.64,
+                "poids": 30.0,
+                "stock": 51470,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
             }
         ]
     }
