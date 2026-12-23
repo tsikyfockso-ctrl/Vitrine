@@ -9589,7 +9589,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.51,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 13.17
+                "shippingCostUS": 12.09
             },
             {
                 "sku": "CJJJJTJT42384-DP-1M",
@@ -9602,7 +9602,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.51,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 13.17
+                "shippingCostUS": 12.09
             }
         ]
     },
@@ -9921,8 +9921,8 @@
                 "stock": 68822,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.91,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.87
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.8
             }
         ]
     },
@@ -14965,6 +14965,145 @@
                 "shippingCostFR": 5.34,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 5.45
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1369165306479644672",
+        "nom": "Increased Storage Multifunctional Notebook Computer Stand",
+        "prixBase": 6.14,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1615268001673.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJPB103559501AZ",
+                "vid": "1369165307893125120",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 6.14,
+                "poids": 220.0,
+                "stock": 80000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJPB103559502BY",
+                "vid": "1369165307935068160",
+                "taille": "N/A",
+                "couleur": "Dark gray",
+                "prix": 6.14,
+                "poids": 220.0,
+                "stock": 80000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "50259E8D-E1C8-4CF0-A6DD-CB3AB102E0A3",
+        "nom": "Desktop computer stand",
+        "prixBase": 8.62,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1534214278949-QQ截图20180814103656.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJJJTJT00503",
+                "vid": "E626D07D-4592-4870-99FC-7DF2E5A914F5",
+                "taille": "N/A",
+                "couleur": "default",
+                "prix": 8.62,
+                "poids": 377.0,
+                "stock": 13297,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.45
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2607110400531600300",
+        "nom": "Category 6 Gigabit Shielded RJ45 Plug Network Connector",
+        "prixBase": 2.97,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2026/07/11/03/4a509664-071f-4cc4-8ee8-197b501f7d4d_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD297981402BY",
+                "vid": "2607110400531601000",
+                "taille": "10pcs",
+                "couleur": "Connector",
+                "prix": 2.97,
+                "poids": 120.0,
+                "stock": 20750,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
+            },
+            {
+                "sku": "CJYD297981403CX",
+                "vid": "2607110400531601400",
+                "taille": "30pcs",
+                "couleur": "Connector",
+                "prix": 2.97,
+                "poids": 320.0,
+                "stock": 20750,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
+            },
+            {
+                "sku": "CJYD297981404DW",
+                "vid": "2607110400531601800",
+                "taille": "100psc",
+                "couleur": "Connector",
+                "prix": 2.97,
+                "poids": 1050.0,
+                "stock": 20750,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 16.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 19.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2114435510652448769",
+        "nom": "Tire & Wheel Care Car Hub Cleaner",
+        "prixBase": 14.99,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17927136/7aa0e99b-bdab-4568-b1e8-0171ba73d4b0.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYS34373790001",
+                "vid": "2114435511109627906",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 14.99,
+                "poids": 250.0,
+                "stock": 41,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
