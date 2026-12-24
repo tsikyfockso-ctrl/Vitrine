@@ -651,9 +651,9 @@
                 "poids": 40.0,
                 "stock": 6518,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 5.13,
+                "shippingCostFR": 5.12,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.07
+                "shippingCostUS": 5.2
             }
         ]
     },
@@ -6564,9 +6564,9 @@
                 "poids": 140.0,
                 "stock": 7104,
                 "shippingMethodFR": "CJPacket Liquid Line",
-                "shippingCostFR": 5.66,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 5.04,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 7.4
             }
         ]
     },
@@ -7299,8 +7299,8 @@
                 "stock": 16646,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 4.65,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
             }
         ]
     },
@@ -10631,6 +10631,299 @@
                 "shippingCostFR": 7.3,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 12.51
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119923091160559618",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/13/49023f91-71cd-43b9-8735-c0770f1fce59.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36594430001",
+                "vid": "2119923091227668482",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 150.0,
+                "stock": 19984,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.15,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 7.65
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119875998693847042",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/10/5bfa5d47-e974-471d-9724-7383dd2919a2.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJMB36423350001",
+                "vid": "2119875998790316034",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 195.0,
+                "stock": 16444,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.63,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 8.74
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119828760548130817",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/08/0e80850d-e54c-4b9d-86db-de4a50a8cc1b.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36182370001",
+                "vid": "2119828760623628289",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 49.0,
+                "stock": 16902,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2507240110041627100",
+        "nom": "Stainless Steel Rotating Pulley Fitness Equipment Accessories",
+        "prixBase": 9.07,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/07/24/01/edb42ae2-7129-459c-931a-be1833ea07e4_fine.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD243808202BY",
+                "vid": "2507240110041627500",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 9.07,
+                "poids": 455.0,
+                "stock": 17815,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.56
+            },
+            {
+                "sku": "CJYD243808203CX",
+                "vid": "2507240110041628000",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 9.07,
+                "poids": 455.0,
+                "stock": 17815,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.47,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.56
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2412291022571625000",
+        "nom": "Abdominal Wheel Elbow Support Type Home Fitness Equipment Exercise",
+        "prixBase": 0.63,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/12/29/10/2caeb384-95cc-4822-98d4-9e54ad64d6b9_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSL225650701AZ",
+                "vid": "2412291022571625200",
+                "taille": "N/A",
+                "couleur": "Professional Abdominal Wheel",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650702BY",
+                "vid": "2412291022571625300",
+                "taille": "N/A",
+                "couleur": "Upgrade Abdominal Wheel",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650703CX",
+                "vid": "2412291022571625500",
+                "taille": "N/A",
+                "couleur": "Downlying Support Combination",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650704DW",
+                "vid": "2412291022571625700",
+                "taille": "N/A",
+                "couleur": "Supine Combination",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650705EV",
+                "vid": "2412291022571625800",
+                "taille": "N/A",
+                "couleur": "Spring Grip Combination",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650706FU",
+                "vid": "2412291022571626000",
+                "taille": "N/A",
+                "couleur": "Rope Skipping Combination",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650707GT",
+                "vid": "2412291022571626200",
+                "taille": "N/A",
+                "couleur": "Gymnastic Mat Combination",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650708HS",
+                "vid": "2412291022571626300",
+                "taille": "N/A",
+                "couleur": "Shaping Suit Gray",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650709IR",
+                "vid": "2412291022571626500",
+                "taille": "N/A",
+                "couleur": "Shaping Suit Purple",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650710JQ",
+                "vid": "2412291022571626700",
+                "taille": "N/A",
+                "couleur": "Protein Style A",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            },
+            {
+                "sku": "CJSL225650711KP",
+                "vid": "2412291022571626800",
+                "taille": "N/A",
+                "couleur": "Protein Style B",
+                "prix": 0.63,
+                "poids": 2420.0,
+                "stock": 87775,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 32.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 40.74
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2114429673435377665",
+        "nom": "Underarm Care Beauty Suit",
+        "prixBase": 32.71,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17927136/062fae08-db21-4808-9483-311277ee1a31.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST34182160001",
+                "vid": "2114429673917722625",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 32.71,
+                "poids": 404.0,
+                "stock": 514,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
             }
         ]
     }
