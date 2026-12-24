@@ -17347,17 +17347,30 @@
         ],
         "variantes": [
             {
-                "sku": "CJYD1638213",
-                "vid": "1603039261874466816",
+                "sku": "CJYD163821301AZ",
+                "vid": "1603039262046433280",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Orange White Tictactoe",
                 "prix": 0.69,
-                "poids": 0.0,
+                "poids": 80.0,
                 "stock": 23769,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.95
+            },
+            {
+                "sku": "CJYD163821302BY",
+                "vid": "2412090347281605600",
+                "taille": "N/A",
+                "couleur": "Black White Well Chess",
+                "prix": 0.69,
+                "poids": 80.0,
+                "stock": 23769,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.95
             }
         ]
     },
@@ -17713,7 +17726,7 @@
                 "couleur": "White",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -17726,11 +17739,11 @@
                 "couleur": "White",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899303CX",
@@ -17739,11 +17752,11 @@
                 "couleur": "White",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899304DW",
@@ -17752,11 +17765,11 @@
                 "couleur": "White",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899305EV",
@@ -17765,11 +17778,11 @@
                 "couleur": "White",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899306FU",
@@ -17778,7 +17791,7 @@
                 "couleur": "Black",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -17791,11 +17804,11 @@
                 "couleur": "Black",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899308HS",
@@ -17804,11 +17817,11 @@
                 "couleur": "Black",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899309IR",
@@ -17817,11 +17830,11 @@
                 "couleur": "Black",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899310JQ",
@@ -17830,11 +17843,11 @@
                 "couleur": "Black",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899311KP",
@@ -17843,7 +17856,7 @@
                 "couleur": "Blue",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -17856,11 +17869,11 @@
                 "couleur": "Blue",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899313MN",
@@ -17869,11 +17882,11 @@
                 "couleur": "Blue",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899314NM",
@@ -17882,11 +17895,11 @@
                 "couleur": "Blue",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899315OL",
@@ -17895,11 +17908,11 @@
                 "couleur": "Blue",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899316PK",
@@ -17908,7 +17921,7 @@
                 "couleur": "Green",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -17921,11 +17934,11 @@
                 "couleur": "Green",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899318RI",
@@ -17934,11 +17947,11 @@
                 "couleur": "Green",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899319SH",
@@ -17947,11 +17960,11 @@
                 "couleur": "Green",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899320TG",
@@ -17960,11 +17973,11 @@
                 "couleur": "Green",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899321UF",
@@ -17973,7 +17986,7 @@
                 "couleur": "Yellow",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -17986,11 +17999,11 @@
                 "couleur": "Yellow",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899323WD",
@@ -17999,11 +18012,11 @@
                 "couleur": "Yellow",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899324XC",
@@ -18012,11 +18025,11 @@
                 "couleur": "Yellow",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899325YB",
@@ -18025,11 +18038,11 @@
                 "couleur": "Yellow",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899326ZA",
@@ -18038,7 +18051,7 @@
                 "couleur": "Pink",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -18051,11 +18064,11 @@
                 "couleur": "Pink",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899328BY",
@@ -18064,11 +18077,11 @@
                 "couleur": "Pink",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899329CX",
@@ -18077,11 +18090,11 @@
                 "couleur": "Pink",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899330DW",
@@ -18090,11 +18103,11 @@
                 "couleur": "Pink",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899331EV",
@@ -18103,7 +18116,7 @@
                 "couleur": "Navy Blue",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -18116,11 +18129,11 @@
                 "couleur": "Navy Blue",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899333GT",
@@ -18129,11 +18142,11 @@
                 "couleur": "Navy Blue",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899334HS",
@@ -18142,11 +18155,11 @@
                 "couleur": "Navy Blue",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899335IR",
@@ -18155,11 +18168,11 @@
                 "couleur": "Navy Blue",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899336JQ",
@@ -18168,7 +18181,7 @@
                 "couleur": "Grey",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -18181,11 +18194,11 @@
                 "couleur": "Grey",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899338LO",
@@ -18194,11 +18207,11 @@
                 "couleur": "Grey",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899339MN",
@@ -18207,11 +18220,11 @@
                 "couleur": "Grey",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899340NM",
@@ -18220,11 +18233,11 @@
                 "couleur": "Grey",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899341OL",
@@ -18233,7 +18246,7 @@
                 "couleur": "Light Grey",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -18246,11 +18259,11 @@
                 "couleur": "Light Grey",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899343QJ",
@@ -18259,11 +18272,11 @@
                 "couleur": "Light Grey",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899344RI",
@@ -18272,11 +18285,11 @@
                 "couleur": "Light Grey",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899345SH",
@@ -18285,11 +18298,11 @@
                 "couleur": "Light Grey",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899346TG",
@@ -18298,7 +18311,7 @@
                 "couleur": "Army Green",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -18311,11 +18324,11 @@
                 "couleur": "Army Green",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899348VE",
@@ -18324,11 +18337,11 @@
                 "couleur": "Army Green",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899349WD",
@@ -18337,11 +18350,11 @@
                 "couleur": "Army Green",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899350XC",
@@ -18350,11 +18363,11 @@
                 "couleur": "Army Green",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             },
             {
                 "sku": "CJYE104899351YB",
@@ -18363,7 +18376,7 @@
                 "couleur": "Wine Red",
                 "prix": 4.19,
                 "poids": 100.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket SP Sensitive",
@@ -18376,11 +18389,11 @@
                 "couleur": "Wine Red",
                 "prix": 4.19,
                 "poids": 110.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.87,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.82
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.75
             },
             {
                 "sku": "CJYE104899353AZ",
@@ -18389,11 +18402,11 @@
                 "couleur": "Wine Red",
                 "prix": 4.19,
                 "poids": 115.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.93,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.91
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.84
             },
             {
                 "sku": "CJYE104899354BY",
@@ -18402,11 +18415,11 @@
                 "couleur": "Wine Red",
                 "prix": 4.19,
                 "poids": 120.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.99,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.99
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             },
             {
                 "sku": "CJYE104899355CX",
@@ -18415,11 +18428,11 @@
                 "couleur": "Wine Red",
                 "prix": 4.19,
                 "poids": 130.0,
-                "stock": 2200006,
+                "stock": 2200005,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.12,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 6.17
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
             }
         ]
     },
@@ -27459,6 +27472,1042 @@
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 6.86
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1688740808586960896",
+        "nom": "Fashion Personality Children Princess Long Dress",
+        "prixBase": 8.83,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/412078af-6284-43a6-bd98-a82b88e093a9.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD181714701AZ",
+                "vid": "1688740808666652672",
+                "taille": "90 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 220.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYD181714702BY",
+                "vid": "1688740808729567232",
+                "taille": "100 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 240.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJYD181714703CX",
+                "vid": "1688740808788287488",
+                "taille": "110 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 270.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJYD181714704DW",
+                "vid": "1688740808847007744",
+                "taille": "120 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 280.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.97
+            },
+            {
+                "sku": "CJYD181714705EV",
+                "vid": "1688740808909922304",
+                "taille": "130 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 320.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
+            },
+            {
+                "sku": "CJYD181714706FU",
+                "vid": "1688740808968642560",
+                "taille": "140 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 370.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
+            },
+            {
+                "sku": "CJYD181714707GT",
+                "vid": "1688740809027362816",
+                "taille": "150 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 410.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.89,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJYD181714708HS",
+                "vid": "1688740809090277376",
+                "taille": "160 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 440.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.42
+            },
+            {
+                "sku": "CJYD181714709IR",
+                "vid": "1688740809153191936",
+                "taille": "170 Yards",
+                "couleur": "White",
+                "prix": 8.83,
+                "poids": 200.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
+            },
+            {
+                "sku": "CJYD181714710JQ",
+                "vid": "1688740809216106496",
+                "taille": "90 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 220.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYD181714711KP",
+                "vid": "1688740809279021056",
+                "taille": "100 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 240.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJYD181714712LO",
+                "vid": "1688740809337741312",
+                "taille": "110 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 270.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJYD181714713MN",
+                "vid": "1688740809400655872",
+                "taille": "120 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 280.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.97
+            },
+            {
+                "sku": "CJYD181714714NM",
+                "vid": "1688740809459376128",
+                "taille": "130 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 320.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
+            },
+            {
+                "sku": "CJYD181714715OL",
+                "vid": "1688740809518096384",
+                "taille": "140 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 370.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
+            },
+            {
+                "sku": "CJYD181714716PK",
+                "vid": "1688740809576816640",
+                "taille": "150 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 410.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.89,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJYD181714717QJ",
+                "vid": "1688740809643925504",
+                "taille": "160 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 440.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.42
+            },
+            {
+                "sku": "CJYD181714718RI",
+                "vid": "1688740809727811584",
+                "taille": "170 Yards",
+                "couleur": "Green",
+                "prix": 8.83,
+                "poids": 200.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
+            },
+            {
+                "sku": "CJYD181714719SH",
+                "vid": "1688740809862029312",
+                "taille": "90 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 220.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYD181714720TG",
+                "vid": "1688740809941721088",
+                "taille": "100 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 240.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJYD181714721UF",
+                "vid": "1688740810038190080",
+                "taille": "110 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 270.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJYD181714722VE",
+                "vid": "1688740810101104640",
+                "taille": "120 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 280.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.97
+            },
+            {
+                "sku": "CJYD181714723WD",
+                "vid": "1688740810159824896",
+                "taille": "130 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 320.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
+            },
+            {
+                "sku": "CJYD181714724XC",
+                "vid": "1688740810235322368",
+                "taille": "140 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 370.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
+            },
+            {
+                "sku": "CJYD181714725YB",
+                "vid": "1688740810298236928",
+                "taille": "150 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 410.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.89,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJYD181714726ZA",
+                "vid": "1688740810356957184",
+                "taille": "160 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 440.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.42
+            },
+            {
+                "sku": "CJYD181714727AZ",
+                "vid": "1688740810440843264",
+                "taille": "170 Yards",
+                "couleur": "Light Pink",
+                "prix": 8.83,
+                "poids": 200.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
+            },
+            {
+                "sku": "CJYD181714728BY",
+                "vid": "1688740810503757824",
+                "taille": "90 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 220.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYD181714729CX",
+                "vid": "1688740810562478080",
+                "taille": "100 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 240.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJYD181714730DW",
+                "vid": "1688740810625392640",
+                "taille": "110 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 270.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJYD181714731EV",
+                "vid": "1688740810713473024",
+                "taille": "120 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 280.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.97
+            },
+            {
+                "sku": "CJYD181714732FU",
+                "vid": "1688740810793164800",
+                "taille": "130 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 320.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
+            },
+            {
+                "sku": "CJYD181714733GT",
+                "vid": "1688740810856079360",
+                "taille": "140 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 370.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
+            },
+            {
+                "sku": "CJYD181714734HS",
+                "vid": "1688740810918993920",
+                "taille": "150 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 410.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.89,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJYD181714735IR",
+                "vid": "1688740810981908480",
+                "taille": "160 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 440.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.42
+            },
+            {
+                "sku": "CJYD181714736JQ",
+                "vid": "1688740811044823040",
+                "taille": "170 Yards",
+                "couleur": "Blue",
+                "prix": 8.83,
+                "poids": 200.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
+            },
+            {
+                "sku": "CJYD181714737KP",
+                "vid": "1688740811141292032",
+                "taille": "90 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 220.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYD181714738LO",
+                "vid": "1688740811258732544",
+                "taille": "100 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 240.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJYD181714739MN",
+                "vid": "1688740811317452800",
+                "taille": "110 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 270.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJYD181714740NM",
+                "vid": "1688740811384561664",
+                "taille": "120 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 280.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.97
+            },
+            {
+                "sku": "CJYD181714741OL",
+                "vid": "1688740811443281920",
+                "taille": "130 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 320.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.55,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
+            },
+            {
+                "sku": "CJYD181714742PK",
+                "vid": "1688740811527168000",
+                "taille": "140 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 370.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
+            },
+            {
+                "sku": "CJYD181714743QJ",
+                "vid": "1688740811594276864",
+                "taille": "150 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 410.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.89,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJYD181714744RI",
+                "vid": "1688740811652997120",
+                "taille": "160 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 440.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.42
+            },
+            {
+                "sku": "CJYD181714745SH",
+                "vid": "1688740811715911680",
+                "taille": "170 Yards",
+                "couleur": "Bean Pink",
+                "prix": 8.83,
+                "poids": 200.0,
+                "stock": 542778,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "E77C3DD2-81CF-4365-93E4-6A1DB15938DC",
+        "nom": "Three-piece baby clothes",
+        "prixBase": 5.46,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/2048/15088738086850.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWJYEYE04636-WATERMELON-9 12M",
+                "vid": "13D012CA-F8F7-4D76-A61D-79B06FC6BD2B",
+                "taille": "9 12M",
+                "couleur": "Watermelon",
+                "prix": 5.46,
+                "poids": 330.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.73
+            },
+            {
+                "sku": "CJWJYEYE04636-HEART-3 6M",
+                "vid": "2021C3BB-B7F7-4924-9DBD-D73C5C8B7DE7",
+                "taille": "3 6M",
+                "couleur": "Heart",
+                "prix": 5.46,
+                "poids": 270.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJWJYEYE04636-ALPACA-6 9M",
+                "vid": "2290A1A8-2FFC-4C82-A9FE-0BF768C77A9F",
+                "taille": "6 9M",
+                "couleur": "Alpaca",
+                "prix": 5.46,
+                "poids": 300.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
+            },
+            {
+                "sku": "CJWJYEYE04636-HEART-0 3M",
+                "vid": "3AF667D7-ED86-4452-8A27-FA47D095FB40",
+                "taille": "0 3M",
+                "couleur": "Heart",
+                "prix": 5.46,
+                "poids": 240.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJWJYEYE04636-FISH-9 12M",
+                "vid": "5478E594-CDF3-400D-8B7E-2C5CC5CFB5E9",
+                "taille": "9 12M",
+                "couleur": "Fish",
+                "prix": 5.46,
+                "poids": 330.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.73
+            },
+            {
+                "sku": "CJWJYEYE04636-ALPACA-9 12M",
+                "vid": "5DE7E86C-906E-4835-9F6B-86B423233F4A",
+                "taille": "9 12M",
+                "couleur": "Alpaca",
+                "prix": 5.46,
+                "poids": 330.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.73
+            },
+            {
+                "sku": "CJWJYEYE04636-FISH-6 9M",
+                "vid": "6E5681AA-582F-4105-A458-E041D6528F3C",
+                "taille": "6 9M",
+                "couleur": "Fish",
+                "prix": 5.46,
+                "poids": 300.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
+            },
+            {
+                "sku": "CJWJYEYE04636-HEART-6 9M",
+                "vid": "6FF5C665-7E1B-4956-9239-EB9C6C85EB15",
+                "taille": "6 9M",
+                "couleur": "Heart",
+                "prix": 5.46,
+                "poids": 300.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
+            },
+            {
+                "sku": "CJWJYEYE04636-WATERMELON-3 6M",
+                "vid": "7472663F-BB05-4D54-8F52-B19F15ADB9C9",
+                "taille": "3 6M",
+                "couleur": "Watermelon",
+                "prix": 5.46,
+                "poids": 270.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJWJYEYE04636-ALPACA-0 3M",
+                "vid": "86162653-C39A-4C67-97A8-1CF66C9B99F1",
+                "taille": "0 3M",
+                "couleur": "Alpaca",
+                "prix": 5.46,
+                "poids": 240.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJWJYEYE04636-HEART-9 12M",
+                "vid": "8908A633-98BC-4017-A354-5AF2EA97AA25",
+                "taille": "9 12M",
+                "couleur": "Heart",
+                "prix": 5.46,
+                "poids": 330.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.68,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.73
+            },
+            {
+                "sku": "CJWJYEYE04636-WATERMELON-6 9M",
+                "vid": "BED2E9D1-0138-4E31-A5F4-56089FE9A46C",
+                "taille": "6 9M",
+                "couleur": "Watermelon",
+                "prix": 5.46,
+                "poids": 300.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
+            },
+            {
+                "sku": "CJWJYEYE04636-WATERMELON-0 3M",
+                "vid": "D7B6D843-D39B-405E-83E0-49F2F89C554A",
+                "taille": "0 3M",
+                "couleur": "Watermelon",
+                "prix": 5.46,
+                "poids": 240.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJWJYEYE04636-ALPACA-3 6M",
+                "vid": "DE113A63-CDFC-46D0-9A54-581E6226D40F",
+                "taille": "3 6M",
+                "couleur": "Alpaca",
+                "prix": 5.46,
+                "poids": 270.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            },
+            {
+                "sku": "CJWJYEYE04636-FISH-0 3M",
+                "vid": "E46E4585-A46B-4CC3-A0A1-6D9942294C92",
+                "taille": "0 3M",
+                "couleur": "Fish",
+                "prix": 5.46,
+                "poids": 240.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJWJYEYE04636-FISH-3 6M",
+                "vid": "FBFD05FA-786E-4376-88BF-0E82D23542F2",
+                "taille": "3 6M",
+                "couleur": "Fish",
+                "prix": 5.46,
+                "poids": 270.0,
+                "stock": 160000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.82
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "D0A4EA85-0680-49E8-B055-3C36DF82CB4E",
+        "nom": "Baby cotton clothes gift box",
+        "prixBase": 11.67,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200916/14248380869446.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWJYEYE03423-B 22BLUE",
+                "vid": "14B2F7B2-18F2-4E2A-B6C3-5FCC2516BDBE",
+                "taille": "N/A",
+                "couleur": "B 22blue",
+                "prix": 11.67,
+                "poids": 2000.0,
+                "stock": 73691,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 26.33,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 34.07
+            },
+            {
+                "sku": "CJWJYEYE03423-B22BLUE THICK",
+                "vid": "56594B80-6CB5-4DB9-8CF2-F517A035E140",
+                "taille": "N/A",
+                "couleur": "B22blue thick",
+                "prix": 11.67,
+                "poids": 2000.0,
+                "stock": 73691,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 26.33,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 34.07
+            },
+            {
+                "sku": "CJWJYEYE03423-A 22PINK THICK",
+                "vid": "5A3541D5-52BF-4DF0-BD85-8A8EC6B52885",
+                "taille": "N/A",
+                "couleur": "A 22pink thick",
+                "prix": 11.67,
+                "poids": 2000.0,
+                "stock": 73691,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 26.33,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 34.07
+            },
+            {
+                "sku": "CJWJYEYE03423-B 18PINK",
+                "vid": "76A96569-29DC-456B-8E3F-4CDDA18B6EA2",
+                "taille": "N/A",
+                "couleur": "B 18pink",
+                "prix": 11.67,
+                "poids": 2000.0,
+                "stock": 73691,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 26.33,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 34.07
+            },
+            {
+                "sku": "CJWJYEYE03423-B 18BLUE",
+                "vid": "7CE47483-BDC3-4133-A6AD-B449DFE0FBD3",
+                "taille": "N/A",
+                "couleur": "B 18blue",
+                "prix": 11.67,
+                "poids": 2000.0,
+                "stock": 73691,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 26.33,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 34.07
+            },
+            {
+                "sku": "CJWJYEYE03423-A 22PINK",
+                "vid": "98EB6A85-4201-4FC3-A343-8409A046D613",
+                "taille": "N/A",
+                "couleur": "A 22pink",
+                "prix": 11.67,
+                "poids": 2000.0,
+                "stock": 73691,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 26.33,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 34.07
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1621770983780659200",
+        "nom": "Cotton Baby One-piece Cartoon Clothes",
+        "prixBase": 2.7,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/77e3e7ab-18c4-4f80-a93c-518a4f0b5ec2.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYE167635801AZ",
+                "vid": "1621770983851962368",
+                "taille": "59cm",
+                "couleur": "Rabbit",
+                "prix": 2.7,
+                "poids": 120.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
+            },
+            {
+                "sku": "CJYE167635802BY",
+                "vid": "1621770983851962369",
+                "taille": "66cm",
+                "couleur": "Rabbit",
+                "prix": 2.7,
+                "poids": 140.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.22
+            },
+            {
+                "sku": "CJYE167635803CX",
+                "vid": "1621770983856156672",
+                "taille": "73cm",
+                "couleur": "Rabbit",
+                "prix": 2.7,
+                "poids": 160.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.51,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.52
+            },
+            {
+                "sku": "CJYE167635804DW",
+                "vid": "1621770983856156673",
+                "taille": "80cm",
+                "couleur": "Rabbit",
+                "prix": 2.7,
+                "poids": 180.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.83
+            },
+            {
+                "sku": "CJYE167635805EV",
+                "vid": "1621770983860350976",
+                "taille": "90cm",
+                "couleur": "Rabbit",
+                "prix": 2.7,
+                "poids": 200.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
+            },
+            {
+                "sku": "CJYE167635807GT",
+                "vid": "1621770983860350977",
+                "taille": "66cm",
+                "couleur": "Elephant",
+                "prix": 2.7,
+                "poids": 140.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.22
+            },
+            {
+                "sku": "CJYE167635808HS",
+                "vid": "1621770983860350978",
+                "taille": "73cm",
+                "couleur": "Elephant",
+                "prix": 2.7,
+                "poids": 160.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.51,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.52
+            },
+            {
+                "sku": "CJYE167635809IR",
+                "vid": "1621770983864545280",
+                "taille": "80cm",
+                "couleur": "Elephant",
+                "prix": 2.7,
+                "poids": 180.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.83
+            },
+            {
+                "sku": "CJYE167635810JQ",
+                "vid": "1621770983864545281",
+                "taille": "90cm",
+                "couleur": "Elephant",
+                "prix": 2.7,
+                "poids": 200.0,
+                "stock": 114323,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.13
             }
         ]
     }
