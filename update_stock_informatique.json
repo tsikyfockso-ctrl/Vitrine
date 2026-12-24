@@ -11034,8 +11034,8 @@
                 "stock": 300000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.55,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
             },
             {
                 "sku": "CJBJ101233608HS",
@@ -11060,8 +11060,8 @@
                 "stock": 300000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.55,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 9.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
             },
             {
                 "sku": "CJBJ101233610JQ",
@@ -15165,8 +15165,8 @@
                 "stock": 35484,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.24,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.22
             },
             {
                 "sku": "CJXFXJSY00208-BLACK-1080P",
@@ -15178,8 +15178,8 @@
                 "stock": 35484,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.24,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.22
             },
             {
                 "sku": "CJXFXJSY00208-BLACK-480P",
@@ -15191,8 +15191,8 @@
                 "stock": 35484,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 6.24,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.22
             }
         ]
     },
@@ -15241,6 +15241,57 @@
                 "stock": 14340,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2507110535351605900",
+        "nom": "Gepp M10 Series Chip Board Load Indication",
+        "prixBase": 16.42,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/07/11/05/8e911b3c-be11-4b44-820d-9cd9b8b2a047_fine.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD242747701AZ",
+                "vid": "2507110535351606200",
+                "taille": "N/A",
+                "couleur": "GEPM10nano GPS",
+                "prix": 16.42,
+                "poids": 50.0,
+                "stock": 26448,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.22,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJYD242747702BY",
+                "vid": "2507110535351606400",
+                "taille": "N/A",
+                "couleur": "GEPM10 GPS",
+                "prix": 16.42,
+                "poids": 50.0,
+                "stock": 26448,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.22,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJYD242747703CX",
+                "vid": "2507110535351606600",
+                "taille": "N/A",
+                "couleur": "GEPM10DQ GPS",
+                "prix": 16.42,
+                "poids": 50.0,
+                "stock": 26448,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.22,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 5.2
             }
