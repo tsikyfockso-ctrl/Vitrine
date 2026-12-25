@@ -8011,8 +8011,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 18.75,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 26.28
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 22.96
             },
             {
                 "sku": "CJBJMRMB00019-AU-7COLOR",
@@ -8024,8 +8024,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 18.75,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 26.28
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 22.96
             },
             {
                 "sku": "CJBJMRMB00019-US-7COLOR",
@@ -8037,8 +8037,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 18.75,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 26.28
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 22.96
             },
             {
                 "sku": "CJBJMRMB00019-AU-GOLDEN",
@@ -8050,8 +8050,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 15.71,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 21.14
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.52
             },
             {
                 "sku": "CJBJMRMB00019-UK-GOLDEN",
@@ -8063,8 +8063,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 15.71,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 21.14
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.52
             },
             {
                 "sku": "CJBJMRMB00019-EU-GOLDEN",
@@ -8076,8 +8076,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 15.71,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 21.14
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.52
             },
             {
                 "sku": "CJBJMRMB00019-US-GOLDEN",
@@ -8089,8 +8089,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 15.71,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 21.14
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.52
             },
             {
                 "sku": "CJBJMRMB00019-GB-7COLOR",
@@ -8102,8 +8102,8 @@
                 "stock": 104914,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 18.75,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 26.28
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 22.96
             }
         ]
     },
@@ -11652,6 +11652,194 @@
                 "shippingCostFR": 7.17,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 7.37
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119828515558834177",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/08/728520d0-e2d3-4439-9942-f9c42d7154d2.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36180940001",
+                "vid": "2119828515705634817",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 93.0,
+                "stock": 10600,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.54,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 6.26
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119879243509714946",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 5.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/02/ad62d329-519e-4aea-aaa8-dec2410aae08.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36440520001",
+                "vid": "2119879243576823809",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 5.99,
+                "poids": 70.0,
+                "stock": 19900,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.36,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.7
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2112958119355150338",
+        "nom": "Googeer Herbal Health Supplement, Herbal Health Supplement Body Treatment",
+        "prixBase": 13.99,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17925408/a85053ef-0166-4e76-9a69-08721b124f2b.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP33052330001",
+                "vid": "2112958119460007937",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 13.99,
+                "poids": 82.0,
+                "stock": 225,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119896939398295553",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/22/5e8ed6bb-4e58-4202-8008-2019a7a6a237.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJMB36520390001",
+                "vid": "2119896939469598722",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 135.0,
+                "stock": 17602,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.98,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 7.28
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119796453716049922",
+        "nom": "Tanning Oils & Self Tanners,Tanning Lotion For Summer Beach Tanning – Dee,Care Product",
+        "prixBase": 2.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/20/d070458e-e798-463b-aec6-88b66529955a.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST36061350001",
+                "vid": "2119796453795741697",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.99,
+                "poids": 64.0,
+                "stock": 17884,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.23,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.56
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "49ECB590-1639-48A7-B536-81EF36013EB6",
+        "nom": "Home squat strength training fitness equipment set",
+        "prixBase": 6.52,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/2053/1570485558150.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYDQTJM01751-BLACK",
+                "vid": "B1B5C16A-D230-42AB-B6D7-6271A0C1EB10",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 6.52,
+                "poids": 1385.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 26.14
+            },
+            {
+                "sku": "CJYDQTJM01751-PURPLE",
+                "vid": "E0496C52-823C-46BA-97AA-D1B245C8FB68",
+                "taille": "N/A",
+                "couleur": "Purple",
+                "prix": 6.52,
+                "poids": 1385.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 26.14
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1356173100911300608",
+        "nom": "Fitness equipment pull-ups weight-bearing belt iron chain",
+        "prixBase": 4.2,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1612171725844.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD100309201AZ",
+                "vid": "1356173100928077824",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 4.2,
+                "poids": 520.0,
+                "stock": 30000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.59
             }
         ]
     }
