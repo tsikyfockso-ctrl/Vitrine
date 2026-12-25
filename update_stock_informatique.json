@@ -10255,7 +10255,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 11.43,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 11.67
+                "shippingCostUS": 10.74
             }
         ]
     },
@@ -12396,8 +12396,8 @@
                 "stock": 90000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 37.98,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 51.03
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 47.88
             },
             {
                 "sku": "CJJT102478202BY",
@@ -12409,8 +12409,8 @@
                 "stock": 90000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 37.98,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 51.03
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 47.88
             },
             {
                 "sku": "CJJT102478203CX",
@@ -12422,8 +12422,8 @@
                 "stock": 90000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 37.98,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 51.03
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 47.88
             }
         ]
     },
@@ -15543,6 +15543,365 @@
                 "shippingCostFR": 5.68,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 5.66
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1728343058556657664",
+        "nom": "A133 Quad-core 7-inch Children's Tablet Computer",
+        "prixBase": 22.39,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/65dace67-7117-4c89-8082-87b83b566ec5.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD190599601AZ",
+                "vid": "1728343058665709568",
+                "taille": "A33 512 8G",
+                "couleur": "Pink",
+                "prix": 22.39,
+                "poids": 570.0,
+                "stock": 75738,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.53
+            },
+            {
+                "sku": "CJYD190599602BY",
+                "vid": "1728343058757984256",
+                "taille": "8321 1g 8g",
+                "couleur": "Pink",
+                "prix": 22.39,
+                "poids": 570.0,
+                "stock": 75738,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.53
+            },
+            {
+                "sku": "CJYD190599603CX",
+                "vid": "1728343058846064640",
+                "taille": "A133 2 32G",
+                "couleur": "Pink",
+                "prix": 22.39,
+                "poids": 570.0,
+                "stock": 75738,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.53
+            },
+            {
+                "sku": "CJYD190599604DW",
+                "vid": "1728343058934145024",
+                "taille": "A33 512 8G",
+                "couleur": "Blue",
+                "prix": 22.39,
+                "poids": 570.0,
+                "stock": 75738,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.53
+            },
+            {
+                "sku": "CJYD190599605EV",
+                "vid": "1728343059026419712",
+                "taille": "8321 1g 8g",
+                "couleur": "Blue",
+                "prix": 22.39,
+                "poids": 570.0,
+                "stock": 75738,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.53
+            },
+            {
+                "sku": "CJYD190599606FU",
+                "vid": "1728343059114500096",
+                "taille": "A133 2 32G",
+                "couleur": "Blue",
+                "prix": 22.39,
+                "poids": 570.0,
+                "stock": 75738,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 11.94,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 13.53
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1552505447511502848",
+        "nom": "Desktop Computer 16g Star Vest Strip",
+        "prixBase": 35.13,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/c442223e-408f-46fb-b013-ae112a9b9d56.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT153350301AZ",
+                "vid": "1552505447599583232",
+                "taille": "N/A",
+                "couleur": "3200MHz16G Star Vest Strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350302BY",
+                "vid": "1552505447603777536",
+                "taille": "N/A",
+                "couleur": "3200MHz8G Star Vest Strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350303CX",
+                "vid": "1552505447607971840",
+                "taille": "N/A",
+                "couleur": "2666MHz16G Star Vest Strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350304DW",
+                "vid": "1552505447607971841",
+                "taille": "N/A",
+                "couleur": "2666MHz8G Star Vest Strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350305EV",
+                "vid": "1552505447607971842",
+                "taille": "N/A",
+                "couleur": "2666MHz8G common strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350306FU",
+                "vid": "1552505447612166144",
+                "taille": "N/A",
+                "couleur": "2666MHz16G common strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350307GT",
+                "vid": "1552505447612166145",
+                "taille": "N/A",
+                "couleur": "3000MHz16G Star Vest Strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            },
+            {
+                "sku": "CJJT153350308HS",
+                "vid": "1552505447616360448",
+                "taille": "N/A",
+                "couleur": "3000MHz8G Star Vest Strip",
+                "prix": 35.13,
+                "poids": 100.0,
+                "stock": 365960,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.74,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 5.84
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1424210792525467648",
+        "nom": "Network Cable Crystal Head To COM Nine-pin Router Configuration Line",
+        "prixBase": 0.6,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/8e6c0245-67e1-4010-9fa9-f668e2d2823a.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWL124387101AZ",
+                "vid": "1424210795063021568",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 0.6,
+                "poids": 120.0,
+                "stock": 30394,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1384784332413079552",
+        "nom": "Vertical Vertical Mouse Wireless Desktop Laptop Office Ergonomic Usb Mouse",
+        "prixBase": 11.08,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1618992801291.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWL109150401AZ",
+                "vid": "1384784333826560000",
+                "taille": "N/A",
+                "couleur": "Grey",
+                "prix": 11.08,
+                "poids": 193.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.86,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.28
+            },
+            {
+                "sku": "CJWL109150402BY",
+                "vid": "1384784333834948608",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 11.08,
+                "poids": 193.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.86,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.28
+            },
+            {
+                "sku": "CJWL109150403CX",
+                "vid": "1384784333843337216",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 11.08,
+                "poids": 193.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.86,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.28
+            },
+            {
+                "sku": "CJWL109150404DW",
+                "vid": "1384784333851725824",
+                "taille": "N/A",
+                "couleur": "Rechargeable  grey",
+                "prix": 11.08,
+                "poids": 193.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.86,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.28
+            },
+            {
+                "sku": "CJWL109150405EV",
+                "vid": "1384784333860114432",
+                "taille": "N/A",
+                "couleur": "Rechargeable  white",
+                "prix": 11.08,
+                "poids": 193.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.86,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.28
+            },
+            {
+                "sku": "CJWL109150406FU",
+                "vid": "1384784333868503040",
+                "taille": "N/A",
+                "couleur": "Rechargeable  black",
+                "prix": 11.08,
+                "poids": 193.0,
+                "stock": 240000,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.86,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.28
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "0706DD53-473D-42C9-82E7-72B2D2D8D571",
+        "nom": "Compatible with Apple, New MACBOOK double head usb3.0 type-c hub reader docking station hub",
+        "prixBase": 11.58,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/15503328/1312358513737.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJXFLPCD00046-GREY",
+                "vid": "38518A7E-C3BC-482E-9BBB-4DA4A4881DC3",
+                "taille": "N/A",
+                "couleur": "Grey",
+                "prix": 11.58,
+                "poids": 120.0,
+                "stock": 28789,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
+            },
+            {
+                "sku": "CJXFLPCD00046-SILVERY",
+                "vid": "71491A0B-5D8F-4CDF-8FD3-A2B06C0B7E7E",
+                "taille": "N/A",
+                "couleur": "Silvery",
+                "prix": 11.58,
+                "poids": 120.0,
+                "stock": 28789,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
             }
         ]
     }
