@@ -10848,17 +10848,43 @@
         ],
         "variantes": [
             {
-                "sku": "CJJT1567938",
-                "vid": "1572056372181741568",
+                "sku": "CJJT156793801AZ",
+                "vid": "1572056372244656128",
                 "taille": "N/A",
-                "couleur": "N/A",
+                "couleur": "Typec model",
                 "prix": 2.33,
-                "poids": 0.0,
+                "poids": 59.0,
                 "stock": 31687,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.21,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.43
+            },
+            {
+                "sku": "CJJT156793802BY",
+                "vid": "1572056372248850432",
+                "taille": "N/A",
+                "couleur": "USB model",
+                "prix": 2.33,
+                "poids": 59.0,
+                "stock": 31687,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.21,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.43
+            },
+            {
+                "sku": "CJJT156793803CX",
+                "vid": "2608190722031633900",
+                "taille": "N/A",
+                "couleur": "Black 1M",
+                "prix": 2.33,
+                "poids": 59.0,
+                "stock": 31687,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.21,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.43
             }
         ]
     },
@@ -16169,6 +16195,185 @@
                 "shippingCostFR": 20.37,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 25.35
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1643529349628432384",
+        "nom": "Home Minimalist Desktop Computer Gaming Table",
+        "prixBase": 10.17,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/04e1e2bb-5d9f-4d2f-a1df-396c926c1124.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT172579201AZ",
+                "vid": "1643529349871702016",
+                "taille": "80cm",
+                "couleur": "White",
+                "prix": 10.17,
+                "poids": 6550.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 464.32,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 323.21
+            },
+            {
+                "sku": "CJJT172579202BY",
+                "vid": "1643529349934616576",
+                "taille": "100cm",
+                "couleur": "White",
+                "prix": 10.17,
+                "poids": 8050.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 564.26,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 395.47
+            },
+            {
+                "sku": "CJJT172579203CX",
+                "vid": "1643529349997531136",
+                "taille": "120cm",
+                "couleur": "White",
+                "prix": 10.17,
+                "poids": 8550.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 664.23,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 467.71
+            },
+            {
+                "sku": "CJJT172579204DW",
+                "vid": "1643529350064640000",
+                "taille": "140cm",
+                "couleur": "White",
+                "prix": 10.17,
+                "poids": 10050.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 764.2,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 536.15
+            },
+            {
+                "sku": "CJJT172579205EV",
+                "vid": "1643529350127554560",
+                "taille": "80cm",
+                "couleur": "Black",
+                "prix": 10.17,
+                "poids": 6550.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 464.32,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 323.21
+            },
+            {
+                "sku": "CJJT172579206FU",
+                "vid": "1643529350190469120",
+                "taille": "100cm",
+                "couleur": "Black",
+                "prix": 10.17,
+                "poids": 8050.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 564.26,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 395.47
+            },
+            {
+                "sku": "CJJT172579207GT",
+                "vid": "1643529350253383680",
+                "taille": "120cm",
+                "couleur": "Black",
+                "prix": 10.17,
+                "poids": 8550.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 664.23,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 467.71
+            },
+            {
+                "sku": "CJJT172579208HS",
+                "vid": "1643529350320492544",
+                "taille": "140cm",
+                "couleur": "Black",
+                "prix": 10.17,
+                "poids": 10050.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 764.2,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 536.15
+            },
+            {
+                "sku": "CJJT172579209IR",
+                "vid": "1643529350383407104",
+                "taille": "80cm",
+                "couleur": "White Simple",
+                "prix": 10.17,
+                "poids": 6550.0,
+                "stock": 111953,
+                "shippingMethodFR": "CJPacket Sensitive Oversize Line",
+                "shippingCostFR": 393.33,
+                "shippingMethodUS": "CJPacket Sea",
+                "shippingCostUS": 273.79
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2605250210351624800",
+        "nom": "Bluetooth Indoor Hygrometer Sensor Connects To Your Phones Hotspot",
+        "prixBase": 5.8,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/88ee928a-bb37-4d9e-88ce-f6c0a3005ace.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD290222601AZ",
+                "vid": "2605250210351625300",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 5.8,
+                "poids": 69.0,
+                "stock": 7420,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.34,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.67
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1783003087511232512",
+        "nom": "Modular Plug Three-fork Gold-plated Network Modular Plug",
+        "prixBase": 5.8,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/04/24/06/1aaacfd5-c22f-4fed-a16e-76ba78b0eb3d.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLS201903502BY",
+                "vid": "1783003087586729984",
+                "taille": "1pack",
+                "couleur": "white",
+                "prix": 5.8,
+                "poids": 1700.0,
+                "stock": 13765,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 23.08,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 29.31
             }
         ]
     }
