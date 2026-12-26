@@ -12462,5 +12462,156 @@
                 "shippingCostUS": 10.66
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119887566001270786",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/00/a6180043-72d9-4f33-875a-cf205f434fa3.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST36482780001",
+                "vid": "2119887566072573954",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 150.0,
+                "stock": 18580,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.15,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2114428156606218241",
+        "nom": "Tanning Oils & Self Tanners HANCHOBIT Black Gel",
+        "prixBase": 14.99,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17927136/dd232c41-e8c0-4766-aaaf-bf3a83ecf5ec.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJMB34131990001",
+                "vid": "2114428157306667010",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 14.99,
+                "poids": 100.0,
+                "stock": 48,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119821880415612930",
+        "nom": "Tanning Oils & Self Tanners,Leg Black Foundation,Outdoor Beach Tan Moisturizing Body Moisturiz",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/10/be9ca955-3aa1-4558-9962-a74bb69a6f63.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJCZ36153710001",
+                "vid": "2119821880499499009",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 43.0,
+                "stock": 19796,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1359073393730785280",
+        "nom": "Beginner Yoga Mat Five Piece Set Of Fitness Equipment",
+        "prixBase": 6.34,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1612862858679.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJM101051201AZ",
+                "vid": "1359073395051991040",
+                "taille": "N/A",
+                "couleur": "Pink",
+                "prix": 6.34,
+                "poids": 2650.0,
+                "stock": 90000,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJM101051202BY",
+                "vid": "1359073395102322688",
+                "taille": "N/A",
+                "couleur": "Purple",
+                "prix": 6.34,
+                "poids": 2650.0,
+                "stock": 90000,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            },
+            {
+                "sku": "CJJM101051203CX",
+                "vid": "1359073395165237248",
+                "taille": "N/A",
+                "couleur": "Blue",
+                "prix": 6.34,
+                "poids": 2650.0,
+                "stock": 90000,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "0C34C8A3-3827-49F8-9887-8F32B05F5267",
+        "nom": "Little dolphin beauty equipment",
+        "prixBase": 7.17,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200807/3010791507420.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJPFMB01305-WHITE",
+                "vid": "2A36C62C-779E-475F-A7FE-8B982364A879",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 7.17,
+                "poids": 250.0,
+                "stock": 12436,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
     }
 ]
