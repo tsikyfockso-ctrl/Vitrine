@@ -16051,10 +16051,10 @@
                 "prix": 77.25,
                 "poids": 720.0,
                 "stock": 49958,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 13.65,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 15.57
             }
         ]
     },
@@ -16076,10 +16076,10 @@
                 "prix": 19.26,
                 "poids": 375.0,
                 "stock": 35394,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.26,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.42
             },
             {
                 "sku": "CJJSWLWX00001-WHITE",
@@ -16089,10 +16089,10 @@
                 "prix": 19.26,
                 "poids": 353.0,
                 "stock": 35394,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.97,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.09
             },
             {
                 "sku": "CJJSWLWX00001-WHITE UK",
@@ -16102,10 +16102,10 @@
                 "prix": 19.26,
                 "poids": 375.0,
                 "stock": 35394,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.26,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.42
             }
         ]
     },
@@ -16131,6 +16131,44 @@
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2504110909101600200",
+        "nom": "Desktop Folding Flat Computer Cellphone Bracket",
+        "prixBase": 12.11,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/04/11/09/bc3b06b7-eb99-4b71-a990-50d9e0e828d9_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ235157002BY",
+                "vid": "2504110909101600500",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 12.11,
+                "poids": 1450.0,
+                "stock": 11996,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.37,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 25.35
+            },
+            {
+                "sku": "CJSJ235157003CX",
+                "vid": "2504110909101600800",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 12.11,
+                "poids": 1450.0,
+                "stock": 11996,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.37,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 25.35
             }
         ]
     }
