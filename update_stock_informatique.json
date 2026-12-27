@@ -12474,7 +12474,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.92,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 10.71
+                "shippingCostUS": 9.99
             },
             {
                 "sku": "CJJT162242802BY",
@@ -12486,8 +12486,8 @@
                 "stock": 110764,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 13.62,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 15.32
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 13.48
             },
             {
                 "sku": "CJJT162242803CX",
@@ -12499,8 +12499,8 @@
                 "stock": 110764,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 16.29,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 22.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 19.36
             },
             {
                 "sku": "CJJT162242804DW",
@@ -12513,7 +12513,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.92,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 10.71
+                "shippingCostUS": 9.99
             },
             {
                 "sku": "CJJT162242805EV",
@@ -12525,8 +12525,8 @@
                 "stock": 110764,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 13.62,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 15.32
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 13.48
             },
             {
                 "sku": "CJJT162242806FU",
@@ -12538,8 +12538,8 @@
                 "stock": 110764,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 16.29,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 22.12
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 19.36
             },
             {
                 "sku": "CJJT162242807GT",
@@ -12551,8 +12551,8 @@
                 "stock": 110764,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 17.14,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 20.35
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 17.84
             },
             {
                 "sku": "CJJT162242808HS",
@@ -12564,8 +12564,8 @@
                 "stock": 110764,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 17.08,
-                "shippingMethodUS": "YunExpress Ordinary",
-                "shippingCostUS": 20.28
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 17.78
             },
             {
                 "sku": "CJJT162242809IR",
@@ -13231,8 +13231,8 @@
                 "stock": 14781,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.22,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.54
             }
         ]
     },
@@ -16912,6 +16912,173 @@
                 "shippingCostFR": 5.42,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 5.82
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "370A9037-B5C3-47BD-83AB-B02A7BCB6540",
+        "nom": "15-inch new computer liner bag",
+        "prixBase": 3.93,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/2051/911627848719.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSPBBJ00055-GREY-15 INCHES",
+                "vid": "5E4305B9-322A-46AD-B4E0-F73CF3AA16FD",
+                "taille": "15 inches",
+                "couleur": "Grey",
+                "prix": 3.93,
+                "poids": 310.0,
+                "stock": 74494,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.42,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.43
+            },
+            {
+                "sku": "CJJSPBBJ00055-DARK GREY-13 INCHES",
+                "vid": "7C828B07-0051-4C79-BCA1-13354D5D2497",
+                "taille": "13 inches",
+                "couleur": "Dark grey",
+                "prix": 3.93,
+                "poids": 290.0,
+                "stock": 74494,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.16,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.12
+            },
+            {
+                "sku": "CJJSPBBJ00055-DARK GREY-15 INCHES",
+                "vid": "8D6DCD13-0154-4B02-92DB-B5D2AD4583E9",
+                "taille": "15 inches",
+                "couleur": "Dark grey",
+                "prix": 3.93,
+                "poids": 310.0,
+                "stock": 74494,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.42,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.43
+            },
+            {
+                "sku": "CJJSPBBJ00055-DARK GREY-14 INCHES",
+                "vid": "C9C67F90-957C-4780-B2CB-D4AA04E74087",
+                "taille": "14 inches",
+                "couleur": "Dark grey",
+                "prix": 3.93,
+                "poids": 300.0,
+                "stock": 74494,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
+            },
+            {
+                "sku": "CJJSPBBJ00055-GREY-14 INCHES",
+                "vid": "DA61CBED-1F71-4AED-9F4E-0963F2127C15",
+                "taille": "14 inches",
+                "couleur": "Grey",
+                "prix": 3.93,
+                "poids": 300.0,
+                "stock": 74494,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.3,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
+            },
+            {
+                "sku": "CJJSPBBJ00055-GREY-13 INCHES",
+                "vid": "F56441FC-9676-405C-8610-1960D5860E48",
+                "taille": "13 inches",
+                "couleur": "Grey",
+                "prix": 3.93,
+                "poids": 290.0,
+                "stock": 74494,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.16,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.12
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1472494461123694592",
+        "nom": "Small Trendy Notebook Computer Keyboard Protective Film Colorful",
+        "prixBase": 2.08,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/627d4fa6-773e-40fe-b8f8-c79ceff5d1c4.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJPB138412901AZ",
+                "vid": "1473252759166914560",
+                "taille": "13.3inch",
+                "couleur": "Chalk",
+                "prix": 2.08,
+                "poids": 50.0,
+                "stock": 237558,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJPB138412902BY",
+                "vid": "1473252759166914561",
+                "taille": "13.3inch",
+                "couleur": "Cute planet",
+                "prix": 2.08,
+                "poids": 50.0,
+                "stock": 237558,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJPB138412903CX",
+                "vid": "1473252759171108864",
+                "taille": "13.3inch",
+                "couleur": "Forbidden City Painting",
+                "prix": 2.08,
+                "poids": 50.0,
+                "stock": 237558,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJPB138412904DW",
+                "vid": "1473252759171108865",
+                "taille": "13.3inch",
+                "couleur": "Mr. Cat",
+                "prix": 2.08,
+                "poids": 50.0,
+                "stock": 237558,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            },
+            {
+                "sku": "CJPB138412905EV",
+                "vid": "1473252759175303168",
+                "taille": "13.3inch",
+                "couleur": "Number plate",
+                "prix": 2.08,
+                "poids": 50.0,
+                "stock": 237558,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
             }
         ]
     }
