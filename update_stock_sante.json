@@ -6251,8 +6251,8 @@
                 "stock": 12253,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 9.24,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.41
             }
         ]
     },
@@ -12531,10 +12531,10 @@
                 "prix": 3.99,
                 "poids": 43.0,
                 "stock": 19796,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.0,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
             }
         ]
     },
@@ -12611,6 +12611,144 @@
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2111119362905919490",
+        "nom": "Prostate Health Capsules",
+        "prixBase": 1.9,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/ca415ec7-5140-4a95-ab09-4596c8cdfdec.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP327269601AZ",
+                "vid": "2111119363019165698",
+                "taille": "N/A",
+                "couleur": "60 tablets",
+                "prix": 1.9,
+                "poids": 64.0,
+                "stock": 9791,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.26,
+                "shippingMethodUS": "CJPacket LX Sensitive Plant",
+                "shippingCostUS": 6.76
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119926795579998209",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/12/27a033c0-25bb-43f2-9687-6be3c5d22692.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36604070001",
+                "vid": "2119926795647107073",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 49.0,
+                "stock": 17080,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119921100201578497",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/14/909e8541-53e9-4773-83e0-51bef5a58658.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36589020001",
+                "vid": "2119921100268687361",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 16.0,
+                "stock": 15360,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.67,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2112944607886098433",
+        "nom": "Tanning Oils & Self Tanners Mild Darkening Cream",
+        "prixBase": 13.99,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17925408/cff30a0e-8f4d-4117-a660-d48e54c8256c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST33015680001",
+                "vid": "2112944608079036417",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 13.99,
+                "poids": 140.0,
+                "stock": 325,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "5B912946-D3A1-4BCD-B1D5-6E45D30E80D6",
+        "nom": "High and low position pull rod handle fitness equipment",
+        "prixBase": 3.36,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200409/1497364901267.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYDQTJM00502-SINGLE",
+                "vid": "2FC53908-A56A-44AB-AAB6-A89666D02C8D",
+                "taille": "N/A",
+                "couleur": "Single",
+                "prix": 3.36,
+                "poids": 220.0,
+                "stock": 27795,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYDQTJM00502-ONE PAIR",
+                "vid": "43B80B61-6E74-4A6D-8F79-87F243D162B4",
+                "taille": "N/A",
+                "couleur": "One Pair",
+                "prix": 3.36,
+                "poids": 420.0,
+                "stock": 27795,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.02,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.11
             }
         ]
     }
