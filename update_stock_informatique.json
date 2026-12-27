@@ -16401,5 +16401,55 @@
                 "shippingCostUS": 0.0
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "8D4BCD9B-D396-4E7D-9463-7BF1015AF32F",
+        "nom": "Expand USB to HDMI adapter",
+        "prixBase": 14.34,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200523/2455448378934.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSWLWL00027-SILVER",
+                "vid": "0B69AF65-C849-4FCF-9BCD-8D908400A877",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 14.34,
+                "poids": 170.0,
+                "stock": 12270,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.68
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1456892940344496128",
+        "nom": "Bicycle Protection Rear Wheel Hub Bearing",
+        "prixBase": 1.54,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/24f4a396-1fb6-4e62-be0e-881c01ff5b6c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJZX134425601AZ",
+                "vid": "1456892940411604992",
+                "taille": "N/A",
+                "couleur": "Picture color",
+                "prix": 1.54,
+                "poids": 40.0,
+                "stock": 46789,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.97,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.2
+            }
+        ]
     }
 ]
