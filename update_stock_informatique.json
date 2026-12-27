@@ -10278,9 +10278,9 @@
                 "poids": 170.0,
                 "stock": 160000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 6.66,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 6.59,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.88
             },
             {
                 "sku": "CJJT112229102BY",
@@ -10291,9 +10291,9 @@
                 "poids": 140.0,
                 "stock": 160000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 6.66,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 6.26,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.35
             },
             {
                 "sku": "CJJT112229103CX",
@@ -10304,9 +10304,9 @@
                 "poids": 190.0,
                 "stock": 160000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 6.9,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 6.82,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.23
             },
             {
                 "sku": "CJJT112229104DW",
@@ -10317,9 +10317,9 @@
                 "poids": 340.0,
                 "stock": 160000,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 6.66,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 8.92,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 9.48
             }
         ]
     },
@@ -16449,6 +16449,469 @@
                 "shippingCostFR": 4.97,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 5.2
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2512150643331608000",
+        "nom": "Portable And Minimalist Home Tablet Computer",
+        "prixBase": 51.41,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/12/15/03/e920d52b-4cac-488f-8714-7737e8f39564_fine.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD264504301AZ",
+                "vid": "2512150643331608300",
+                "taille": "EU",
+                "couleur": "Orange",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504302BY",
+                "vid": "2512150643331608400",
+                "taille": "US",
+                "couleur": "Orange",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504303CX",
+                "vid": "2512150643331608600",
+                "taille": "UK",
+                "couleur": "Orange",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504304DW",
+                "vid": "2512150643331608800",
+                "taille": "AU",
+                "couleur": "Orange",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504305EV",
+                "vid": "2512150643331608900",
+                "taille": "EU",
+                "couleur": "Gray",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504306FU",
+                "vid": "2512150643331609100",
+                "taille": "US",
+                "couleur": "Gray",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504307GT",
+                "vid": "2512150643331609300",
+                "taille": "UK",
+                "couleur": "Gray",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504308HS",
+                "vid": "2512150643331609500",
+                "taille": "AU",
+                "couleur": "Gray",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504309IR",
+                "vid": "2512150643331609600",
+                "taille": "EU",
+                "couleur": "Azure",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504310JQ",
+                "vid": "2512150643331609800",
+                "taille": "US",
+                "couleur": "Azure",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504311KP",
+                "vid": "2512150643341600000",
+                "taille": "UK",
+                "couleur": "Azure",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504312LO",
+                "vid": "2512150643341600100",
+                "taille": "AU",
+                "couleur": "Azure",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504313MN",
+                "vid": "2512150643341600300",
+                "taille": "EU",
+                "couleur": "Titanium Gold",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504314NM",
+                "vid": "2512150643341600500",
+                "taille": "US",
+                "couleur": "Titanium Gold",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504315OL",
+                "vid": "2512150643341600800",
+                "taille": "UK",
+                "couleur": "Titanium Gold",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            },
+            {
+                "sku": "CJYD264504316PK",
+                "vid": "2512150643341601000",
+                "taille": "AU",
+                "couleur": "Titanium Gold",
+                "prix": 51.41,
+                "poids": 1050.0,
+                "stock": 126427,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 14.83,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 21.64
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1409017335183970304",
+        "nom": "The New Aluminum Alloy Double-layer Computer Stand",
+        "prixBase": 11.92,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/c7cc83d3-3d6a-474d-945e-811f33b4c60c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJPB119315601AZ",
+                "vid": "1409017336618422272",
+                "taille": "N/A",
+                "couleur": "Grey",
+                "prix": 11.92,
+                "poids": 850.0,
+                "stock": 56163,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.51,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.82
+            },
+            {
+                "sku": "CJPB119315602BY",
+                "vid": "1409017336631005184",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 11.92,
+                "poids": 850.0,
+                "stock": 56163,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.51,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.82
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1362578590809591808",
+        "nom": "External Desktop Computer Notebook External Independent Audio Converter",
+        "prixBase": 8.13,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1613698183983.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJY101512301AZ",
+                "vid": "1362578592231460864",
+                "taille": "USB",
+                "couleur": "A",
+                "prix": 8.13,
+                "poids": 220.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJJY101512302BY",
+                "vid": "1362578592277598208",
+                "taille": "USB",
+                "couleur": "B",
+                "prix": 8.13,
+                "poids": 220.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJJY101512303CX",
+                "vid": "1362578592323735552",
+                "taille": "USB",
+                "couleur": "C",
+                "prix": 8.13,
+                "poids": 220.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJJY101512304DW",
+                "vid": "1362578592369872896",
+                "taille": "USB",
+                "couleur": "D",
+                "prix": 8.13,
+                "poids": 220.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2411110910091623800",
+        "nom": "Multi Functional Car Dining Wheel Laptop Stand",
+        "prixBase": 1.26,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/11/11/09/8f0ea1c1-12b1-418b-87ae-4bb8dd197fab_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD219121101AZ",
+                "vid": "2411110910091624000",
+                "taille": "N/A",
+                "couleur": "Large Black 42x28cm",
+                "prix": 1.26,
+                "poids": 830.0,
+                "stock": 62164,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.26,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.51
+            },
+            {
+                "sku": "CJYD219121102BY",
+                "vid": "2411110910091624200",
+                "taille": "N/A",
+                "couleur": "Foldable beverage cup holder",
+                "prix": 1.26,
+                "poids": 820.0,
+                "stock": 62164,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.12,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.35
+            },
+            {
+                "sku": "CJYD219121103CX",
+                "vid": "2411110910091624300",
+                "taille": "N/A",
+                "couleur": "Black 9689",
+                "prix": 1.26,
+                "poids": 825.0,
+                "stock": 62164,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.2,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.42
+            },
+            {
+                "sku": "CJYD219121104DW",
+                "vid": "2411110910091624500",
+                "taille": "N/A",
+                "couleur": "9365A Matte black",
+                "prix": 1.26,
+                "poids": 830.0,
+                "stock": 62164,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.26,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.51
+            },
+            {
+                "sku": "CJYD219121105EV",
+                "vid": "2411110910091624700",
+                "taille": "N/A",
+                "couleur": "9365B Wood grain black",
+                "prix": 1.26,
+                "poids": 830.0,
+                "stock": 62164,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.26,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 15.51
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1600681313445621760",
+        "nom": "4G Wireless Router Portable Wifi Card",
+        "prixBase": 5.42,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/c155971e-0014-4c15-a1fd-9e3c019e2d0d.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWL163200601AZ",
+                "vid": "1601131642121367552",
+                "taille": "N/A",
+                "couleur": "Cardfree version",
+                "prix": 5.42,
+                "poids": 75.0,
+                "stock": 48828,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.42,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.82
+            },
+            {
+                "sku": "CJWL163200602BY",
+                "vid": "1601131642125561856",
+                "taille": "N/A",
+                "couleur": "External antenna",
+                "prix": 5.42,
+                "poids": 75.0,
+                "stock": 48828,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.42,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.82
+            },
+            {
+                "sku": "CJWL163200603CX",
+                "vid": "1601131642125561857",
+                "taille": "N/A",
+                "couleur": "Recharge version",
+                "prix": 5.42,
+                "poids": 75.0,
+                "stock": 48828,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.42,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.82
+            },
+            {
+                "sku": "CJWL163200604DW",
+                "vid": "1601131642125561858",
+                "taille": "N/A",
+                "couleur": "Plug in global version",
+                "prix": 5.42,
+                "poids": 75.0,
+                "stock": 48828,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.42,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.82
             }
         ]
     }
