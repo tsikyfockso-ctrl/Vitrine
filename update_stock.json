@@ -64296,8 +64296,8 @@
                 "stock": 58133,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.55,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.58
             },
             {
                 "sku": "CJNSSYLY11391-XL-BLACK",
@@ -64309,8 +64309,8 @@
                 "stock": 58133,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.93,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.04
             },
             {
                 "sku": "CJNSSYLY11391-L-BLACK",
@@ -64321,9 +64321,9 @@
                 "poids": 340.0,
                 "stock": 58133,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.55,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 8.8,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.88
             },
             {
                 "sku": "CJNSSYLY11391-M-BLACK",
@@ -64335,8 +64335,8 @@
                 "stock": 58133,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.68,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.73
             }
         ]
     },
@@ -72224,7 +72224,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.58,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 13.25
+                "shippingCostUS": 12.17
             },
             {
                 "sku": "CJMY191764002BY",
@@ -72237,7 +72237,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 12.83,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 13.6
+                "shippingCostUS": 12.48
             },
             {
                 "sku": "CJMY191764003CX",
@@ -72250,7 +72250,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 13.08,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 13.96
+                "shippingCostUS": 12.81
             }
         ]
     },
@@ -81055,6 +81055,173 @@
                 "shippingCostFR": 11.81,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 11.22
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2508100851441619500",
+        "nom": "Lady Sexy Sling Three-dimensional Flower Dress",
+        "prixBase": 15.92,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/b0d067e0-a979-4ac2-b942-b851e2d2de52.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY245244901AZ",
+                "vid": "2508100851441619700",
+                "taille": "S",
+                "couleur": "Rose Red",
+                "prix": 15.92,
+                "poids": 470.0,
+                "stock": 38089,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.66,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.8
+            },
+            {
+                "sku": "CJLY245244902BY",
+                "vid": "2508100851441619900",
+                "taille": "M",
+                "couleur": "Rose Red",
+                "prix": 15.92,
+                "poids": 480.0,
+                "stock": 38089,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.79,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJLY245244903CX",
+                "vid": "2508100851451610000",
+                "taille": "L",
+                "couleur": "Rose Red",
+                "prix": 15.92,
+                "poids": 490.0,
+                "stock": 38089,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.91,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.11
+            },
+            {
+                "sku": "CJLY245244904DW",
+                "vid": "2508100851451610200",
+                "taille": "XL",
+                "couleur": "Rose Red",
+                "prix": 15.92,
+                "poids": 500.0,
+                "stock": 38089,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.26
+            },
+            {
+                "sku": "CJLY245244905EV",
+                "vid": "2508100851451610400",
+                "taille": "XXL",
+                "couleur": "Rose Red",
+                "prix": 15.92,
+                "poids": 510.0,
+                "stock": 38089,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.16,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.43
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2408190333221616800",
+        "nom": "Round Neck Printing Dress Women",
+        "prixBase": 7.13,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/1de56af2-3626-4e01-9163-abee75cf2a1e.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY211408201AZ",
+                "vid": "2408190333221616900",
+                "taille": "S",
+                "couleur": "Color",
+                "prix": 7.13,
+                "poids": 370.0,
+                "stock": 77487,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
+            },
+            {
+                "sku": "CJLY211408202BY",
+                "vid": "2408190333221617100",
+                "taille": "M",
+                "couleur": "Color",
+                "prix": 7.13,
+                "poids": 390.0,
+                "stock": 77487,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.45,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.65
+            },
+            {
+                "sku": "CJLY211408203CX",
+                "vid": "2408190333221617200",
+                "taille": "L",
+                "couleur": "Color",
+                "prix": 7.13,
+                "poids": 410.0,
+                "stock": 77487,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.89,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.95
+            },
+            {
+                "sku": "CJLY211408204DW",
+                "vid": "2408190333221617400",
+                "taille": "XL",
+                "couleur": "Color",
+                "prix": 7.13,
+                "poids": 430.0,
+                "stock": 77487,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.14,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.26
+            },
+            {
+                "sku": "CJLY211408205EV",
+                "vid": "2408190333221617600",
+                "taille": "XXL",
+                "couleur": "Color",
+                "prix": 7.13,
+                "poids": 450.0,
+                "stock": 77487,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.41,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.56
+            },
+            {
+                "sku": "CJLY211408206FU",
+                "vid": "2408190333221617700",
+                "taille": "XXXL",
+                "couleur": "Color",
+                "prix": 7.13,
+                "poids": 470.0,
+                "stock": 77487,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 10.66,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.8
             }
         ]
     }
