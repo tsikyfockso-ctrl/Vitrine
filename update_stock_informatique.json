@@ -17131,5 +17131,69 @@
                 "shippingCostUS": 6.52
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "6F7947A0-CE32-46CD-A303-C0CBAD108197",
+        "nom": "New men's shoulder fashion computer bag",
+        "prixBase": 9.37,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200717/5881542158414.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSPBBJ00115-A-15INCH",
+                "vid": "2F9B338A-2244-448E-943F-1567F546AB8A",
+                "taille": "15inch",
+                "couleur": "A",
+                "prix": 9.37,
+                "poids": 1030.0,
+                "stock": 49277,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.68
+            },
+            {
+                "sku": "CJJSPBBJ00115-B-17INCH",
+                "vid": "4A1BEAB5-FBB0-466E-8B18-4B20C98EA185",
+                "taille": "17inch",
+                "couleur": "B",
+                "prix": 9.37,
+                "poids": 1050.0,
+                "stock": 49277,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 16.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 19.0
+            },
+            {
+                "sku": "CJJSPBBJ00115-B-15INCH",
+                "vid": "77A9B8D9-C0D5-49A3-98BC-D0C13FC9997F",
+                "taille": "15inch",
+                "couleur": "B",
+                "prix": 9.37,
+                "poids": 1030.0,
+                "stock": 49277,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.82,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.68
+            },
+            {
+                "sku": "CJJSPBBJ00115-A-17INCH",
+                "vid": "8DEF4D96-025C-4369-827D-A0334F0AF216",
+                "taille": "17inch",
+                "couleur": "A",
+                "prix": 9.37,
+                "poids": 1050.0,
+                "stock": 49277,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 16.04,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 19.0
+            }
+        ]
     }
 ]
