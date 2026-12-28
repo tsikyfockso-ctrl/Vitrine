@@ -55942,7 +55942,7 @@
                 "poids": 55.0,
                 "stock": 295012,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.03,
+                "shippingCostFR": 5.16,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 5.33
             }
@@ -55968,8 +55968,8 @@
                 "stock": 37474,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.42,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.43
             },
             {
                 "sku": "CJWJYEYE03732-PINK-ONE SIZE",
@@ -55981,8 +55981,8 @@
                 "stock": 37474,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.42,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.43
             },
             {
                 "sku": "CJWJYEYE03732-LIGHT GREY-ONE SIZE",
@@ -55994,8 +55994,8 @@
                 "stock": 37474,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.42,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.43
             }
         ]
     },
@@ -56098,6 +56098,31 @@
                 "shippingCostFR": 0.0,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "15AC1260-B3D2-4776-9875-5440D0FD7B5D",
+        "nom": "1pc 30cm Creative Kawaii Plush Cat Toys Soft Stuffed Down Cotton Pillow Cartoon Animal Kids Baby Doll Birthday Christmas Gift",
+        "prixBase": 3.75,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1532912957767-QQ截图20180730090846.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWJWJMR00227-30CM",
+                "vid": "B6439CB6-80F2-4CDD-9BD6-CFEC6573BE0E",
+                "taille": "N/A",
+                "couleur": "30cm",
+                "prix": 3.75,
+                "poids": 370.0,
+                "stock": 10172,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.18,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.34
             }
         ]
     }
