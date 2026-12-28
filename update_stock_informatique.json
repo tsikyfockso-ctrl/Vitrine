@@ -17081,5 +17081,55 @@
                 "shippingCostUS": 5.2
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1368768320605655040",
+        "nom": "5 Axis CNC Breakout Board Interface Mach3 CNC Router Kit",
+        "prixBase": 6.82,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1615174501941.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWL103436401AZ",
+                "vid": "1368768322342096896",
+                "taille": "N/A",
+                "couleur": "CW1",
+                "prix": 6.82,
+                "poids": 337.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.76,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.84
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1661014679411494912",
+        "nom": "Temperature control hub Shenguang synchronous controller",
+        "prixBase": 4.12,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/879cf333-9b50-4abb-a18d-d28d61f9ebc2.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT176366001AZ",
+                "vid": "1661014679478603776",
+                "taille": "N/A",
+                "couleur": "Black",
+                "prix": 4.12,
+                "poids": 150.0,
+                "stock": 13309,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.36,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.52
+            }
+        ]
     }
 ]
