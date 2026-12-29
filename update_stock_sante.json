@@ -10184,8 +10184,8 @@
                 "prix": 0.79,
                 "poids": 170.0,
                 "stock": 29653,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             },
@@ -10197,8 +10197,8 @@
                 "prix": 0.79,
                 "poids": 170.0,
                 "stock": 29653,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             },
@@ -10210,8 +10210,8 @@
                 "prix": 0.79,
                 "poids": 170.0,
                 "stock": 29653,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             },
@@ -10223,8 +10223,8 @@
                 "prix": 0.79,
                 "poids": 170.0,
                 "stock": 29653,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.63,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
             }
@@ -13935,6 +13935,183 @@
                 "shippingCostFR": 7.17,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 7.37
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119829009362632705",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/07/8efa6f16-92e5-4ee4-831d-73a21e4e9947.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36183860001",
+                "vid": "2119829009446518785",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 18.0,
+                "stock": 19916,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.7,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119828743030960129",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.12,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/08/a9516669-2f7b-4f73-88ce-0e83b51f0c06.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36182120001",
+                "vid": "2119828743106457601",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.12,
+                "poids": 53.0,
+                "stock": 17566,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.11,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.23
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119927823083814914",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 3.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/12/283618d7-3074-40db-967d-cda966b44329.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36606800001",
+                "vid": "2119927823146729473",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 3.99,
+                "poids": 128.0,
+                "stock": 14648,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.92,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 6.97
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2135366798143393794",
+        "nom": "Hoegoa Batana Oils Scalp and Hair Mask in a Jar, 100 g",
+        "prixBase": 3.61,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/17978976/bb4fdd8a-c0bf-4859-a0b2-9d11ddb2fcc3.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSL38579750001",
+                "vid": "2135366798294388737",
+                "taille": "100 g",
+                "couleur": "1 Jar",
+                "prix": 3.61,
+                "poids": 132.4,
+                "stock": 324,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "N/A",
+                "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "727D8211-2668-4D38-9A46-1C9D14CC4176",
+        "nom": "Beauty face washing instrument",
+        "prixBase": 11.44,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200608/1015583526026.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJMRDD00125-PINK LUXURY",
+                "vid": "30E8F781-72B2-4C86-AE18-FF85AF276A79",
+                "taille": "N/A",
+                "couleur": "Pink luxury",
+                "prix": 11.44,
+                "poids": 600.0,
+                "stock": 65559,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 14.06
+            },
+            {
+                "sku": "CJBJMRDD00125-BASICS",
+                "vid": "4329E5D6-E495-4E13-9C2B-B3C82FE85DF7",
+                "taille": "N/A",
+                "couleur": "Basics",
+                "prix": 11.44,
+                "poids": 600.0,
+                "stock": 65559,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 14.06
+            },
+            {
+                "sku": "CJBJMRDD00125-CLASSIC STYLE",
+                "vid": "CB2C73EF-F2B9-4070-BFBD-D523512CE2E9",
+                "taille": "N/A",
+                "couleur": "Classic style",
+                "prix": 11.44,
+                "poids": 600.0,
+                "stock": 65559,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 14.06
+            },
+            {
+                "sku": "CJBJMRDD00125-WHITE LUXURY",
+                "vid": "EADC95EF-4F38-4444-A36E-16C666EED6C8",
+                "taille": "N/A",
+                "couleur": "White luxury",
+                "prix": 11.44,
+                "poids": 600.0,
+                "stock": 65559,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 14.06
+            },
+            {
+                "sku": "CJBJMRDD00125-MACARONE DELUXE",
+                "vid": "F83A1888-5702-42B3-BFBC-CAB31AED273F",
+                "taille": "N/A",
+                "couleur": "Macarone Deluxe",
+                "prix": 11.44,
+                "poids": 600.0,
+                "stock": 65559,
+                "shippingMethodFR": "N/A",
+                "shippingCostFR": 0.0,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 14.06
             }
         ]
     }
