@@ -11566,7 +11566,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.49,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.95
+                "shippingCostUS": 5.85
             },
             {
                 "sku": "CJYE110163902BY",
@@ -24707,8 +24707,8 @@
                 "stock": 60570,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.28,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.37
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
             },
             {
                 "sku": "CJYE188114802BY",
@@ -24720,8 +24720,8 @@
                 "stock": 60570,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.4,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.54
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.2
             },
             {
                 "sku": "CJYE188114803CX",
@@ -24733,8 +24733,8 @@
                 "stock": 60570,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.53,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.72
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
             },
             {
                 "sku": "CJYE188114804DW",
@@ -24746,8 +24746,8 @@
                 "stock": 60570,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.66,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 7.9
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.5
             },
             {
                 "sku": "CJYE188114805EV",
@@ -24759,8 +24759,8 @@
                 "stock": 60570,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 7.78,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 8.07
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.66
             }
         ]
     },
@@ -25339,8 +25339,8 @@
                 "stock": 112715,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 29.62,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 36.46
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 37.1
             },
             {
                 "sku": "CJYD179289404DW",
@@ -25378,8 +25378,8 @@
                 "stock": 112715,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 29.62,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 36.46
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 37.1
             },
             {
                 "sku": "CJYD179289407GT",
@@ -25417,8 +25417,8 @@
                 "stock": 112715,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 29.62,
-                "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 36.46
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 37.1
             }
         ]
     },
@@ -36692,6 +36692,160 @@
                 "shippingCostFR": 8.04,
                 "shippingMethodUS": "N/A",
                 "shippingCostUS": 0.0
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "FE8ACD8C-5D70-4676-B4E5-DF831F4E6AAE",
+        "nom": "Baby crawling cotton clothes",
+        "prixBase": 15.16,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/16013088/875693988314.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWJNHNT03610-AS SHOWN-90CM",
+                "vid": "06BE1450-C04B-41E8-A89F-B689F4A34E2B",
+                "taille": "90cm",
+                "couleur": "As shown",
+                "prix": 15.16,
+                "poids": 250.0,
+                "stock": 61575,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.66,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.5
+            },
+            {
+                "sku": "CJWJNHNT03610-AS SHOWN-80CM",
+                "vid": "270EF1B4-FBB5-47BE-A461-FE4922BE2C73",
+                "taille": "80cm",
+                "couleur": "As shown",
+                "prix": 15.16,
+                "poids": 240.0,
+                "stock": 61575,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.53,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.36
+            },
+            {
+                "sku": "CJWJNHNT03610-AS SHOWN-59CM",
+                "vid": "2ECEA612-2743-495C-8675-F3E617E54047",
+                "taille": "59cm",
+                "couleur": "As shown",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 61575,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.14,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.9
+            },
+            {
+                "sku": "CJWJNHNT03610-AS SHOWN-73CM",
+                "vid": "66381D98-0A38-490A-83A0-249A32D70194",
+                "taille": "73cm",
+                "couleur": "As shown",
+                "prix": 15.16,
+                "poids": 230.0,
+                "stock": 61575,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.4,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.2
+            },
+            {
+                "sku": "CJWJNHNT03610-AS SHOWN-66CM",
+                "vid": "F151E558-A36A-4303-AC1A-8F78FEAE9912",
+                "taille": "66cm",
+                "couleur": "As shown",
+                "prix": 15.16,
+                "poids": 220.0,
+                "stock": 61575,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2407300543101626800",
+        "nom": "Summer Clothes Short-sleeve Baby Jumpsuit",
+        "prixBase": 2.75,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/d8975519-1070-48a9-bcd8-6443145767b3.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYE209690401AZ",
+                "vid": "2407300543101627000",
+                "taille": "66cm",
+                "couleur": "Rainbow Cloud Pink",
+                "prix": 2.75,
+                "poids": 120.0,
+                "stock": 65869,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.99,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.91
+            },
+            {
+                "sku": "CJYE209690402BY",
+                "vid": "2407300543101627200",
+                "taille": "73cm",
+                "couleur": "Rainbow Cloud Pink",
+                "prix": 2.75,
+                "poids": 130.0,
+                "stock": 65869,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.12,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.06
+            },
+            {
+                "sku": "CJYE209690403CX",
+                "vid": "2407300543101627400",
+                "taille": "80cm",
+                "couleur": "Rainbow Cloud Pink",
+                "prix": 2.75,
+                "poids": 140.0,
+                "stock": 65869,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.24,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.22
+            },
+            {
+                "sku": "CJYE209690404DW",
+                "vid": "2407300543101627500",
+                "taille": "59cm",
+                "couleur": "Rainbow Cloud Pink",
+                "prix": 2.75,
+                "poids": 150.0,
+                "stock": 65869,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.38,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.36
+            },
+            {
+                "sku": "CJYE209690405EV",
+                "vid": "2407300543101627700",
+                "taille": "90cm",
+                "couleur": "Rainbow Cloud Pink",
+                "prix": 2.75,
+                "poids": 160.0,
+                "stock": 65869,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.51,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.52
             }
         ]
     }
