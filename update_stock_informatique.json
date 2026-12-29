@@ -17195,5 +17195,30 @@
                 "shippingCostUS": 19.0
             }
         ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1384795445959725056",
+        "nom": "28pcs Universal Laptop AC DC Jack Power Supply Adapter Connector Plug",
+        "prixBase": 3.04,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1618995821195.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJWL109173201AZ",
+                "vid": "1384795447322873856",
+                "taille": "N/A",
+                "couleur": "28 piece set",
+                "prix": 3.04,
+                "poids": 165.0,
+                "stock": 40000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 6.57,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.6
+            }
+        ]
     }
 ]
