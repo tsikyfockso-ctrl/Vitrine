@@ -129692,9 +129692,9 @@
                 "poids": 1000.0,
                 "stock": 6403,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 17.24,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingCostFR": 16.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.72
             }
         ]
     },
@@ -143404,8 +143404,8 @@
                 "stock": 32301,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 8.3,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.27
             }
         ]
     },
@@ -148943,7 +148943,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 4.95,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.2
+                "shippingCostUS": 5.15
             }
         ]
     },
@@ -163018,6 +163018,328 @@
                 "shippingCostFR": 5.74,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 6.32
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1697498373986721792",
+        "nom": "Multifunctional Five-in-one Cup Brush Long Handle Kitchen Gadgets",
+        "prixBase": 1.21,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/9ad7978e-a3f7-43b5-8cba-16597ac9ef87.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD183597401AZ",
+                "vid": "1697498374066413568",
+                "taille": "N/A",
+                "couleur": "Orange",
+                "prix": 1.21,
+                "poids": 220.0,
+                "stock": 26612,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            },
+            {
+                "sku": "CJYD183597402BY",
+                "vid": "1697498374133522432",
+                "taille": "N/A",
+                "couleur": "Light Green",
+                "prix": 1.21,
+                "poids": 220.0,
+                "stock": 26612,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 7.28,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.05
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2502240323291602500",
+        "nom": "5A Super Three-in-one Data Cable Charging Cable",
+        "prixBase": 0.76,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/02/24/03/aabc90ab-0f14-4623-8599-fc0381b703a5_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD230526901AZ",
+                "vid": "2502240323291602700",
+                "taille": "Cerulean Blue 66W",
+                "couleur": "0.6M",
+                "prix": 0.76,
+                "poids": 50.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJYD230526902BY",
+                "vid": "2502240323291602900",
+                "taille": "Cherry Pink 66W",
+                "couleur": "0.6M",
+                "prix": 0.76,
+                "poids": 50.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJYD230526903CX",
+                "vid": "2502240323291603100",
+                "taille": "Matcha Green 66W",
+                "couleur": "0.6M",
+                "prix": 0.76,
+                "poids": 50.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJYD230526904DW",
+                "vid": "2502240323291603300",
+                "taille": "Cerulean Blue 15W",
+                "couleur": "0.6M",
+                "prix": 0.76,
+                "poids": 50.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.1,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJYD230526905EV",
+                "vid": "2502240323291603500",
+                "taille": "Cerulean Blue 66W",
+                "couleur": "1 M",
+                "prix": 0.76,
+                "poids": 58.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.2,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.35
+            },
+            {
+                "sku": "CJYD230526906FU",
+                "vid": "2502240323291603700",
+                "taille": "Cherry Pink 66W",
+                "couleur": "1 M",
+                "prix": 0.76,
+                "poids": 58.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.2,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.35
+            },
+            {
+                "sku": "CJYD230526907GT",
+                "vid": "2502240323291603900",
+                "taille": "Matcha Green 66W",
+                "couleur": "1 M",
+                "prix": 0.76,
+                "poids": 58.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.2,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.35
+            },
+            {
+                "sku": "CJYD230526908HS",
+                "vid": "2502240323291604100",
+                "taille": "Cerulean Blue 15W",
+                "couleur": "1 M",
+                "prix": 0.76,
+                "poids": 58.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.2,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.35
+            },
+            {
+                "sku": "CJYD230526909IR",
+                "vid": "2502240323291604300",
+                "taille": "Cerulean Blue 66W",
+                "couleur": "1.5 M",
+                "prix": 0.76,
+                "poids": 70.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.36,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.62
+            },
+            {
+                "sku": "CJYD230526910JQ",
+                "vid": "2502240323291604500",
+                "taille": "Cherry Pink 66W",
+                "couleur": "1.5 M",
+                "prix": 0.76,
+                "poids": 70.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.36,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.62
+            },
+            {
+                "sku": "CJYD230526911KP",
+                "vid": "2502240323291604600",
+                "taille": "Matcha Green 66W",
+                "couleur": "1.5 M",
+                "prix": 0.76,
+                "poids": 70.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.36,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.62
+            },
+            {
+                "sku": "CJYD230526912LO",
+                "vid": "2502240323291604800",
+                "taille": "Cerulean Blue 15W",
+                "couleur": "1.5 M",
+                "prix": 0.76,
+                "poids": 70.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.36,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.62
+            },
+            {
+                "sku": "CJYD230526913MN",
+                "vid": "2502240323291605000",
+                "taille": "Cerulean Blue 66W",
+                "couleur": "2M",
+                "prix": 0.76,
+                "poids": 90.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.61,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 6.09
+            },
+            {
+                "sku": "CJYD230526914NM",
+                "vid": "2502240323291605200",
+                "taille": "Cherry Pink 66W",
+                "couleur": "2M",
+                "prix": 0.76,
+                "poids": 90.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.61,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 6.09
+            },
+            {
+                "sku": "CJYD230526915OL",
+                "vid": "2502240323291605500",
+                "taille": "Matcha Green 66W",
+                "couleur": "2M",
+                "prix": 0.76,
+                "poids": 90.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.61,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 6.09
+            },
+            {
+                "sku": "CJYD230526916PK",
+                "vid": "2502240323291605600",
+                "taille": "Cerulean Blue 15W",
+                "couleur": "2M",
+                "prix": 0.76,
+                "poids": 90.0,
+                "stock": 126293,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.61,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 6.09
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "F0FB7658-3347-4A61-811B-4F1707E450B4",
+        "nom": "Desktop home speakers",
+        "prixBase": 9.12,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200624/4271677934982.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJXFJTYP00153-BLACK-BLUETOOTH",
+                "vid": "5793F3AF-0C77-403A-AF0E-2164817EAAFB",
+                "taille": "Bluetooth",
+                "couleur": "Black",
+                "prix": 9.12,
+                "poids": 1430.0,
+                "stock": 45975,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.15,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 25.02
+            },
+            {
+                "sku": "CJXFJTYP00153-BLACK-STANDARD",
+                "vid": "C116C3C5-B8B4-4457-804C-21BBD471E7CE",
+                "taille": "Standard",
+                "couleur": "Black",
+                "prix": 9.12,
+                "poids": 1430.0,
+                "stock": 45975,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.15,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 25.02
+            },
+            {
+                "sku": "CJXFJTYP00153-WHITE-STANDARD",
+                "vid": "C7131151-FBFB-46E5-92BA-8CBC63A9335E",
+                "taille": "Standard",
+                "couleur": "White",
+                "prix": 9.12,
+                "poids": 1430.0,
+                "stock": 45975,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.15,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 25.02
+            },
+            {
+                "sku": "CJXFJTYP00153-WHITE-BLUETOOTH",
+                "vid": "ECEFF23D-7AE8-46ED-966F-8AF7C9C9DB9E",
+                "taille": "Bluetooth",
+                "couleur": "White",
+                "prix": 9.12,
+                "poids": 1430.0,
+                "stock": 45975,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 20.15,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 25.02
             }
         ]
     }
