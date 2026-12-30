@@ -14990,7 +14990,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 5.34,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.45
+                "shippingCostUS": 5.39
             }
         ]
     },
@@ -17717,6 +17717,70 @@
                 "shippingCostFR": 5.22,
                 "shippingMethodUS": "Jewel Shipping",
                 "shippingCostUS": 2.54
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1468442119143297024",
+        "nom": "Desktop Computer Bluetooth Speaker Phone Holder",
+        "prixBase": 8.98,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/aa7970ee-2e7e-42be-bec1-15e241cbcf5c.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ137491201AZ",
+                "vid": "1468457457339731968",
+                "taille": "USB",
+                "couleur": "Black",
+                "prix": 8.98,
+                "poids": 1000.0,
+                "stock": 176815,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 16.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.72
+            },
+            {
+                "sku": "CJSJ137491202BY",
+                "vid": "1468457457339731969",
+                "taille": "USB",
+                "couleur": "Blue",
+                "prix": 8.98,
+                "poids": 1000.0,
+                "stock": 176815,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 16.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.72
+            },
+            {
+                "sku": "CJSJ137491203CX",
+                "vid": "1468457457343926272",
+                "taille": "USB",
+                "couleur": "Green",
+                "prix": 8.98,
+                "poids": 1000.0,
+                "stock": 176815,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 16.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.72
+            },
+            {
+                "sku": "CJSJ137491204DW",
+                "vid": "1468457457343926273",
+                "taille": "USB",
+                "couleur": "Red",
+                "prix": 8.98,
+                "poids": 1000.0,
+                "stock": 176815,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 16.85,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 20.72
             }
         ]
     }
