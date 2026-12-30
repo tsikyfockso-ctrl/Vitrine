@@ -15454,8 +15454,8 @@
                 "stock": 26971,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 43.06,
-                "shippingMethodUS": "CJPacket Eub",
-                "shippingCostUS": 51.92
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 55.77
             },
             {
                 "sku": "CJYD206195802BY",
@@ -15467,8 +15467,8 @@
                 "stock": 26971,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 43.06,
-                "shippingMethodUS": "CJPacket Eub",
-                "shippingCostUS": 51.92
+                "shippingMethodUS": "YunExpress Ordinary",
+                "shippingCostUS": 55.77
             }
         ]
     },
@@ -17432,8 +17432,8 @@
                 "stock": 120000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 4.89,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
             },
             {
                 "sku": "CJSJ109848602BY",
@@ -17445,8 +17445,8 @@
                 "stock": 120000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 4.89,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
             },
             {
                 "sku": "CJSJ109848603CX",
@@ -17458,8 +17458,8 @@
                 "stock": 120000,
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 4.89,
-                "shippingMethodUS": "N/A",
-                "shippingCostUS": 0.0
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
             }
         ]
     },
@@ -17482,9 +17482,9 @@
                 "poids": 3500.0,
                 "stock": 86111,
                 "shippingMethodFR": "CJPacket Ordinary Over Length",
-                "shippingCostFR": 31.39,
-                "shippingMethodUS": "CJPacket Ordinary Over Length",
-                "shippingCostUS": 62.25
+                "shippingCostFR": 65.03,
+                "shippingMethodUS": "DHL Official",
+                "shippingCostUS": 76.48
             },
             {
                 "sku": "CJYD353637003CX",
@@ -17495,7 +17495,7 @@
                 "poids": 2800.0,
                 "stock": 86111,
                 "shippingMethodFR": "CJPacket Ordinary Over Length",
-                "shippingCostFR": 31.39,
+                "shippingCostFR": 52.95,
                 "shippingMethodUS": "CJPacket Ordinary Over Length",
                 "shippingCostUS": 62.25
             },
@@ -17508,9 +17508,9 @@
                 "poids": 2700.0,
                 "stock": 86111,
                 "shippingMethodFR": "CJPacket Ordinary Over Length",
-                "shippingCostFR": 31.39,
+                "shippingCostFR": 51.23,
                 "shippingMethodUS": "CJPacket Ordinary Over Length",
-                "shippingCostUS": 62.25
+                "shippingCostUS": 60.37
             },
             {
                 "sku": "CJYD353637005EV",
@@ -17521,7 +17521,7 @@
                 "poids": 1750.0,
                 "stock": 86111,
                 "shippingMethodFR": "CJPacket Ordinary Over Length",
-                "shippingCostFR": 31.39,
+                "shippingCostFR": 34.84,
                 "shippingMethodUS": "CJPacket Ordinary Over Length",
                 "shippingCostUS": 42.39
             },
@@ -17692,6 +17692,31 @@
                 "shippingCostFR": 13.58,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 13.41
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "E86DC72E-2ABD-42C8-A4A9-BAACDC42AE2E",
+        "nom": "In-ear subwoofer headphones",
+        "prixBase": 1.94,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/203107/347520178515.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSWLWL00043-WHITE",
+                "vid": "881A1CD0-C6B7-4E57-B790-8F7706801F30",
+                "taille": "N/A",
+                "couleur": "White",
+                "prix": 1.94,
+                "poids": 60.0,
+                "stock": 20000,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.22,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.54
             }
         ]
     }
