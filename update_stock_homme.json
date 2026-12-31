@@ -111799,7 +111799,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 13.85,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 13.9
+                "shippingCostUS": 13.34
             },
             {
                 "sku": "CJXX207718602BY",
@@ -111812,7 +111812,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 13.98,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 14.06
+                "shippingCostUS": 13.49
             },
             {
                 "sku": "CJXX207718603CX",
@@ -111825,7 +111825,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 14.1,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 14.22
+                "shippingCostUS": 13.65
             },
             {
                 "sku": "CJXX207718604DW",
@@ -111838,7 +111838,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 14.24,
                 "shippingMethodUS": "CJPacket SF Clothing Line",
-                "shippingCostUS": 14.38
+                "shippingCostUS": 13.8
             }
         ]
     },
@@ -126682,8 +126682,8 @@
                 "prix": 15.41,
                 "poids": 1020.0,
                 "stock": 36708,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.71,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 18.52
             },
@@ -126695,10 +126695,10 @@
                 "prix": 15.41,
                 "poids": 1030.0,
                 "stock": 36708,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.82,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 18.52
+                "shippingCostUS": 18.68
             },
             {
                 "sku": "CJXX201175703CX",
@@ -126708,10 +126708,10 @@
                 "prix": 15.41,
                 "poids": 1040.0,
                 "stock": 36708,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 15.93,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 18.52
+                "shippingCostUS": 18.84
             }
         ]
     },
@@ -126970,6 +126970,329 @@
                 "shippingCostFR": 5.67,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 6.18
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2609060852211620500",
+        "nom": "Mens Multi-strand Braided Leather Bracelet",
+        "prixBase": 3.13,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/64234e8c-f60c-41c7-981b-c1b16ddc79ba.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSL313160901AZ",
+                "vid": "2609060852211621400",
+                "taille": "N/A",
+                "couleur": "B 1Style",
+                "prix": 3.13,
+                "poids": 34.0,
+                "stock": 37468,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.04,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJSL313160902BY",
+                "vid": "2609060852211621401",
+                "taille": "N/A",
+                "couleur": "B 2Style",
+                "prix": 3.13,
+                "poids": 34.0,
+                "stock": 37468,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.04,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJSL313160903CX",
+                "vid": "2609060852211621402",
+                "taille": "N/A",
+                "couleur": "B 3Style",
+                "prix": 3.13,
+                "poids": 34.0,
+                "stock": 37468,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.04,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJSL313160904DW",
+                "vid": "2609060852211621403",
+                "taille": "N/A",
+                "couleur": "B 4Style",
+                "prix": 3.13,
+                "poids": 34.0,
+                "stock": 37468,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.04,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJSL313160905EV",
+                "vid": "2609060852211621404",
+                "taille": "N/A",
+                "couleur": "B 5Style",
+                "prix": 3.13,
+                "poids": 34.0,
+                "stock": 37468,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.04,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2607081002211603500",
+        "nom": "Stainless Steel Vintage Mens Titanium Ring",
+        "prixBase": 2.37,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/a6c80709-6559-49cf-a077-73a71399f157.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLX297411201AZ",
+                "vid": "2607081002211604400",
+                "taille": "No 7",
+                "couleur": "Steel Color",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411202BY",
+                "vid": "2607081002211605200",
+                "taille": "No 8",
+                "couleur": "Steel Color",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411203CX",
+                "vid": "2607081002211605800",
+                "taille": "No 9",
+                "couleur": "Steel Color",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411204DW",
+                "vid": "2607081002211606400",
+                "taille": "No 10",
+                "couleur": "Steel Color",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411205EV",
+                "vid": "2607081002211606900",
+                "taille": "No 11",
+                "couleur": "Steel Color",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411206FU",
+                "vid": "2607081002211607400",
+                "taille": "No 12",
+                "couleur": "Steel Color",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411207GT",
+                "vid": "2607081002211608000",
+                "taille": "No 7",
+                "couleur": "Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411208HS",
+                "vid": "2607081002211608500",
+                "taille": "No 8",
+                "couleur": "Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411209IR",
+                "vid": "2607081002211609000",
+                "taille": "No 9",
+                "couleur": "Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411210JQ",
+                "vid": "2607081002211609700",
+                "taille": "No 10",
+                "couleur": "Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411211KP",
+                "vid": "2607081002221600400",
+                "taille": "No 11",
+                "couleur": "Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411212LO",
+                "vid": "2607081002221601100",
+                "taille": "No 12",
+                "couleur": "Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411213MN",
+                "vid": "2607081002221601700",
+                "taille": "No 7",
+                "couleur": "Boiled Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411214NM",
+                "vid": "2607081002221602500",
+                "taille": "No 8",
+                "couleur": "Boiled Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411215OL",
+                "vid": "2607081002221602900",
+                "taille": "No 9",
+                "couleur": "Boiled Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411216PK",
+                "vid": "2607081002221603400",
+                "taille": "No 10",
+                "couleur": "Boiled Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411217QJ",
+                "vid": "2607081002221604000",
+                "taille": "No 11",
+                "couleur": "Boiled Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
+            },
+            {
+                "sku": "CJLX297411218RI",
+                "vid": "2607081002221604800",
+                "taille": "No 12",
+                "couleur": "Boiled Black",
+                "prix": 2.37,
+                "poids": 20.0,
+                "stock": 131523,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 4.72,
+                "shippingMethodUS": "Jewel Shipping",
+                "shippingCostUS": 2.06
             }
         ]
     }
