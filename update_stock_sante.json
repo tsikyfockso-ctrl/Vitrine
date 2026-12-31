@@ -653,7 +653,7 @@
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
                 "shippingCostFR": 5.12,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.2
+                "shippingCostUS": 5.15
             }
         ]
     },
@@ -8330,10 +8330,10 @@
                 "prix": 3.99,
                 "poids": 53.0,
                 "stock": 12118,
-                "shippingMethodFR": "N/A",
-                "shippingCostFR": 0.0,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 4.11,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.4
+                "shippingCostUS": 5.23
             }
         ]
     },
@@ -11701,7 +11701,7 @@
                 "shippingMethodFR": "CJPacket Ordinary I",
                 "shippingCostFR": 5.36,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.7
+                "shippingCostUS": 5.62
             }
         ]
     },
@@ -13630,7 +13630,7 @@
                 "shippingMethodFR": "CJPacket Liquid Line",
                 "shippingCostFR": 4.74,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 6.73
+                "shippingCostUS": 6.61
             }
         ]
     },
@@ -14313,6 +14313,82 @@
                 "shippingCostFR": 5.68,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
                 "shippingCostUS": 6.21
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119885095016779778",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.12,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/11/dafb0495-8293-4fea-8405-fc1582943d79.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36470270001",
+                "vid": "2119885095117443074",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.12,
+                "poids": 48.0,
+                "stock": 18204,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 5.08,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1681242641821872128",
+        "nom": "Rib Board Oblique Pedal Yoga Fitness Equipment",
+        "prixBase": 2.62,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/09755f19-87d5-4970-8ea8-bbf9d867d69d.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD180256001AZ",
+                "vid": "1681242641897369600",
+                "taille": "N/A",
+                "couleur": "Cherry Blossom Pink",
+                "prix": 2.62,
+                "poids": 350.0,
+                "stock": 36191,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.93,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.04
+            },
+            {
+                "sku": "CJYD180256002BY",
+                "vid": "1681242641956089856",
+                "taille": "N/A",
+                "couleur": "Elegant Blue",
+                "prix": 2.62,
+                "poids": 350.0,
+                "stock": 36191,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.93,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.04
+            },
+            {
+                "sku": "CJYD180256003CX",
+                "vid": "1681242642014810112",
+                "taille": "N/A",
+                "couleur": "Mysterious Black",
+                "prix": 2.62,
+                "poids": 350.0,
+                "stock": 36191,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.93,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 9.04
             }
         ]
     }
