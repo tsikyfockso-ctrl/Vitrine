@@ -9510,8 +9510,8 @@
                 "prix": 2.87,
                 "poids": 50.0,
                 "stock": 20000,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.1,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.2,
                 "shippingMethodUS": "Jewel Shipping",
                 "shippingCostUS": 2.4
             }
@@ -9944,10 +9944,10 @@
                 "prix": 25.17,
                 "poids": 111.0,
                 "stock": 14703,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.88,
-                "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 5.84
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.02,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.6
             }
         ]
     },
@@ -10253,9 +10253,9 @@
                 "poids": 530.0,
                 "stock": 14137,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 11.43,
+                "shippingCostFR": 10.91,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 10.74
+                "shippingCostUS": 9.93
             }
         ]
     },
@@ -15075,10 +15075,10 @@
                 "prix": 2.97,
                 "poids": 120.0,
                 "stock": 20750,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.99,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.13,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 5.91
+                "shippingCostUS": 5.73
             },
             {
                 "sku": "CJYD297981403CX",
@@ -15088,10 +15088,10 @@
                 "prix": 2.97,
                 "poids": 320.0,
                 "stock": 20750,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 8.55,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.81,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 8.58
+                "shippingCostUS": 8.08
             },
             {
                 "sku": "CJYD297981404DW",
@@ -15102,9 +15102,9 @@
                 "poids": 1050.0,
                 "stock": 20750,
                 "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 16.04,
+                "shippingCostFR": 16.85,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 19.0
+                "shippingCostUS": 17.37
             }
         ]
     },
@@ -18258,6 +18258,185 @@
                 "shippingCostFR": 5.96,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 6.58
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2411130309131612000",
+        "nom": "Desktop Computer RGB Mute Chassis Fan",
+        "prixBase": 1.93,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2024/11/13/03/29f4dc01-6563-4e1b-a888-718ea1a7ebeb_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD219316301AZ",
+                "vid": "2411130309131612200",
+                "taille": "N/A",
+                "couleur": "6Pin Star Light 12CM",
+                "prix": 1.93,
+                "poids": 152.0,
+                "stock": 14345,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 6.39,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 6.56
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1372843989434241024",
+        "nom": "Notebook Computer Desktop SATA Protocol Solid State Drive",
+        "prixBase": 13.04,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1616146272899.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJT104847501AZ",
+                "vid": "1372843990780612608",
+                "taille": "1TB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJJT104847502BY",
+                "vid": "1372843990843527168",
+                "taille": "2TB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJJT104847503CX",
+                "vid": "1372843990906441728",
+                "taille": "512GB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJJT104847504DW",
+                "vid": "1372843990965161984",
+                "taille": "256GB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJJT104847505EV",
+                "vid": "1372843991028076544",
+                "taille": "128GB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJJT104847506FU",
+                "vid": "1372843991120351232",
+                "taille": "64GB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            },
+            {
+                "sku": "CJJT104847507GT",
+                "vid": "1372843991183265792",
+                "taille": "240GB",
+                "couleur": "Black",
+                "prix": 13.04,
+                "poids": 40.0,
+                "stock": 280000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.06,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "C4D31F58-9B7D-41A1-A478-393FC3EAE68F",
+        "nom": "Usb3.0 HUB multi-function card reader",
+        "prixBase": 15.16,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200905/2214035515105.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJJSCCUS00069-ROSE GOLD",
+                "vid": "02FB0C25-9FBA-43FD-8D98-8605A8C2907A",
+                "taille": "N/A",
+                "couleur": "Rose gold",
+                "prix": 15.16,
+                "poids": 110.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.58
+            },
+            {
+                "sku": "CJJSCCUS00069-DARK GREY",
+                "vid": "5F84343C-3B1E-46B2-AE77-AC211B2CFB24",
+                "taille": "N/A",
+                "couleur": "Dark grey",
+                "prix": 15.16,
+                "poids": 144.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.46,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.05
+            },
+            {
+                "sku": "CJJSCCUS00069-SILVER",
+                "vid": "9771E237-1E13-4A7C-8F88-30E53CE9C4E3",
+                "taille": "N/A",
+                "couleur": "Silver",
+                "prix": 15.16,
+                "poids": 110.0,
+                "stock": 120000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 5.01,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 5.58
             }
         ]
     }
