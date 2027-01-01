@@ -144434,7 +144434,7 @@
                 "poids": 549.0,
                 "stock": 72297,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 11.91,
+                "shippingCostFR": 11.7,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 13.17
             },
@@ -144447,7 +144447,7 @@
                 "poids": 549.0,
                 "stock": 72297,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 11.91,
+                "shippingCostFR": 11.7,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 13.17
             },
@@ -144460,7 +144460,7 @@
                 "poids": 549.0,
                 "stock": 72297,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 11.91,
+                "shippingCostFR": 11.7,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 13.17
             },
@@ -144473,7 +144473,7 @@
                 "poids": 549.0,
                 "stock": 72297,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 11.91,
+                "shippingCostFR": 11.7,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 13.17
             },
@@ -144486,7 +144486,7 @@
                 "poids": 549.0,
                 "stock": 72297,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 11.91,
+                "shippingCostFR": 11.7,
                 "shippingMethodUS": "CJPacket SP Sensitive",
                 "shippingCostUS": 13.17
             },
@@ -144499,9 +144499,9 @@
                 "poids": 973.0,
                 "stock": 72297,
                 "shippingMethodFR": "CJPacket Euro Sensitive F",
-                "shippingCostFR": 16.92,
+                "shippingCostFR": 16.54,
                 "shippingMethodUS": "CJPacket SP Sensitive",
-                "shippingCostUS": 13.17
+                "shippingCostUS": 20.22
             }
         ]
     },
@@ -159188,10 +159188,10 @@
                 "prix": 2.43,
                 "poids": 80.0,
                 "stock": 52320,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 5.49,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 4.6,
                 "shippingMethodUS": "CJPacket Sensitive Pro",
-                "shippingCostUS": 5.95
+                "shippingCostUS": 5.85
             }
         ]
     },
@@ -163039,10 +163039,10 @@
                 "prix": 1.21,
                 "poids": 220.0,
                 "stock": 26612,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.28,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.47,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 7.05
+                "shippingCostUS": 6.71
             },
             {
                 "sku": "CJYD183597402BY",
@@ -163052,10 +163052,10 @@
                 "prix": 1.21,
                 "poids": 220.0,
                 "stock": 26612,
-                "shippingMethodFR": "CJPacket Ordinary I",
-                "shippingCostFR": 7.28,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.47,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 7.05
+                "shippingCostUS": 6.71
             }
         ]
     },
@@ -164663,6 +164663,288 @@
                 "shippingCostFR": 5.06,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 5.66
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1379296079245348864",
+        "nom": "Watch Wireless Charger Vertical Charging Base",
+        "prixBase": 8.26,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1617684487736.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ106761301AZ",
+                "vid": "1379296080675606528",
+                "taille": "N/A",
+                "couleur": "A",
+                "prix": 8.26,
+                "poids": 270.0,
+                "stock": 200000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.13,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.4
+            },
+            {
+                "sku": "CJSJ106761302BY",
+                "vid": "1379296080746909696",
+                "taille": "N/A",
+                "couleur": "B",
+                "prix": 8.26,
+                "poids": 270.0,
+                "stock": 200000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.13,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.4
+            },
+            {
+                "sku": "CJSJ106761303CX",
+                "vid": "1379296080818212864",
+                "taille": "N/A",
+                "couleur": "C",
+                "prix": 8.26,
+                "poids": 270.0,
+                "stock": 200000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.13,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.4
+            },
+            {
+                "sku": "CJSJ106761304DW",
+                "vid": "1379296080881127424",
+                "taille": "N/A",
+                "couleur": "D",
+                "prix": 8.26,
+                "poids": 270.0,
+                "stock": 200000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.13,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.4
+            },
+            {
+                "sku": "CJSJ106761305EV",
+                "vid": "1379296080952430592",
+                "taille": "N/A",
+                "couleur": "E",
+                "prix": 8.26,
+                "poids": 270.0,
+                "stock": 200000,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 7.13,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 7.4
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "1544868166441119744",
+        "nom": "Colorful Mp3 Bluetooth Hands-free Fast Car Charger",
+        "prixBase": 4.05,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/1debaa8a-8e93-4590-ad59-2eab5d6bd637.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJ151957001AZ",
+                "vid": "1544868166533394432",
+                "taille": "N/A",
+                "couleur": "C15",
+                "prix": 4.05,
+                "poids": 73.0,
+                "stock": 40727,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 5.49,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.7
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2502101028291611200",
+        "nom": "K52 Wireless Microphone Audio Integrated Microphone Karaoke Speaker",
+        "prixBase": 2.82,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/02/10/10/b64a2012-07ba-454f-bf74-e65e94ea7259_trans.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJYD228808601AZ",
+                "vid": "2502101028291611400",
+                "taille": "N/A",
+                "couleur": "White Single Microphone",
+                "prix": 2.82,
+                "poids": 440.0,
+                "stock": 44638,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.07,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.25
+            },
+            {
+                "sku": "CJYD228808602BY",
+                "vid": "2502101028291611600",
+                "taille": "N/A",
+                "couleur": "Pink Single Microphone",
+                "prix": 2.82,
+                "poids": 440.0,
+                "stock": 44638,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.07,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.25
+            },
+            {
+                "sku": "CJYD228808603CX",
+                "vid": "2502101028291611700",
+                "taille": "N/A",
+                "couleur": "Blue Single Microphone",
+                "prix": 2.82,
+                "poids": 440.0,
+                "stock": 44638,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.07,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 11.25
+            },
+            {
+                "sku": "CJYD228808604DW",
+                "vid": "2502101028291611900",
+                "taille": "N/A",
+                "couleur": "White Dual Microphone",
+                "prix": 2.82,
+                "poids": 490.0,
+                "stock": 44638,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.64,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 12.12
+            },
+            {
+                "sku": "CJYD228808605EV",
+                "vid": "2502101028291612100",
+                "taille": "N/A",
+                "couleur": "Pink Dual Microphone",
+                "prix": 2.82,
+                "poids": 490.0,
+                "stock": 44638,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.64,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 12.12
+            },
+            {
+                "sku": "CJYD228808606FU",
+                "vid": "2502101028291612300",
+                "taille": "N/A",
+                "couleur": "Blue Dual Microphone",
+                "prix": 2.82,
+                "poids": 490.0,
+                "stock": 44638,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 10.64,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 12.12
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "927E0F13-6BBA-4044-96C4-CDF797A1FB18",
+        "nom": "LED Phone Case",
+        "prixBase": 15.16,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20190816/6040196900692.png"
+        ],
+        "variantes": [
+            {
+                "sku": "CJSJBHIP00359-BLACK-XS",
+                "vid": "44ED9EEA-246C-4240-BAC7-30F56FE5F3A8",
+                "taille": "XS",
+                "couleur": "Black",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 76259,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.34,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.57
+            },
+            {
+                "sku": "CJSJBHIP00359-BLACK-8PLUS",
+                "vid": "6A6EFC1F-32F7-4FBD-A11C-D6470340F774",
+                "taille": "8plus",
+                "couleur": "Black",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 76259,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.34,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.57
+            },
+            {
+                "sku": "CJSJBHIP00359-BLACK-7PLUS",
+                "vid": "9516942E-EB69-46DF-92CB-701F19D361AF",
+                "taille": "7plus",
+                "couleur": "Black",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 76259,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.34,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.57
+            },
+            {
+                "sku": "CJSJBHIP00359-BLACK-7",
+                "vid": "A0C2C5D8-B2E9-4A3C-B42B-D5751D9BC1B8",
+                "taille": "7",
+                "couleur": "Black",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 76259,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.34,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.57
+            },
+            {
+                "sku": "CJSJBHIP00359-BLACK-X",
+                "vid": "C5AC04DC-E59A-41DB-8067-B58794A138E2",
+                "taille": "X",
+                "couleur": "Black",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 76259,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.34,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.57
+            },
+            {
+                "sku": "CJSJBHIP00359-BLACK-8",
+                "vid": "D500EC79-DE57-480C-A723-684A88E0DAF7",
+                "taille": "8",
+                "couleur": "Black",
+                "prix": 15.16,
+                "poids": 210.0,
+                "stock": 76259,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 6.34,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 6.57
             }
         ]
     }
