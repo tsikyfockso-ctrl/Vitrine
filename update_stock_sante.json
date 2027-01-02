@@ -6390,7 +6390,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.77,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 7.01
+                "shippingCostUS": 6.9
             }
         ]
     },
@@ -14979,6 +14979,119 @@
                 "shippingCostFR": 5.13,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 5.63
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119877553486221314",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 2.42,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/11/13/2f3ade59-8a91-40e5-810d-1cb1ea06ad5b.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJHP36431460001",
+                "vid": "2119877553616244738",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 2.42,
+                "poids": 150.0,
+                "stock": 17952,
+                "shippingMethodFR": "CJPacket Liquid Line",
+                "shippingCostFR": 5.15,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 7.48
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2119883545057873921",
+        "nom": "Health Care Product, Wellness Product, Health Supplement",
+        "prixBase": 4.99,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/other/2026/11/12/01/fc8eb8f0-ceef-40c4-8647-44bf9b9ba9a8.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJST36462740001",
+                "vid": "2119883545179508737",
+                "taille": "N/A",
+                "couleur": "Default",
+                "prix": 4.99,
+                "poids": 15.0,
+                "stock": 14896,
+                "shippingMethodFR": "CJPacket Eub",
+                "shippingCostFR": 3.73,
+                "shippingMethodUS": "CJPacket Sensitive Pro",
+                "shippingCostUS": 5.15
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2507140828191627600",
+        "nom": "Facial Beauty Apparatus Eye Beauty Instrument Neck Instrument Vibration Ball Massage",
+        "prixBase": 13.13,
+        "productFee": 0.0,
+        "images": [
+            "https://oss-cf.cjdropshipping.com/product/2025/07/14/08/c4212ec4-5d29-4ff4-b095-b8e83b20998c_fine.jpeg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJPF242996801AZ",
+                "vid": "2507140828191627800",
+                "taille": "N/A",
+                "couleur": "English Manual",
+                "prix": 13.13,
+                "poids": 206.0,
+                "stock": 5707,
+                "shippingMethodFR": "CJPacket Euro Sensitive F",
+                "shippingCostFR": 7.01,
+                "shippingMethodUS": "CJPacket SP Sensitive",
+                "shippingCostUS": 7.12
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "61749277-A933-475F-943B-3DE3BD403023",
+        "nom": "Thin face beauty massager",
+        "prixBase": 14.81,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/20200528/4148124904962.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJBJPFMB00897-2PCS",
+                "vid": "2508310219331627000",
+                "taille": "N/A",
+                "couleur": "2pcs",
+                "prix": 14.81,
+                "poids": 1164.0,
+                "stock": 21768,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 18.17,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 18.68
+            },
+            {
+                "sku": "CJBJPFMB00897-MASSAGER",
+                "vid": "903FF94A-6C1C-45C2-B10A-1482FE96E5F4",
+                "taille": "N/A",
+                "couleur": "Massager",
+                "prix": 14.81,
+                "poids": 582.0,
+                "stock": 21768,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 11.52,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 10.5
             }
         ]
     }
