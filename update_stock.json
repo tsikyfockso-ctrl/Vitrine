@@ -86076,7 +86076,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.2,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.82
+                "shippingCostUS": 6.71
             },
             {
                 "sku": "CJJS112909202BY",
@@ -86089,7 +86089,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.08,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.69
+                "shippingCostUS": 6.58
             },
             {
                 "sku": "CJJS112909203CX",
@@ -86102,7 +86102,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 5.94,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.54
+                "shippingCostUS": 6.44
             },
             {
                 "sku": "CJJS112909204DW",
@@ -86115,7 +86115,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.2,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.82
+                "shippingCostUS": 6.71
             },
             {
                 "sku": "CJJS112909205EV",
@@ -86128,7 +86128,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 6.08,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.69
+                "shippingCostUS": 6.58
             },
             {
                 "sku": "CJJS112909206FU",
@@ -86141,7 +86141,7 @@
                 "shippingMethodFR": "CJPacket Eub",
                 "shippingCostFR": 5.94,
                 "shippingMethodUS": "LuWei Ordinary US",
-                "shippingCostUS": 6.54
+                "shippingCostUS": 6.44
             }
         ]
     },
@@ -89858,6 +89858,57 @@
                 "shippingCostFR": 6.34,
                 "shippingMethodUS": "LuWei Ordinary US",
                 "shippingCostUS": 6.46
+            }
+        ]
+    },
+    {
+        "dropshipping": "CJ Dropshipping",
+        "pid": "2409140710491628500",
+        "nom": "Tube Top Knitted Dress Women",
+        "prixBase": 8.79,
+        "productFee": 0.0,
+        "images": [
+            "https://cf.cjdropshipping.com/quick/product/85a42b71-0677-4455-baec-c054f8089be4.jpg"
+        ],
+        "variantes": [
+            {
+                "sku": "CJLY213754401AZ",
+                "vid": "2409140710491628700",
+                "taille": "S",
+                "couleur": "Black",
+                "prix": 8.79,
+                "poids": 370.0,
+                "stock": 35307,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.82,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.63
+            },
+            {
+                "sku": "CJLY213754402BY",
+                "vid": "2409140710491628900",
+                "taille": "M",
+                "couleur": "Black",
+                "prix": 8.79,
+                "poids": 380.0,
+                "stock": 35307,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 8.94,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.76
+            },
+            {
+                "sku": "CJLY213754403CX",
+                "vid": "2409140710491629000",
+                "taille": "L",
+                "couleur": "Black",
+                "prix": 8.79,
+                "poids": 390.0,
+                "stock": 35307,
+                "shippingMethodFR": "CJPacket Ordinary I",
+                "shippingCostFR": 9.06,
+                "shippingMethodUS": "LuWei Ordinary US",
+                "shippingCostUS": 8.9
             }
         ]
     }
